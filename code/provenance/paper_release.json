@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "status": "verified",
+  "checked_on": "2026-11-30",
+  "paper_tag": "paper-v1.0.0",
+  "release_tag": "v1.0.0",
+  "tag_relation": "Both annotated tags identify the same standalone artifact commit. Tag date denotes model adoption, not original source commit or release date.",
+  "model": "Adopted paper-version (2026-11-27): post-etch geometry, paired 2-D tables, patterned-layer crossing retention, and distant interlayer parallel table",
+  "adopted_on": "2026-11-27",
+  "original_adoption_record_sha256": "bebc5f51c9667d51932f1d806102b49dfbe25377b44f7bc5d3f408ad1fc62d80",
+  "adopted_configuration": "provenance/adopted_configuration.json",
+  "adopted_configuration_sha256": "0d53d68f5a7121bafe9c1b841229896917e7822d967a5c53876349b2602cd304",
+  "original_binary_sha256_not_distributed": "d005f037280aa9fc485ec6e597676288badaade2fce7a27c4f06ba0eb8c181f2",
+  "later_v2_used": false,
+  "working_directory_default_launcher_used": false,
+  "source_sha256": "9d953bfb4a88b2bf07f0072e11636583a9a8d4236bb91b03f2091bc5e2fa1a64",
+  "compiled_source_sha256": "d29ba68c9dde46980a6b132d531ebbbdd043f4703f64fd7b6b29079e99d6d3df",
+  "original_and_packaged_frozen_source_bindings_checked": 100,
+  "source_bindings": [
+    "provenance/fullchip_source_files.json",
+    "provenance/source_files.json"
+  ],
+  "source_transformation": "Standalone integration, personal-license declarations and formatting; adopted numerical behavior validated by complete SPEF comparisons.",
+  "libraries": {
+    "IRCX_PATTERN_TABLE": {
+      "file": "data/paper/captab/patterns.captab",
+      "sha256": "b9e69a7a9c733c00634270068f2d420ef05aaa75baae05a700fcfb842ede7f28",
+      "bytes": 101519378,
+      "binding": "2026-11-27 adopted paper configuration"
+    },
+    "IRCX_PATTERN_GRID": {
+      "file": "data/paper/captab/fallback.captab",
+      "sha256": "98fa86bb220409ce7450482f2ee724013208cd81b349f44b3ff8655038169076",
+      "bytes": 8364722,
+      "binding": "2026-11-27 adopted paper configuration"
+    },
+    "IRCX_FINITE_TABLE": {
+      "file": "data/paper/captab/finite.captab",
+      "sha256": "0f652fa1c01d2ae3f09b23ee9e0834e0a927fa68af6897af1685d9a100d89674",
+      "bytes": 183440298,
+      "binding": "2026-11-27 adopted paper configuration"
+    },
+    "IRCX_XLAYER_TABLE": {
+      "file": "data/paper/captab/xlayer.captab",
+      "sha256": "f36e890f5e87196bd4f3bfdb78adbcf0f76f5f494cf0d8c21901beb504c66f36",
+      "bytes": 4022,
+      "binding": "2026-11-27 adopted paper configuration"
+    },
+    "legacy_captab": {
+      "file": "data/paper/captab/fresh_sym5.captab",
+      "sha256": "b010dfb2e4e322a41279655e6d10522ebf8b7d48c2974a734c6b143ecd04c56e",
+      "bytes": 138718,
+      "binding": "Original initialization table; preserved full-run dataset"
+    }
+  },
+  "adopted_environment_matches_after_path_relocation": true,
+  "runner": "tools/reproduce.py",
+  "runner_behavior": "Clears inherited IRCX_* and OMP_*; loads adopted configuration; sets bundled table paths; invokes explicitly built ircx_extract. Thread count is caller-selectable.",
+  "expected_outputs": "data/paper/expected_outputs.json",
+  "expected_outputs_sha256": "3203d0c135fb61cd4438b1da7c2379c4e145020add630096ad0b96b6f48d8edf",
+  "historical_reproduction": "provenance/reproduction.json",
+  "historical_reproduction_sha256": "c7fed268af32c1739149cfb9ce369a5d815720713928a0e252a121b48e343be1",
+  "all_13_historical_output_identities_equal_paper_expected_outputs": true,
+  "cases": [
+    "s713",
+    "s1238",
+    "s1488",
+    "s5378",
+    "s9234",
+    "s13207",
+    "s15850",
+    "s35932",
+    "s38417",
+    "s38584",
+    "nvdla",
+    "ariane",
+    "blackparrot"
+  ],
+  "fresh_extraction_rerun_for_tag": false,
+  "historical_validation_applies_to_identical_compiled_sources": true
+}

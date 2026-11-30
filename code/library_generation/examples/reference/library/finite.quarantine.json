@@ -1,0 +1,15 @@
+{
+  "planned": 32,
+  "accepted": 32,
+  "rejected": 0,
+  "tolerance_relative_to_baseline_total": 0.01,
+  "criteria": [
+    "failed/nonphysical solve",
+    "raw total decreases >1%",
+    "stored total decreases >1%",
+    "clipping changes coefficients by >1% of baseline total"
+  ],
+  "exclusions": [],
+  "interpolation_errors_used": false,
+  "target_designs_used": false
+}

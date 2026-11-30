@@ -1,0 +1,25 @@
+{
+  "process_sha256": "f2d5370e615182398ad1356833f8114d165e0f126864bc1a8e59790733ba4b75",
+  "count_per_family": 1,
+  "validation_count_per_family": 1,
+  "target_layout_used": false,
+  "reference_values_used": false,
+  "populations": {
+    "base": {
+      "train": 64,
+      "validation": 60,
+      "seeds": [
+        2026102601,
+        2026102602
+      ]
+    },
+    "finite": {
+      "train": 32,
+      "validation": 32,
+      "seeds": [
+        2026103001,
+        2026103002
+      ]
+    }
+  }
+}

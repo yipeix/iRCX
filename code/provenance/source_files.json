@@ -1,0 +1,1262 @@
+{
+  "evidence/dimensional_runs/controlled_dimension/fc2d_W20_a0.005/solver.log": {
+    "package_sha256": "e85c977a49f3367b4443d090c8909edcdb700b38285ae14417e13b8abb75f830",
+    "sha256": "e85c977a49f3367b4443d090c8909edcdb700b38285ae14417e13b8abb75f830",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc2d_W20_a0.005/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc2d_W20_a0.01/solver.log": {
+    "package_sha256": "aed11f5eb0986376aed028288cf7820558709711c609f4f73c5b031d796d1be9",
+    "sha256": "aed11f5eb0986376aed028288cf7820558709711c609f4f73c5b031d796d1be9",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc2d_W20_a0.01/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc2d_W40_a0.005/solver.log": {
+    "package_sha256": "e8f70e7bd292af4b9c43c34f8961551ff7398e4712c0a0d3b17983614af6cce4",
+    "sha256": "e8f70e7bd292af4b9c43c34f8961551ff7398e4712c0a0d3b17983614af6cce4",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc2d_W40_a0.005/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc2d_W40_a0.01/solver.log": {
+    "package_sha256": "e8f70e7bd292af4b9c43c34f8961551ff7398e4712c0a0d3b17983614af6cce4",
+    "sha256": "e8f70e7bd292af4b9c43c34f8961551ff7398e4712c0a0d3b17983614af6cce4",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc2d_W40_a0.01/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W20_L10_a0.005/solver.log": {
+    "package_sha256": "072a44f2c103f776abd334c704be6d1da18142a5dd11d76c0e29d639000ae6cd",
+    "sha256": "072a44f2c103f776abd334c704be6d1da18142a5dd11d76c0e29d639000ae6cd",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W20_L10_a0.005/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W20_L10_a0.01/solver.log": {
+    "package_sha256": "1e56c8d8a6bf79d5d826ecd47737152e87f45e0f7294496b2c54552ffd13a248",
+    "sha256": "1e56c8d8a6bf79d5d826ecd47737152e87f45e0f7294496b2c54552ffd13a248",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W20_L10_a0.01/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W20_L2_a0.005/solver.log": {
+    "package_sha256": "d91014c678d6893f0ae91ca58bec2fc89668a86bfe5137825846439d7adfd043",
+    "sha256": "d91014c678d6893f0ae91ca58bec2fc89668a86bfe5137825846439d7adfd043",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W20_L2_a0.005/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W20_L2_a0.01/solver.log": {
+    "package_sha256": "da140ba6f03ae8681e06c17fd5f0c9a1f70aaabf4604c586e5d65de0306e054f",
+    "sha256": "da140ba6f03ae8681e06c17fd5f0c9a1f70aaabf4604c586e5d65de0306e054f",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W20_L2_a0.01/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W20_L40_a0.005/solver.log": {
+    "package_sha256": "99bcc3fa1d6023d48dcdf80f612128fed44b670608aad5c1021b231698d26cbb",
+    "sha256": "99bcc3fa1d6023d48dcdf80f612128fed44b670608aad5c1021b231698d26cbb",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W20_L40_a0.005/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W20_L40_a0.01/solver.log": {
+    "package_sha256": "8ac02fbdd6fcd301c6c81b6c0efee2b5239768a238c1e9348e3c3e50942a565b",
+    "sha256": "8ac02fbdd6fcd301c6c81b6c0efee2b5239768a238c1e9348e3c3e50942a565b",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W20_L40_a0.01/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W40_L10_a0.005/solver.log": {
+    "package_sha256": "e44ed689480794811b7dba854d110a1182764667a391d0aeb2674720f435f1b9",
+    "sha256": "e44ed689480794811b7dba854d110a1182764667a391d0aeb2674720f435f1b9",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W40_L10_a0.005/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W40_L10_a0.01/solver.log": {
+    "package_sha256": "3029a6152609cdd6956f566d5d5703e3c25046d3b35a6388c8fe56b1c1bb933f",
+    "sha256": "3029a6152609cdd6956f566d5d5703e3c25046d3b35a6388c8fe56b1c1bb933f",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W40_L10_a0.01/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension/ircx2d/solver.log": {
+    "package_sha256": "91bdf95d86d8c0e6000d5fe55ecb600a3d8706618e7705abe025070d4b2f25ef",
+    "sha256": "91bdf95d86d8c0e6000d5fe55ecb600a3d8706618e7705abe025070d4b2f25ef",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/ircx2d/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/fc3d_W20_L10/solver.log": {
+    "package_sha256": "874b59c8ef709dac52379e336539e8dab9714f9c936356d9e5b76a1590921193",
+    "sha256": "874b59c8ef709dac52379e336539e8dab9714f9c936356d9e5b76a1590921193",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/fc3d_W20_L10/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/fc3d_W20_L2/solver.log": {
+    "package_sha256": "323733a38e9bc7ed360ef2915f2a161fa4f7a18fe32852f2570c6d3842707689",
+    "sha256": "323733a38e9bc7ed360ef2915f2a161fa4f7a18fe32852f2570c6d3842707689",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/fc3d_W20_L2/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/fc3d_W20_L40/solver.log": {
+    "package_sha256": "4ebc0a9d8de4e4224628c2655e5c707e55fad0e96f8319f86ef45698bf6402eb",
+    "sha256": "4ebc0a9d8de4e4224628c2655e5c707e55fad0e96f8319f86ef45698bf6402eb",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/fc3d_W20_L40/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/fc3d_W40_L10/solver.log": {
+    "package_sha256": "20d95304eeb29e3b36c3fa5141c2f9ba683a801dc179f76cacd8ca885660660b",
+    "sha256": "20d95304eeb29e3b36c3fa5141c2f9ba683a801dc179f76cacd8ca885660660b",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/fc3d_W40_L10/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/ircx2d_repeat0/solver.log": {
+    "package_sha256": "08465e8c12f4274eaafbe5879c84ae64ebebf48e7f71132a07179797a81b8dc9",
+    "sha256": "08465e8c12f4274eaafbe5879c84ae64ebebf48e7f71132a07179797a81b8dc9",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/ircx2d_repeat0/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/ircx2d_repeat1/solver.log": {
+    "package_sha256": "d7dea22b6aabab73cb2e48a4e3e853842f4f32e141ac3bd23557c89f811fc379",
+    "sha256": "d7dea22b6aabab73cb2e48a4e3e853842f4f32e141ac3bd23557c89f811fc379",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/ircx2d_repeat1/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/ircx2d_repeat2/solver.log": {
+    "package_sha256": "b990d6dc6ed985e73cf03cfa3f4e62b50a056cab36524fa25889202ba582e5e8",
+    "sha256": "b990d6dc6ed985e73cf03cfa3f4e62b50a056cab36524fa25889202ba582e5e8",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/ircx2d_repeat2/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/ircx2d_repeat3/solver.log": {
+    "package_sha256": "17aa49fe50fe4487e81526d33483356cbe16132fc0297576f6ac732c61f39bfe",
+    "sha256": "17aa49fe50fe4487e81526d33483356cbe16132fc0297576f6ac732c61f39bfe",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/ircx2d_repeat3/solver.log",
+    "transformation": "none"
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/ircx2d_repeat4/solver.log": {
+    "package_sha256": "609c6c1346ef456a7ab1169e38922650c0c462070fac72fb29c711879137272e",
+    "sha256": "609c6c1346ef456a7ab1169e38922650c0c462070fac72fb29c711879137272e",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/ircx2d_repeat4/solver.log",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/capacitance_accuracy_two.tex": {
+    "package_sha256": "4337a84d7f9108ffaf4c8f0cd3f7e37aae426f13bab5dd643a303622dcc2a325",
+    "sha256": "4337a84d7f9108ffaf4c8f0cd3f7e37aae426f13bab5dd643a303622dcc2a325",
+    "source": "overleaf-online/tables/capacitance_accuracy_two.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/capacitance_accuracy_wide.tex": {
+    "package_sha256": "bce5d64022ffd91a7c9426139376780e272ad9e4102fcd9a5361e874bcb735b8",
+    "sha256": "bce5d64022ffd91a7c9426139376780e272ad9e4102fcd9a5361e874bcb735b8",
+    "source": "overleaf-online/tables/capacitance_accuracy_wide.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/characterization_cost_focus.tex": {
+    "package_sha256": "bec1d7f97e964e446b684fb5863e00ddac5a0c3074efdec200bd9a3cf3e6791f",
+    "sha256": "bec1d7f97e964e446b684fb5863e00ddac5a0c3074efdec200bd9a3cf3e6791f",
+    "source": "overleaf-online/tables/characterization_cost_focus.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/conclusion_results_focus.tex": {
+    "package_sha256": "9d581b29f6299a5b3953f9be10d2bdb26310c02948c85acec59fee4118ce153d",
+    "sha256": "9d581b29f6299a5b3953f9be10d2bdb26310c02948c85acec59fee4118ce153d",
+    "source": "overleaf-online/tables/conclusion_results_focus.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/dimensional_fixture_text.tex": {
+    "package_sha256": "cede959df1b1664fb6d7448ca1c65973f182a7d70db8b8842592217ed918c33f",
+    "sha256": "cede959df1b1664fb6d7448ca1c65973f182a7d70db8b8842592217ed918c33f",
+    "source": "overleaf-online/tables/dimensional_fixture_text.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/extraction_runtime_two.tex": {
+    "package_sha256": "0dc7704f69f1bc3454bf4263f9161572db3237248676a790fd974868a6e453ac",
+    "sha256": "0dc7704f69f1bc3454bf4263f9161572db3237248676a790fd974868a6e453ac",
+    "source": "overleaf-online/tables/extraction_runtime_two.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/field_table_coverage_focus.tex": {
+    "package_sha256": "0df0a5ddd65378f20ca61647e47650703fd41c9f85f48f5b71cae4be4225485a",
+    "sha256": "0df0a5ddd65378f20ca61647e47650703fd41c9f85f48f5b71cae4be4225485a",
+    "source": "overleaf-online/tables/field_table_coverage_focus.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/finite_library_validation_focus.tex": {
+    "package_sha256": "03213bfb892aa4aadde36c67ac669d409ff47bc085fb2e3968a2ad71b3df1923",
+    "sha256": "03213bfb892aa4aadde36c67ac669d409ff47bc085fb2e3968a2ad71b3df1923",
+    "source": "overleaf-online/tables/finite_library_validation_focus.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/fullchip_results_focus.tex": {
+    "package_sha256": "4d782c468d820be2736a81f1e3400e7a9407d2cfb71ee1ae291075fbee006040",
+    "sha256": "4d782c468d820be2736a81f1e3400e7a9407d2cfb71ee1ae291075fbee006040",
+    "source": "overleaf-online/tables/fullchip_results_focus.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/library_budget_text.tex": {
+    "package_sha256": "c81ca2f0a66192dadbd14219a65fdf70a32e268c12c08c99e3fce6b465cf0e6e",
+    "sha256": "c81ca2f0a66192dadbd14219a65fdf70a32e268c12c08c99e3fce6b465cf0e6e",
+    "source": "overleaf-online/tables/library_budget_text.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/pattern_ablation.tex": {
+    "package_sha256": "1268fdb893bd577595f407ca6f351e3e541f43c1228cc5a2f33d547d3ee466e0",
+    "sha256": "1268fdb893bd577595f407ca6f351e3e541f43c1228cc5a2f33d547d3ee466e0",
+    "source": "overleaf-online/tables/pattern_ablation.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/pattern_library_preparation_focus.tex": {
+    "package_sha256": "f6b7e75376db2d2c349b8510200c46473983abe6f050949cc8b61079935f2bf5",
+    "sha256": "f6b7e75376db2d2c349b8510200c46473983abe6f050949cc8b61079935f2bf5",
+    "source": "overleaf-online/tables/pattern_library_preparation_focus.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/primary_timing_focus.tex": {
+    "package_sha256": "8333e3caae34d4d2c005b2c4b3cc75e967cc15db07a42c7a1319f76923712901",
+    "sha256": "8333e3caae34d4d2c005b2c4b3cc75e967cc15db07a42c7a1319f76923712901",
+    "source": "overleaf-online/tables/primary_timing_focus.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/representation_validation_focus.tex": {
+    "package_sha256": "9bc43a9a7b87d93025d793bb90e60c71ca9c03f6a22c53b26f421eddb25c4687",
+    "sha256": "9bc43a9a7b87d93025d793bb90e60c71ca9c03f6a22c53b26f421eddb25c4687",
+    "source": "overleaf-online/tables/representation_validation_focus.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/timing_validation_two.tex": {
+    "package_sha256": "e12041f68212c7b0a738c4ab688b9f0d6181129c09d234e85ea5d32844790c7b",
+    "sha256": "e12041f68212c7b0a738c4ab688b9f0d6181129c09d234e85ea5d32844790c7b",
+    "source": "overleaf-online/tables/timing_validation_two.tex",
+    "transformation": "none"
+  },
+  "evidence/paper_tables/timing_validation_wide.tex": {
+    "package_sha256": "9c9bbd259dbebd017916839cfb0dbbfceb0aa0b805e7dba49b0736138b8034b9",
+    "sha256": "9c9bbd259dbebd017916839cfb0dbbfceb0aa0b805e7dba49b0736138b8034b9",
+    "source": "overleaf-online/tables/timing_validation_wide.tex",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00001.txt": {
+    "package_sha256": "3887f1df34b6a312d7a324e1ce0a5e9d5a125bc9fa22a94343e655ae030637f9",
+    "sha256": "3887f1df34b6a312d7a324e1ce0a5e9d5a125bc9fa22a94343e655ae030637f9",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00001.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00002.txt": {
+    "package_sha256": "afd353d7a24ad2f5fa5a7cb39acfae35151bbf72821773b58012f29db6e5f71e",
+    "sha256": "afd353d7a24ad2f5fa5a7cb39acfae35151bbf72821773b58012f29db6e5f71e",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00002.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00003.txt": {
+    "package_sha256": "5b6c6eadd459c513d4226458ecf5563c3b72168815c6cba57f4540751aa70bf9",
+    "sha256": "5b6c6eadd459c513d4226458ecf5563c3b72168815c6cba57f4540751aa70bf9",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00003.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00004.txt": {
+    "package_sha256": "78421b4c53f8db2c3808fa11418212d0489b8579fdd37a27c2c7183c83951ab3",
+    "sha256": "78421b4c53f8db2c3808fa11418212d0489b8579fdd37a27c2c7183c83951ab3",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00004.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00005.txt": {
+    "package_sha256": "5ba495540bf7a1cc9e6156f0b12c9926cf3b2d71dd253fc5b915c259b5552ada",
+    "sha256": "5ba495540bf7a1cc9e6156f0b12c9926cf3b2d71dd253fc5b915c259b5552ada",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00005.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00006.txt": {
+    "package_sha256": "fc57b6e6686a63853fcc69de43e57df705242e38cd78192762058c6435956e31",
+    "sha256": "fc57b6e6686a63853fcc69de43e57df705242e38cd78192762058c6435956e31",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00006.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00007.txt": {
+    "package_sha256": "d399bdf2ea6dfff046a387a27df65300f113b07109ffc542fc6450154caa0354",
+    "sha256": "d399bdf2ea6dfff046a387a27df65300f113b07109ffc542fc6450154caa0354",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00007.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00008.txt": {
+    "package_sha256": "7a931eee74459445aa7a42b4912d822469b605f37da72b778617053e404a6721",
+    "sha256": "7a931eee74459445aa7a42b4912d822469b605f37da72b778617053e404a6721",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00008.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00009.txt": {
+    "package_sha256": "03a4cf5da756e3bb27059ac5244178711832253aeef54ad1fa84416f730f7810",
+    "sha256": "03a4cf5da756e3bb27059ac5244178711832253aeef54ad1fa84416f730f7810",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00009.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00010.txt": {
+    "package_sha256": "3fe5e874b78bc6f7f4b5e28813dbd9af096408239887a2d6ade10c631cbd4020",
+    "sha256": "3fe5e874b78bc6f7f4b5e28813dbd9af096408239887a2d6ade10c631cbd4020",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00010.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00011.txt": {
+    "package_sha256": "b63b5c36c252c8ce9bcfbf1def886f2f1fdab7ec2baec1f5405a71a81859b435",
+    "sha256": "b63b5c36c252c8ce9bcfbf1def886f2f1fdab7ec2baec1f5405a71a81859b435",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00011.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00012.txt": {
+    "package_sha256": "8bc9b20fd5155fc837a30a347e469d832eca27a37d463a6dc064727ca01f9329",
+    "sha256": "8bc9b20fd5155fc837a30a347e469d832eca27a37d463a6dc064727ca01f9329",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00012.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00013.txt": {
+    "package_sha256": "9460f67401de8719f38f9671a61b9b395177d9e4a6a0f8dd4aa830ae4c63d965",
+    "sha256": "9460f67401de8719f38f9671a61b9b395177d9e4a6a0f8dd4aa830ae4c63d965",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00013.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00014.txt": {
+    "package_sha256": "3a8c16cf83ddd4d98197ffebb564c3f17e3906df0ab80a34098f6f2d59c13120",
+    "sha256": "3a8c16cf83ddd4d98197ffebb564c3f17e3906df0ab80a34098f6f2d59c13120",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00014.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00015.txt": {
+    "package_sha256": "d09eff0ca4ec3882539dd4a6cca98676ce77f12a900707c758885f9f1a65b0b9",
+    "sha256": "d09eff0ca4ec3882539dd4a6cca98676ce77f12a900707c758885f9f1a65b0b9",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00015.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00016.txt": {
+    "package_sha256": "57deb4e51a49dcd08631ced156c3ef2597951db819de54603df6a5ec62769609",
+    "sha256": "57deb4e51a49dcd08631ced156c3ef2597951db819de54603df6a5ec62769609",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00016.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00017.txt": {
+    "package_sha256": "f1f45c58d92fc199039236207f25d208b1c29c1ab9e006f9b742017a2e95e7ac",
+    "sha256": "f1f45c58d92fc199039236207f25d208b1c29c1ab9e006f9b742017a2e95e7ac",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00017.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00018.txt": {
+    "package_sha256": "fba7fd1d9e81dcf685ca0160d500c7a25f4f059a90a1981d30d5b9f81b2c4b4f",
+    "sha256": "fba7fd1d9e81dcf685ca0160d500c7a25f4f059a90a1981d30d5b9f81b2c4b4f",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00018.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00019.txt": {
+    "package_sha256": "15b32c075e60f59958a7117f34ff807c4ec36f17d37f3b44f9be1c120125756c",
+    "sha256": "15b32c075e60f59958a7117f34ff807c4ec36f17d37f3b44f9be1c120125756c",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00019.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00020.txt": {
+    "package_sha256": "42e9710aad3d1a3d0881b69d95c136d1cd004c54812cbb6a1821f18c653b99b6",
+    "sha256": "42e9710aad3d1a3d0881b69d95c136d1cd004c54812cbb6a1821f18c653b99b6",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00020.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00021.txt": {
+    "package_sha256": "f110cb0a181b7b21b6f1745e07234f7a6abb98b28c703ba8f4941d3497b3321b",
+    "sha256": "f110cb0a181b7b21b6f1745e07234f7a6abb98b28c703ba8f4941d3497b3321b",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00021.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00022.txt": {
+    "package_sha256": "07079f8f70a897c45e1d31ab11b572c7df8d6151841446d9abaa3a7d18c38f3f",
+    "sha256": "07079f8f70a897c45e1d31ab11b572c7df8d6151841446d9abaa3a7d18c38f3f",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00022.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00023.txt": {
+    "package_sha256": "fda9c62c0fec5cd961a361f37e00ce042515521bdd176cd36f82ab7589310ed5",
+    "sha256": "fda9c62c0fec5cd961a361f37e00ce042515521bdd176cd36f82ab7589310ed5",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00023.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/p00024.txt": {
+    "package_sha256": "ce1791febcfa748b358c1ef29d06352de265f9584150766b014a00b0332605b7",
+    "sha256": "ce1791febcfa748b358c1ef29d06352de265f9584150766b014a00b0332605b7",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/p00024.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L10/wires.lst": {
+    "package_sha256": "9544cdd5a09447ddb2c5eda16ae46ea736a97015e2a762ce152ba0bfc4dd8978",
+    "sha256": "9544cdd5a09447ddb2c5eda16ae46ea736a97015e2a762ce152ba0bfc4dd8978",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L10/wires.lst",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00001.txt": {
+    "package_sha256": "c879dd2446a5d7ca1cface933579f59b3fc610726fdb1d9c29482912269e49bf",
+    "sha256": "c879dd2446a5d7ca1cface933579f59b3fc610726fdb1d9c29482912269e49bf",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00001.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00002.txt": {
+    "package_sha256": "cc22150fcef44ff5784aec4a51535163e17bd39a71ccaba480cd1e0cb63a78de",
+    "sha256": "cc22150fcef44ff5784aec4a51535163e17bd39a71ccaba480cd1e0cb63a78de",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00002.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00003.txt": {
+    "package_sha256": "dd3d4f2942b9d790fa93868f845c56cda01a5df0335ea85b57e38f70fd296d30",
+    "sha256": "dd3d4f2942b9d790fa93868f845c56cda01a5df0335ea85b57e38f70fd296d30",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00003.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00004.txt": {
+    "package_sha256": "26bfcb331168612a5e1afe6f0fac59cff8a075b363096ef57abfdfabe62259a7",
+    "sha256": "26bfcb331168612a5e1afe6f0fac59cff8a075b363096ef57abfdfabe62259a7",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00004.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00005.txt": {
+    "package_sha256": "5ba495540bf7a1cc9e6156f0b12c9926cf3b2d71dd253fc5b915c259b5552ada",
+    "sha256": "5ba495540bf7a1cc9e6156f0b12c9926cf3b2d71dd253fc5b915c259b5552ada",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00005.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00006.txt": {
+    "package_sha256": "637f1b2d1a5b8d4baa46c4f3b4562cdc4e51a000f2e378a5b1b8438aa3eae48b",
+    "sha256": "637f1b2d1a5b8d4baa46c4f3b4562cdc4e51a000f2e378a5b1b8438aa3eae48b",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00006.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00007.txt": {
+    "package_sha256": "0f47068ae2b4c64976baaf64f875a3106ef0084cb8520eca5cc791fe76504c20",
+    "sha256": "0f47068ae2b4c64976baaf64f875a3106ef0084cb8520eca5cc791fe76504c20",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00007.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00008.txt": {
+    "package_sha256": "c91858b21e4b0b511301b5eb691089efecc2b05f91f7bbb5c2c6a57efc998ddf",
+    "sha256": "c91858b21e4b0b511301b5eb691089efecc2b05f91f7bbb5c2c6a57efc998ddf",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00008.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00009.txt": {
+    "package_sha256": "af4989765271570ba1c6a5c35b1d0c36099c1bd6db98e8fffc000ff67e7461a8",
+    "sha256": "af4989765271570ba1c6a5c35b1d0c36099c1bd6db98e8fffc000ff67e7461a8",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00009.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00010.txt": {
+    "package_sha256": "c24628aab6608c7b6fde5ac3ace96539750909e7653157cfbf13b8bbcaa7569f",
+    "sha256": "c24628aab6608c7b6fde5ac3ace96539750909e7653157cfbf13b8bbcaa7569f",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00010.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00011.txt": {
+    "package_sha256": "b63b5c36c252c8ce9bcfbf1def886f2f1fdab7ec2baec1f5405a71a81859b435",
+    "sha256": "b63b5c36c252c8ce9bcfbf1def886f2f1fdab7ec2baec1f5405a71a81859b435",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00011.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00012.txt": {
+    "package_sha256": "d2d2bbde4739dda92d1ec1b1d935340f55f6bff3c68c9bdc7779b357bc49cc17",
+    "sha256": "d2d2bbde4739dda92d1ec1b1d935340f55f6bff3c68c9bdc7779b357bc49cc17",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00012.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00013.txt": {
+    "package_sha256": "57f9ad8f5600ceae1f3f2a5f2c71ad8aa0c99cd27cdfaf963dac174aca53fbf0",
+    "sha256": "57f9ad8f5600ceae1f3f2a5f2c71ad8aa0c99cd27cdfaf963dac174aca53fbf0",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00013.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00014.txt": {
+    "package_sha256": "62de1b60edad08f03ba8effc240afe3fffb72d675722681ac90ec2e2512f92be",
+    "sha256": "62de1b60edad08f03ba8effc240afe3fffb72d675722681ac90ec2e2512f92be",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00014.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00015.txt": {
+    "package_sha256": "089ad0776de93de3d2f90329524a6a2e91a2c94af464f3f501370d31bbf7018c",
+    "sha256": "089ad0776de93de3d2f90329524a6a2e91a2c94af464f3f501370d31bbf7018c",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00015.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00016.txt": {
+    "package_sha256": "57cf61da2123ea635f8fb33a729898614542fe26525a0bff2298a3e2d1720857",
+    "sha256": "57cf61da2123ea635f8fb33a729898614542fe26525a0bff2298a3e2d1720857",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00016.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00017.txt": {
+    "package_sha256": "f1f45c58d92fc199039236207f25d208b1c29c1ab9e006f9b742017a2e95e7ac",
+    "sha256": "f1f45c58d92fc199039236207f25d208b1c29c1ab9e006f9b742017a2e95e7ac",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00017.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00018.txt": {
+    "package_sha256": "cfa30199240b74a75ab646225f79a97648b9304d66f35af79b02c6a8d20015c6",
+    "sha256": "cfa30199240b74a75ab646225f79a97648b9304d66f35af79b02c6a8d20015c6",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00018.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00019.txt": {
+    "package_sha256": "98192b43ed594c2883826ea685e899ed13d56595a67cea9e578ea5c4a9e35a59",
+    "sha256": "98192b43ed594c2883826ea685e899ed13d56595a67cea9e578ea5c4a9e35a59",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00019.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00020.txt": {
+    "package_sha256": "b193df15fe2b4d301da19d8a18a6e077344f30b9be32a6f3a6968b642e15e530",
+    "sha256": "b193df15fe2b4d301da19d8a18a6e077344f30b9be32a6f3a6968b642e15e530",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00020.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00021.txt": {
+    "package_sha256": "c97b84f6521ed766b7e67ffab113082a290b18afc293170258647cc0d49b765c",
+    "sha256": "c97b84f6521ed766b7e67ffab113082a290b18afc293170258647cc0d49b765c",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00021.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00022.txt": {
+    "package_sha256": "de839d7d8d4636e862da396144b6998d5f552114530bc523bd45894d471cb032",
+    "sha256": "de839d7d8d4636e862da396144b6998d5f552114530bc523bd45894d471cb032",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00022.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00023.txt": {
+    "package_sha256": "fda9c62c0fec5cd961a361f37e00ce042515521bdd176cd36f82ab7589310ed5",
+    "sha256": "fda9c62c0fec5cd961a361f37e00ce042515521bdd176cd36f82ab7589310ed5",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00023.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/p00024.txt": {
+    "package_sha256": "b0fe71c096011e88198dc88c0a3434e648648df4c4b3578f9b77d0c1ff7b32e3",
+    "sha256": "b0fe71c096011e88198dc88c0a3434e648648df4c4b3578f9b77d0c1ff7b32e3",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/p00024.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L2/wires.lst": {
+    "package_sha256": "9544cdd5a09447ddb2c5eda16ae46ea736a97015e2a762ce152ba0bfc4dd8978",
+    "sha256": "9544cdd5a09447ddb2c5eda16ae46ea736a97015e2a762ce152ba0bfc4dd8978",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/wires.lst",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00001.txt": {
+    "package_sha256": "bb8b1f5dd7e65cd2914753ab15c5bde3a4fdaa1cfb3e374901c7add606601561",
+    "sha256": "bb8b1f5dd7e65cd2914753ab15c5bde3a4fdaa1cfb3e374901c7add606601561",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00001.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00002.txt": {
+    "package_sha256": "70015952d9ffb07bd5b04d282a22db0acfa57e5f02403434904dda74630d53a9",
+    "sha256": "70015952d9ffb07bd5b04d282a22db0acfa57e5f02403434904dda74630d53a9",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00002.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00003.txt": {
+    "package_sha256": "a80db748d659116d3cb786acaafc0a781ac90b8a509482209ff2cc169d8c9c35",
+    "sha256": "a80db748d659116d3cb786acaafc0a781ac90b8a509482209ff2cc169d8c9c35",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00003.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00004.txt": {
+    "package_sha256": "17fae32d1769ecce7344290b5955e20e212b0e8bba9ca9fe76cbc90931088800",
+    "sha256": "17fae32d1769ecce7344290b5955e20e212b0e8bba9ca9fe76cbc90931088800",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00004.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00005.txt": {
+    "package_sha256": "5ba495540bf7a1cc9e6156f0b12c9926cf3b2d71dd253fc5b915c259b5552ada",
+    "sha256": "5ba495540bf7a1cc9e6156f0b12c9926cf3b2d71dd253fc5b915c259b5552ada",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00005.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00006.txt": {
+    "package_sha256": "455278c726481de67fc84a55b0606fdf5b0d2dc94cd2416e5aa5711a24fa6c83",
+    "sha256": "455278c726481de67fc84a55b0606fdf5b0d2dc94cd2416e5aa5711a24fa6c83",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00006.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00007.txt": {
+    "package_sha256": "140b375c6a314c5959d322f62088e1e360e56144b41d295a3ed37537c60c0164",
+    "sha256": "140b375c6a314c5959d322f62088e1e360e56144b41d295a3ed37537c60c0164",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00007.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00008.txt": {
+    "package_sha256": "8680c56e641cede81661ad540c27156d6c968dabb8138b196bc56bb8804d9fea",
+    "sha256": "8680c56e641cede81661ad540c27156d6c968dabb8138b196bc56bb8804d9fea",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00008.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00009.txt": {
+    "package_sha256": "88e1cdd26c03c602b9f66f9620747a718f3f8d44c2974c5ad22154592ce9bfd6",
+    "sha256": "88e1cdd26c03c602b9f66f9620747a718f3f8d44c2974c5ad22154592ce9bfd6",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00009.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00010.txt": {
+    "package_sha256": "173d878de7e51010f22597ea2a27385be66a3241f930a67cdc624824673e7cff",
+    "sha256": "173d878de7e51010f22597ea2a27385be66a3241f930a67cdc624824673e7cff",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00010.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00011.txt": {
+    "package_sha256": "b63b5c36c252c8ce9bcfbf1def886f2f1fdab7ec2baec1f5405a71a81859b435",
+    "sha256": "b63b5c36c252c8ce9bcfbf1def886f2f1fdab7ec2baec1f5405a71a81859b435",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00011.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00012.txt": {
+    "package_sha256": "e89bf805854553eec369aff502b8365379719cad16f72aca917efb711dfdafa7",
+    "sha256": "e89bf805854553eec369aff502b8365379719cad16f72aca917efb711dfdafa7",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00012.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00013.txt": {
+    "package_sha256": "535fa52f18cdbff63b1e097dfbd71d13eb95a9620e769062b4c236084133be89",
+    "sha256": "535fa52f18cdbff63b1e097dfbd71d13eb95a9620e769062b4c236084133be89",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00013.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00014.txt": {
+    "package_sha256": "de07ac44064e18848b3349b8f6ec4f2ead1eb90c4de9d72a99f68255eafa245a",
+    "sha256": "de07ac44064e18848b3349b8f6ec4f2ead1eb90c4de9d72a99f68255eafa245a",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00014.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00015.txt": {
+    "package_sha256": "f80e2979a40cb722ffd738f8df6f18532acdf8ef28c41ed18ce8213741809ff8",
+    "sha256": "f80e2979a40cb722ffd738f8df6f18532acdf8ef28c41ed18ce8213741809ff8",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00015.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00016.txt": {
+    "package_sha256": "6b2e1c3392ab884df06622bf215ec28b490c8868ae25bd55a0023a946fe671f8",
+    "sha256": "6b2e1c3392ab884df06622bf215ec28b490c8868ae25bd55a0023a946fe671f8",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00016.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00017.txt": {
+    "package_sha256": "f1f45c58d92fc199039236207f25d208b1c29c1ab9e006f9b742017a2e95e7ac",
+    "sha256": "f1f45c58d92fc199039236207f25d208b1c29c1ab9e006f9b742017a2e95e7ac",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00017.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00018.txt": {
+    "package_sha256": "90d1ec2365b0b1be0e8c7fb9075054be1e772a0d4427edc30727e070d007337f",
+    "sha256": "90d1ec2365b0b1be0e8c7fb9075054be1e772a0d4427edc30727e070d007337f",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00018.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00019.txt": {
+    "package_sha256": "964d3eb6674091fa48f76f960036850dc4dbfb8b92378e5cbb66979ed73feb41",
+    "sha256": "964d3eb6674091fa48f76f960036850dc4dbfb8b92378e5cbb66979ed73feb41",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00019.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00020.txt": {
+    "package_sha256": "2fcd5ee95058e29c83b62823a2dfe8b7a09b21eb68928c3d5b872fe4bbbf5eca",
+    "sha256": "2fcd5ee95058e29c83b62823a2dfe8b7a09b21eb68928c3d5b872fe4bbbf5eca",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00020.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00021.txt": {
+    "package_sha256": "ae13d81f60ccc75de51a9b1378bac78e461258288690db320d159d3c1d0df59d",
+    "sha256": "ae13d81f60ccc75de51a9b1378bac78e461258288690db320d159d3c1d0df59d",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00021.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00022.txt": {
+    "package_sha256": "ff044033d4b53f3ec3116a97a819ccdbb3d6247663eb2d182ad52e0e4f2020b6",
+    "sha256": "ff044033d4b53f3ec3116a97a819ccdbb3d6247663eb2d182ad52e0e4f2020b6",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00022.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00023.txt": {
+    "package_sha256": "fda9c62c0fec5cd961a361f37e00ce042515521bdd176cd36f82ab7589310ed5",
+    "sha256": "fda9c62c0fec5cd961a361f37e00ce042515521bdd176cd36f82ab7589310ed5",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00023.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/p00024.txt": {
+    "package_sha256": "cde321eacf332ca430048e02eaaa5640e25916e47142491bc4d85278dca77e4b",
+    "sha256": "cde321eacf332ca430048e02eaaa5640e25916e47142491bc4d85278dca77e4b",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/p00024.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/L40/wires.lst": {
+    "package_sha256": "9544cdd5a09447ddb2c5eda16ae46ea736a97015e2a762ce152ba0bfc4dd8978",
+    "sha256": "9544cdd5a09447ddb2c5eda16ae46ea736a97015e2a762ce152ba0bfc4dd8978",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L40/wires.lst",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/section_2d.lst": {
+    "package_sha256": "f708eeff05d80b9333c7e1ad378bafc5878298d316be9f1f13d1db367203764a",
+    "sha256": "f708eeff05d80b9333c7e1ad378bafc5878298d316be9f1f13d1db367203764a",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/section_2d.lst",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W20/section_target_input.txt": {
+    "package_sha256": "3e83c3986bfd8e74e35359b07a5f7829222128559ad7e3243edaf88b0b150fae",
+    "sha256": "3e83c3986bfd8e74e35359b07a5f7829222128559ad7e3243edaf88b0b150fae",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/section_fdm.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00001.txt": {
+    "package_sha256": "3887f1df34b6a312d7a324e1ce0a5e9d5a125bc9fa22a94343e655ae030637f9",
+    "sha256": "3887f1df34b6a312d7a324e1ce0a5e9d5a125bc9fa22a94343e655ae030637f9",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00001.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00002.txt": {
+    "package_sha256": "afd353d7a24ad2f5fa5a7cb39acfae35151bbf72821773b58012f29db6e5f71e",
+    "sha256": "afd353d7a24ad2f5fa5a7cb39acfae35151bbf72821773b58012f29db6e5f71e",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00002.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00003.txt": {
+    "package_sha256": "5b6c6eadd459c513d4226458ecf5563c3b72168815c6cba57f4540751aa70bf9",
+    "sha256": "5b6c6eadd459c513d4226458ecf5563c3b72168815c6cba57f4540751aa70bf9",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00003.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00004.txt": {
+    "package_sha256": "78421b4c53f8db2c3808fa11418212d0489b8579fdd37a27c2c7183c83951ab3",
+    "sha256": "78421b4c53f8db2c3808fa11418212d0489b8579fdd37a27c2c7183c83951ab3",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00004.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00005.txt": {
+    "package_sha256": "5ba495540bf7a1cc9e6156f0b12c9926cf3b2d71dd253fc5b915c259b5552ada",
+    "sha256": "5ba495540bf7a1cc9e6156f0b12c9926cf3b2d71dd253fc5b915c259b5552ada",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00005.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00006.txt": {
+    "package_sha256": "fc57b6e6686a63853fcc69de43e57df705242e38cd78192762058c6435956e31",
+    "sha256": "fc57b6e6686a63853fcc69de43e57df705242e38cd78192762058c6435956e31",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00006.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00007.txt": {
+    "package_sha256": "d399bdf2ea6dfff046a387a27df65300f113b07109ffc542fc6450154caa0354",
+    "sha256": "d399bdf2ea6dfff046a387a27df65300f113b07109ffc542fc6450154caa0354",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00007.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00008.txt": {
+    "package_sha256": "7a931eee74459445aa7a42b4912d822469b605f37da72b778617053e404a6721",
+    "sha256": "7a931eee74459445aa7a42b4912d822469b605f37da72b778617053e404a6721",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00008.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00009.txt": {
+    "package_sha256": "03a4cf5da756e3bb27059ac5244178711832253aeef54ad1fa84416f730f7810",
+    "sha256": "03a4cf5da756e3bb27059ac5244178711832253aeef54ad1fa84416f730f7810",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00009.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00010.txt": {
+    "package_sha256": "3fe5e874b78bc6f7f4b5e28813dbd9af096408239887a2d6ade10c631cbd4020",
+    "sha256": "3fe5e874b78bc6f7f4b5e28813dbd9af096408239887a2d6ade10c631cbd4020",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00010.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00011.txt": {
+    "package_sha256": "b63b5c36c252c8ce9bcfbf1def886f2f1fdab7ec2baec1f5405a71a81859b435",
+    "sha256": "b63b5c36c252c8ce9bcfbf1def886f2f1fdab7ec2baec1f5405a71a81859b435",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00011.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00012.txt": {
+    "package_sha256": "8bc9b20fd5155fc837a30a347e469d832eca27a37d463a6dc064727ca01f9329",
+    "sha256": "8bc9b20fd5155fc837a30a347e469d832eca27a37d463a6dc064727ca01f9329",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00012.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00013.txt": {
+    "package_sha256": "9460f67401de8719f38f9671a61b9b395177d9e4a6a0f8dd4aa830ae4c63d965",
+    "sha256": "9460f67401de8719f38f9671a61b9b395177d9e4a6a0f8dd4aa830ae4c63d965",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00013.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00014.txt": {
+    "package_sha256": "3a8c16cf83ddd4d98197ffebb564c3f17e3906df0ab80a34098f6f2d59c13120",
+    "sha256": "3a8c16cf83ddd4d98197ffebb564c3f17e3906df0ab80a34098f6f2d59c13120",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00014.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00015.txt": {
+    "package_sha256": "d09eff0ca4ec3882539dd4a6cca98676ce77f12a900707c758885f9f1a65b0b9",
+    "sha256": "d09eff0ca4ec3882539dd4a6cca98676ce77f12a900707c758885f9f1a65b0b9",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00015.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00016.txt": {
+    "package_sha256": "57deb4e51a49dcd08631ced156c3ef2597951db819de54603df6a5ec62769609",
+    "sha256": "57deb4e51a49dcd08631ced156c3ef2597951db819de54603df6a5ec62769609",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00016.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00017.txt": {
+    "package_sha256": "f1f45c58d92fc199039236207f25d208b1c29c1ab9e006f9b742017a2e95e7ac",
+    "sha256": "f1f45c58d92fc199039236207f25d208b1c29c1ab9e006f9b742017a2e95e7ac",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00017.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00018.txt": {
+    "package_sha256": "fba7fd1d9e81dcf685ca0160d500c7a25f4f059a90a1981d30d5b9f81b2c4b4f",
+    "sha256": "fba7fd1d9e81dcf685ca0160d500c7a25f4f059a90a1981d30d5b9f81b2c4b4f",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00018.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00019.txt": {
+    "package_sha256": "38642b7c1157f184de3f2ff911eefdce4ba24ee155cab402e61c354eef6f8a1a",
+    "sha256": "38642b7c1157f184de3f2ff911eefdce4ba24ee155cab402e61c354eef6f8a1a",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00019.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00020.txt": {
+    "package_sha256": "a609ae59629efb5f927da73c59541e5dbd00af3ae2ceb22cb75075887684ab43",
+    "sha256": "a609ae59629efb5f927da73c59541e5dbd00af3ae2ceb22cb75075887684ab43",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00020.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00021.txt": {
+    "package_sha256": "bbcd6135f82064e16233df49f9796b3f2dc7fe4aabaa3fa706b20e39b3e11bf2",
+    "sha256": "bbcd6135f82064e16233df49f9796b3f2dc7fe4aabaa3fa706b20e39b3e11bf2",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00021.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00022.txt": {
+    "package_sha256": "5df3e357b11fdf54aa3a73d56c4799fe782c9afa7b69c34f7baa26f2fd9e795d",
+    "sha256": "5df3e357b11fdf54aa3a73d56c4799fe782c9afa7b69c34f7baa26f2fd9e795d",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00022.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00023.txt": {
+    "package_sha256": "426cea936dc426bb95f4085685a464f5771e2bf0cbe8d79d553f4979a3819bcc",
+    "sha256": "426cea936dc426bb95f4085685a464f5771e2bf0cbe8d79d553f4979a3819bcc",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00023.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/p00024.txt": {
+    "package_sha256": "7b98cbe573da1c2d0afee2dbd6013105a33d83c9bdb5726df76c0588e05a8e31",
+    "sha256": "7b98cbe573da1c2d0afee2dbd6013105a33d83c9bdb5726df76c0588e05a8e31",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/p00024.txt",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/L10/wires.lst": {
+    "package_sha256": "9544cdd5a09447ddb2c5eda16ae46ea736a97015e2a762ce152ba0bfc4dd8978",
+    "sha256": "9544cdd5a09447ddb2c5eda16ae46ea736a97015e2a762ce152ba0bfc4dd8978",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/L10/wires.lst",
+    "transformation": "none"
+  },
+  "evidence/synthetic/W40/section_2d.lst": {
+    "package_sha256": "e123eb2936b7e67cdb19690b1a5334b8d14119d65251de10e4d6cbca21b80e09",
+    "sha256": "e123eb2936b7e67cdb19690b1a5334b8d14119d65251de10e4d6cbca21b80e09",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W40/section_2d.lst",
+    "transformation": "none"
+  },
+  "library_generation/fallback/EtchGeometry.hpp": {
+    "package_sha256": "4e10d63abfede82a72b7d5fda7f1dd3c0601edec6466702d74e7dd1cf9bfcd6d",
+    "sha256": "91bb6d8c2e4d645c12dd3b19ddb71da8d3b693ed658ee1d4453b395b9e06b2be",
+    "source": "experiments/pattern_joint_20261009/EtchGeometry.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/fallback/PatternGeometry.hpp": {
+    "package_sha256": "a350e79c8d15dcd2467dd1aa38f4998de028464fb7504a64bd8cb4ed2b2af4b8",
+    "sha256": "a3b16b199a2073c8bf2e0957ec14204f01fe5c42763a13674d1e7c57149bbe18",
+    "source": "experiments/pattern_joint_20261009/PatternGeometry.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/fallback/generate_process_patterns.cpp": {
+    "package_sha256": "69c8202dc95ba69072c6b086ba021100bf657e18cea903c976241e5dbf583b10",
+    "sha256": "194676d00e50f288957e22e3f68f1f0b2827d50c33642a81227a612bca95c6ba",
+    "source": "experiments/pattern_joint_20261009/generate_process_patterns.cpp",
+    "transformation": "External process solver; observe target/lateral prefix and ground context geometry; reject every nonfinite or negative reduced coefficient before output; C++ formatting."
+  },
+  "library_generation/generated/itf_lex.cpp": {
+    "package_sha256": "2d755f5dcd22cc84c685934d8cc2a2f687c7fff2173b6b10c9b49845a71cf9d3",
+    "sha256": "8f97d24729312ec6fb4481f31711bd00bf352a3adda76d5c870951595828c4a1",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/generated/itf_lex.cpp",
+    "transformation": "Replace generator-embedded absolute source paths with filenames; generated parser logic unchanged."
+  },
+  "library_generation/generated/itf_lex.hpp": {
+    "package_sha256": "610da2212ff6ace1746e31beb3e3dd514f60eda9d4bbc9f184c2ca75b8928cb8",
+    "sha256": "d2bcd76d4e08f0fd106e82143050c02161b08ed5deb1c5bac55a4ec961d15cd9",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/generated/itf_lex.hpp",
+    "transformation": "Replace generator-embedded absolute source paths with filenames; generated parser logic unchanged."
+  },
+  "library_generation/generated/itf_parser.cpp": {
+    "package_sha256": "91c8cab01a9e2dedbece758cb014fb557e0a0e908902a3c698c84b7dedab4a1b",
+    "sha256": "01ead40de3d0200de09660b3a6af8e18cb302938cbec89b898b26300f19dd6c0",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/generated/itf_parser.cpp",
+    "transformation": "Replace generator-embedded absolute source paths with filenames; generated parser logic unchanged."
+  },
+  "library_generation/generated/itf_parser.hpp": {
+    "package_sha256": "7eef893609b858e6193e8f0a36f2bd83406cd89d0c008c4089ee899ab53c7758",
+    "sha256": "243b8c7fcd5f65cf47ba44492e66089755a27b20b76f3af03e022ea4ae058d97",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/generated/itf_parser.hpp",
+    "transformation": "Replace generator-embedded absolute source paths with filenames; generated parser logic unchanged."
+  },
+  "library_generation/scripts/field_quality.py": {
+    "package_sha256": "cc2bd16f68b6af87af76ea326f0d51ca908ce1c4952f54e89c206a978c70014e",
+    "sha256": "e68a65faef117fe383ff9c349ec2e424227fdc57a53c635f26d0e3a6cd7aa0a1",
+    "source": "overleaf-online/.build/finite_parallel_20261030/scripts/field_quality.py",
+    "transformation": "Black 24.10 formatting; adopted sampling and quality thresholds retained."
+  },
+  "library_generation/scripts/finite_sampling.py": {
+    "package_sha256": "7dc7ce2ac8a07f742080990ee50005ca034280b86db8551eb730feacbb4c3d03",
+    "sha256": "656482d48bc20785d680c5bc9fd8ec626d3708c36c8fe8881f2de93a8f4de320",
+    "source": "overleaf-online/.build/finite_parallel_20261030/scripts/finite_sampling.py",
+    "transformation": "Black 24.10 formatting; adopted sampling and quality thresholds retained."
+  },
+  "library_generation/scripts/pack.py": {
+    "package_sha256": "882a83d772e22675544276b5ec81811ae00a99d437ed08ce5d8c9f18d7c1b80b",
+    "sha256": "6f8d93eb28eef6bda923dedca8f07543626abad47602d2b0827c7211848cbaff",
+    "source": "overleaf-online/.build/table_library_20261028/scripts/pack.py",
+    "transformation": "Reject incomplete, nonfinite or negative coefficients before creating output; exclusive output creation; Python formatting."
+  },
+  "library_generation/scripts/prepare.py": {
+    "package_sha256": "e6d3373a849ab1b9a941b6618305f2a68f09ce877cc88c1b367606e1f7fa8abd",
+    "sha256": "d4e6b774b1dc9c83298efe7ae5b2bd15f76caa334cb43bf823e4cc8a66210145",
+    "source": "overleaf-online/.build/finite_parallel_20261030/scripts/prepare.py",
+    "transformation": "Refuse existing output, remove hardcoded demonstration entry point, preserve quality and packing logic; Python formatting."
+  },
+  "library_generation/scripts/sampling.py": {
+    "package_sha256": "4311ab134db1cef361d6bb275b419de52539e42d019d8d51e8d9ce3ef0b55154",
+    "sha256": "67b91e13c24469e44f97f5f7a1397b28cc50f432ab90b9f360620f05de67e4b9",
+    "source": "overleaf-online/.build/table_library_20261028/scripts/sampling.py",
+    "transformation": "Black 24.10 formatting; adopted sampling and quality thresholds retained."
+  },
+  "library_generation/solver_interface/FDM2D.hpp": {
+    "package_sha256": "d310c1f7bea193a087f274f9f9cfd20ed3f102cbd3fa9aac66438a56c4d86405",
+    "sha256": "3bcbcf405e4fc1ad8dc59450246796d9cd558246f5e7c40bcdf9ec60ff709427",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/fdm/FDM2D.hpp",
+    "transformation": "Interface-only declaration, remove unused dependencies; C++ formatting."
+  },
+  "library_generation/solver_interface/FDMConductor.hpp": {
+    "package_sha256": "bc3b9460322d5b438f1e466d6f13457e5452f7c717ab2635e19b3455ebf3a7fa",
+    "sha256": "4e72a73f87a8083eac6e52ee3e596fe59dcef690536bf563bef99414b348afac",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/fdm/FDMConductor.hpp",
+    "transformation": "Initialize otherwise-unused y bounds in the 2-D constructor; explicit default copy constructor; C++ formatting."
+  },
+  "library_generation/solver_interface/FDMDielectricLayer.hpp": {
+    "package_sha256": "8c5ca94f4b030dc562f75dec4e75e3485270e1e24e934ee3807c2674285c44be",
+    "sha256": "6c89915d12bc5dd52269758b14657cd2787c5f95df8aaa1d659585948d3becb8",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/fdm/FDMDielectricLayer.hpp",
+    "transformation": "Explicit default copy constructor; C++ formatting."
+  },
+  "library_generation/src/EtchGeometry.hpp": {
+    "package_sha256": "4e10d63abfede82a72b7d5fda7f1dd3c0601edec6466702d74e7dd1cf9bfcd6d",
+    "sha256": "91bb6d8c2e4d645c12dd3b19ddb71da8d3b693ed658ee1d4453b395b9e06b2be",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/EtchGeometry.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/data/ProcessStack.cpp": {
+    "package_sha256": "7a6d4adb92059dbf8d3e40009de378f722d129f188475d29231bb83cf76c2a42",
+    "sha256": "48396c94c40dcd60fce78944d2dad32573d705bf43e7f446085b33242db1701c",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/data/ProcessStack.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/data/ProcessStack.hpp": {
+    "package_sha256": "9dbaf690b44710d53798e52bd4d42f09c43ba7470b0e9d891c165aeaa6f26ae0",
+    "sha256": "2aae656eb628e8fbfc65e844a727a9a58caf74cd0d7ee1da27942fd1c5b03ad9",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/data/ProcessStack.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/finite_solver.cpp": {
+    "package_sha256": "1e603251e01b588685f5b1b55e8ca59b6a0946e72bbec2ecc08b98a93eb93946",
+    "sha256": "f73745ff49e0f13fd5f33621b8454cf38f582b8afd281c700c20d975e052b7d6",
+    "source": "overleaf-online/.build/finite_parallel_20261030/scripts/finite_solver.cpp",
+    "transformation": "External process solver, observed target/neighbor prefix; grounded contexts retained; C++ formatting."
+  },
+  "library_generation/src/generate_multi_cache_rank3.cpp": {
+    "package_sha256": "53ed5484b23ab3e317af536e6d1c2bef138311047f61d39438eaeac8af8daf08",
+    "sha256": "04dd81caf1ef90a4e661fdf5e3acd0704d601dcdb1b97e2724b6aee70f019d40",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/generate_multi_cache_rank3.cpp",
+    "transformation": "External process solver, observed target/neighbor prefix; grounded contexts retained; C++ formatting."
+  },
+  "library_generation/src/model/PatternModel.hpp": {
+    "package_sha256": "6ab35053b4c984f81a04025f360052f36c09eb3c2cc329f6fd619f3e9a13bccd",
+    "sha256": "0d7f7381b92084436052bee2144b51c79d553a656ad36768a658d752920d6e0f",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/model/PatternModel.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itf2DLUT.hpp": {
+    "package_sha256": "f0b01b87610e46ee7fcc6757938cdc4893bd7b81d3e05116ff413881924605b7",
+    "sha256": "95b34a30ad467170be62ef03bf5e813bf188f9441f82736ed3a3d126e9907e9a",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itf2DLUT.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfMarco.h": {
+    "package_sha256": "453f6f2ff2aea0e3842595c6527586367138a81bff00161d8cdf56b2eb86c098",
+    "sha256": "453f6f2ff2aea0e3842595c6527586367138a81bff00161d8cdf56b2eb86c098",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfMarco.h",
+    "transformation": "none"
+  },
+  "library_generation/src/parser/itf/itfUtil.cpp": {
+    "package_sha256": "bf37b1b09b63d7b4aa0b292809d8a81df6bd1245573933eb8d5ebd2b1e7d091f",
+    "sha256": "8492d4d60c9edb9a37fd308dbe001afe33d42676ccf1a3bf8836ea47d270cb8f",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfUtil.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfUtil.h": {
+    "package_sha256": "63cc3681d56c6d28674745840fd8e2c797f9a1f86647a9e7fe7776a46c9fc53e",
+    "sha256": "63cc3681d56c6d28674745840fd8e2c797f9a1f86647a9e7fe7776a46c9fc53e",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfUtil.h",
+    "transformation": "none"
+  },
+  "library_generation/src/parser/itf/itf_lex.l": {
+    "package_sha256": "9ce8578fa9f61e6d45bbcfb658a181c19d57fc7997fadbfb39610b2c85f93428",
+    "sha256": "9ce8578fa9f61e6d45bbcfb658a181c19d57fc7997fadbfb39610b2c85f93428",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itf_lex.l",
+    "transformation": "none"
+  },
+  "library_generation/src/parser/itf/itf_parser.yy": {
+    "package_sha256": "8e12809d064c9531ae1481f7a70a47fa06d1ef9db63bf31f73aefc2b5068599a",
+    "sha256": "8e12809d064c9531ae1481f7a70a47fa06d1ef9db63bf31f73aefc2b5068599a",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itf_parser.yy",
+    "transformation": "none"
+  },
+  "library_generation/src/parser/itf/itfiConductor.cpp": {
+    "package_sha256": "527e59041f8bd25abd133292e034ac47197c6ea13268e291a5f9e0bc89d446eb",
+    "sha256": "b82594c6bc305c1089b869050e22dbd211ae3fdd75b8c0f84f2eb0402862dff0",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfiConductor.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfiConductor.hpp": {
+    "package_sha256": "92d85af2c4854eb79f78814a93c2212f756c9b48beaf024b4144dc4d95020698",
+    "sha256": "e132e2a1ff8a5e365c46ae8ce8b0bf88b4a10aad0c36de10e9992b03643e2302",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfiConductor.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfiDielectric.cpp": {
+    "package_sha256": "f96725ba807c6ffc705388fb46f6a5c2c9ce3df60cf6d43b39d05dd419f0860e",
+    "sha256": "12eaf5654cff0a96285fc3a394bc7a2d98aaea587dae2ae6f768774f99c42b9a",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfiDielectric.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfiDielectric.hpp": {
+    "package_sha256": "1c2d2a27198c8b4e0498025d3438299df5fe0d0f5851f98358acf88fdb03a40e",
+    "sha256": "4236ae2f10b8417757155fdce7b9736202af561ddc47ec1866f7afe64b739b2e",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfiDielectric.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfiVariationParam.hpp": {
+    "package_sha256": "2bf7a27ddf5d2ff178af8dc658f80d5235a08362b3ee5ca57e05152175ec3a40",
+    "sha256": "82f6cd79e9b79a9b78520b07f2f34a2dcb32f93c2b87ea590c73fddd00289590",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfiVariationParam.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfiVia.cpp": {
+    "package_sha256": "8a5a3dc8cfdf8cf56b1c9c436f646f5ba3a06d154ca187f85b321f38a81fe02b",
+    "sha256": "2917f32812ef436ff27c2f5e74004e06cef28e52f65441fcdccf46d3a2c4ccbe",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfiVia.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfiVia.hpp": {
+    "package_sha256": "840d6818d0460b1345099a0df88ce940a32a99b7cad51b9fcabc046560173e6e",
+    "sha256": "8a8576e0f274fb215505c45326b975ddf37207ce691791ab3b4e8aa9ea3075f7",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfiVia.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfrCallBacks.cpp": {
+    "package_sha256": "55d844aad0eeaa73ced5839445f5f19f754fc3064809fd0c8e514f81d3f53dc2",
+    "sha256": "0fa9443ce7bc742ab1f26ce1ba83ba4e0ab6ede4a982715dab1cdba2a45e2467",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfrCallBacks.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfrCallBacks.hpp": {
+    "package_sha256": "f5637d1b2e27abc1bc3ddf0e526a5974fbb03c885dfb54206bf08de1785a0a23",
+    "sha256": "c7198758e9766a5c6dd59f1b16a9ff63578696f884d763ffa834361e1a13869a",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfrCallBacks.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfrData.cpp": {
+    "package_sha256": "48e07557194e52133916bf0648d41eb2b65b9b02cc2f62cb2aeadc1065fc409b",
+    "sha256": "da5dd3ab22b5083204e6e246c07d5434812ba41d80ece3ae30f6b990bf25186f",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfrData.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfrData.hpp": {
+    "package_sha256": "e73ebb23437077c5be7bbbe4c0a05bfbd85c44812f6f79be77f87507e841c25c",
+    "sha256": "3df2ac8771e19cc7846f4b99c58a0b1cedaa592f0324ac628bd8b3543d729da1",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfrData.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfrReader.cpp": {
+    "package_sha256": "95c93b540146761a6500883e3b5c51958c4cac46b7385db48cc91d0286bdbb46",
+    "sha256": "711ed787ee2c67fdf3af3e24476af7e39a8bd344d59d51f5c3a2ed2e9c490e79",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfrReader.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfrReader.hpp": {
+    "package_sha256": "c4fbe67525efb96101d4b05b59b3b3416a9207f846552d10b873c3136e81e7ac",
+    "sha256": "7aaa6e6ce97048ec6f60bc488c063cdfb8255795bcf028c09744135d440d1fb6",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfrReader.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfrSettings.cpp": {
+    "package_sha256": "2ee204902ed27bd95026f9a940f930dc15357bce7d639a5b072324fdc110b672",
+    "sha256": "ff0c1b5c1da70fed6306bb79d56a754330c2865409770db7c90aff9a6700ec15",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfrSettings.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf/itfrSettings.hpp": {
+    "package_sha256": "6dd32fb87a6257ac7ed5783db1e7962c1d6ac715c8762f495f855f0e13626a64",
+    "sha256": "8adbcb7b2c14576dd84b58944ac7bd486fd5320bfd678279cc532b107332fc94",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf/itfrSettings.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf_builder/ItfBuilder.cpp": {
+    "package_sha256": "c1b3fe25efa0b97bea24924a34ba3e3724940233ed2d8aa0234001b598796963",
+    "sha256": "ea06aaa4c46d7a592ae0dfdd1ec90c7e9540a4d98d64be9c4cf58b445e17cacd",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf_builder/ItfBuilder.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf_builder/ItfBuilder.hpp": {
+    "package_sha256": "901ec26ac774bf8cf95313b79b241e46d89102fe312fc198db6e779a156fce99",
+    "sha256": "a2ab4c6e16110e58c57dac0bcaaff4287506514952820b10a1ba5f158fa8b870",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf_builder/ItfBuilder.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf_builder/ItfRead.cpp": {
+    "package_sha256": "25e0a6528dbf42ae70419becff7056f4a535750bb1c6d90faade2051bb950f66",
+    "sha256": "1e969e21c82314108a348c2dea20eab0e50bd45b96fdb3534124a8dbc177b065",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf_builder/ItfRead.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf_builder/ItfRead.hpp": {
+    "package_sha256": "3ac7a69e4a471d94da86ed6af056b8a5d747e281d5fd4a4452fb081e5cbd5f25",
+    "sha256": "3c446f3b895b9c99c5d02d4de7d63fb9a015ce7e3230a69bfd0112416cc746a6",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf_builder/ItfRead.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf_builder/ItfService.hpp": {
+    "package_sha256": "06bee3a61b9ee296f3125dcc9c20f042c1e2c8ebac64814d72f4909f6320b0ae",
+    "sha256": "02366f76d0b3fdd6f4d1bb3748dc4c2fd7dfff4fce0a35970c9e6abbdcd5bbcf",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf_builder/ItfService.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf_data/IrcLayer.cpp": {
+    "package_sha256": "590e1becfa411a52078e5e8ba7bd758929ab6720fad273df8cd6a8425ddc28c7",
+    "sha256": "3d53c8fa57edc0b75609a127a5347ce47f0d9aeaa4c948d796ff6eb77809642b",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf_data/IrcLayer.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf_data/IrcLayer.hpp": {
+    "package_sha256": "43f8a1e84e15bdebfbc90f410fc40ae843e32bfec758eb6bee83eee42c9409a0",
+    "sha256": "f5081649cd37c3bc50bebcd4791f3a4f694c49e9a66fe42f212b3f12e4777681",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf_data/IrcLayer.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf_data/IrcProcessCorner.cpp": {
+    "package_sha256": "377a878d65e6443adb1b798b342d6459b11eaf5356ce34e1abee2237933d87bb",
+    "sha256": "995642018b08cc7a3a9a7a1816f4685549c680bcc63c8a9fb1774ae8067b6c6f",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf_data/IrcProcessCorner.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf_data/IrcProcessCorner.hpp": {
+    "package_sha256": "56a8c684a8ca56b2c98e5d551aa87a88f041d5421c94b6efdeb5bcdac236523a",
+    "sha256": "d968166ad623d6a78b5de6f366a14b1908558a2be1a70fa3dff62bf74b232612",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf_data/IrcProcessCorner.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf_data/IrcVariationParams.cpp": {
+    "package_sha256": "54aca2fbe21ec23a01d28697a60469a63a402327537d57af36758e80e7e6d6d7",
+    "sha256": "83508647314ddd5dfcbb914d81da7fd2d3ecc70034a5e124babb6364da783750",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf_data/IrcVariationParams.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/parser/itf_data/IrcVariationParams.hpp": {
+    "package_sha256": "86aad07d2fc16d0346c5d29dcc77c36f48d939250ca0d2cfdad317e567e24b4b",
+    "sha256": "f0f29bdfa95b9a2afa0b600e6d51e98e154b73cb7b0f46b903ce12fd75c1fab2",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/src/parser/itf_data/IrcVariationParams.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/process_dump.cpp": {
+    "package_sha256": "975caaf74cea7b325fce9ead1213da7bbe9849717b1355275a7c8da30dab24b1",
+    "sha256": "85bda11a0b8818b3626699b780ddf408dee6bef0af515d7aa20d861f36e39619",
+    "source": "overleaf-online/.build/table_library_20261028/scripts/process_dump.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "library_generation/src/same_section_2d.cpp": {
+    "package_sha256": "72ca0d8be448e1752e86c88d717aa298fadbbf08fa623de5f692412e9bdbf7a7",
+    "sha256": "d208228c5118b7a77081672e2ab0f19c0ab3ecb37aed93e5e2b0c0cd78f52074",
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/source/same_section_2d.cpp",
+    "transformation": "External process solver with the original full response order; C++ formatting."
+  },
+  "library_generation/tests/test_preparation.py": {
+    "package_sha256": "5af64aacb904a28bbfb93a2bb85d3f9422da15f19d882f7c7aa6e3cc5ef5bf43",
+    "sha256": "deed32d0886a3571c5f4230942d542c25fd65cab675616c59ad66568deecce94",
+    "source": "overleaf-online/.build/table_library_20261028/tests/test_preparation.py",
+    "transformation": "Black 24.10 formatting; adopted sampling and quality thresholds retained."
+  },
+  "library_generation/tests/test_quality.py": {
+    "package_sha256": "a9e408fd7617026e47641b09cd58f57292d8007a1bf65134e568371e55b193c9",
+    "sha256": "fe6eacfc1bf3fb4d024173dd92c34e61faa10a169924c00892db059f4ff93dec",
+    "source": "overleaf-online/.build/finite_parallel_20261030/tests/test_quality.py",
+    "transformation": "Black 24.10 formatting; adopted sampling and quality thresholds retained."
+  },
+  "library_generation/third_party/magic_enum/magic_enum.hpp": {
+    "package_sha256": "2dd1f93b097cafbed85005f181efdbb66cc3abd0bf31ee64454b84f2b2475da7",
+    "sha256": "2dd1f93b097cafbed85005f181efdbb66cc3abd0bf31ee64454b84f2b2475da7",
+    "source": "overleaf-online/.build/table_library_20261028/field_solver/third_party/magic_enum/magic_enum.hpp",
+    "transformation": "none"
+  },
+  "parasitic_extraction/include/FiniteNeighbors.hh": {
+    "package_sha256": "ffa3157ac3f3b4b6dab0d91d13888e166ba0a33dca733ecb7e568607d809863f",
+    "sha256": "35ab335176aa5eed5a1cc54eb3efc165bd0629a34dc91cddb86d339ec765a82f",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/FiniteNeighbors.hh",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "parasitic_extraction/include/FinitePatternTable.hpp": {
+    "package_sha256": "97b0a9bc3b3e407a414ca280558e8e88eaa91e29e564eacb7bad65813e039b2c",
+    "sha256": "859a385e81962949d4571c627502dc2d735ff67b15d4185ee1034e0c0370dad3",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/FinitePatternTable.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "parasitic_extraction/include/GeometricCouplingScale.hpp": {
+    "package_sha256": "4073f58cfaa3ab6df957d822cfb8d9c8ad185679d144f7f7facfd6bd899c941e",
+    "sha256": "2015108ebd9faeddde9fa1b5c76b9a66dd283c9578d18650abacc4a2ab450212",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/GeometricCouplingScale.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "parasitic_extraction/include/PatternCapacitanceTable.hpp": {
+    "package_sha256": "ce7d46c028be0720e3e44468b2612f479a3fba42b87c238edfbd8d76a08e7bff",
+    "sha256": "8cfaa1571a7dc38915723bb2a2af57a1f227dae2ec4683f888a71b4f5d8a0751",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/PatternCapacitanceTable.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "parasitic_extraction/include/RankedNeighbors.hh": {
+    "package_sha256": "f8782319bdfd697071871b78f2b9772efaccf7e4243fd05c803ca3201f4714ca",
+    "sha256": "a23bca3c16f913364624d93f7e8dfae271195a91014272fc4f92e78dfc66bfc8",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/RankedNeighbors.hh",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "parasitic_extraction/query/DirectPatternTable.hpp": {
+    "package_sha256": "38349b3d442c3c11a5bbe74bb6d036154ee147a992cc5b4804fb9ccdb920596c",
+    "sha256": "d1ef6f967f73ac9ad406a0f1d27f663daab1100e3502e9f0b13c05d89614b434",
+    "source": "overleaf-online/ccfa-workfiles/experiments/tcad-additional-validation/representation/build/DirectPatternTable.hpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "parasitic_extraction/query/representation_query.cpp": {
+    "package_sha256": "e7246ac64004bef398ff93570b2a91018b497dd961b7d4722e6e0c2660ef134e",
+    "sha256": "82ce76ee10bf4b12e8bf2ef867760ecf7ac8e024994d05bb97e00900344e1c07",
+    "source": "overleaf-online/evidence/tcad_validation_20261107/representation_query.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "tests/finite_neighbors_test.cpp": {
+    "package_sha256": "7f708777d4d06523adc8889d0f20171c825a66b3cb3375fa6262aefa4fda8eb4",
+    "sha256": "6b5c787e8f824276f9b5de76b8a118f447ea8f1a72b281f505e57ec97d6eb43d",
+    "source": "overleaf-online/.build/finite_parallel_20261030/tests/finite_neighbors_test.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "tests/finite_table_test.cpp": {
+    "package_sha256": "0e51e3aed3e653c24c3260bfded41b95a72b1d0d3978ecbaafeb2b7683fea0d3",
+    "sha256": "548178271a205e84f03f04dc0f53be0f78f79247e4c94ebffc71bd28c3a9c350",
+    "source": "overleaf-online/.build/finite_parallel_20261030/tests/finite_table_test.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "tests/geometric_scale_test.cpp": {
+    "package_sha256": "f0fdbd1fefbe53ee23db382577e1dfe2d440318108ad250810b44fc3ac1b4989",
+    "sha256": "29731d05b51b52f254864724180a412e0cc6add7e48ce2d47bc5f7b2ddd741eb",
+    "source": "overleaf-online/.build/finite_parallel_20261030/tests/geometric_scale_test.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  },
+  "tests/table_test.cpp": {
+    "package_sha256": "2bc3495be313e10d050c2b66a5a7ce6a613d04313c1e32d2e8891002b568b8cc",
+    "sha256": "fcd56c1628c28c40b05c0976b09c20f1f9c0996ea58d915218ed52aba526cc79",
+    "source": "overleaf-online/.build/table_library_20261028/tests/table_test.cpp",
+    "transformation": "clang-format 18 formatting; standalone path relocation where applicable; numerical algorithm unchanged."
+  }
+}

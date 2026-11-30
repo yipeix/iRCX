@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "backend": "fastercap",
+  "capacitance_unit": "fF/um",
+  "accepted": true,
+  "configuration": {
+    "backend": "fastercap",
+    "executable": "${FASTERCap}",
+    "options": {
+      "half_width": 60,
+      "ground_z": 0,
+      "ground_thickness": 0.1,
+      "background_er": 1,
+      "accuracy": 0.01,
+      "preconditioner": "jacobi"
+    },
+    "timeout_seconds": 120,
+    "executable_sha256": "d4a0ec984cd825a34074cbd1fd55a42e38ff9d1860f6e5d95baa040c203e989c",
+    "work_dir": "${RUN}/cases"
+  },
+  "wall_seconds": 2.1268467381596565,
+  "case_sha256": "2e9657a129c9c1bdab7916c9c1b46ee3ec850a148735e8476ab0015dd7bf9ddf",
+  "matrix_diagnostics": {
+    "accepted_quantity": "target Maxwell row only",
+    "auxiliary_nonphysical_rows": []
+  },
+  "command": [
+    "${FASTERCap}",
+    "-b",
+    "-a0.01",
+    "-pj",
+    "section.lst"
+  ],
+  "maxwell_row": [
+    0.0338554,
+    -0.0031634899999999997,
+    -0.021490699999999998,
+    -0.0025853599999999997
+  ]
+}

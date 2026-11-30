@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "date": "2026-11-21",
+  "status": "verified",
+  "source_sha256": "1cfd5f8d83b173904a6ec7fc61c4a524ff261f32fce99c7ca75b8a3cc1f949c8",
+  "compiled_source_sha256": "4e10288853207dd0dd9e79756c10d046b29e881c0a58375afcb3bbc6f471c416",
+  "scope": "Fresh extraction of 13 original DEFs with frozen captabs; complete normalized SPEF identity; archived native capacitance, endpoint and QoR analysis",
+  "external_process_files": "Supplied by reproduction users; no LEF/ITF/map/timing-library content redistributed",
+  "source_paths_contain_spaces": true,
+  "cases": {
+    "s713": {
+      "status": "verified",
+      "threads": 64,
+      "spef_identity": {
+        "sha256": "6955708d5a783010deb7fbb493cbef365693e91a0e78719e0f1f6dbd834b5970",
+        "nets": 121,
+        "resistors": 1926,
+        "capacitance_records": 13632
+      },
+      "actual_spef_sha256": "58f35656d02b2adb07c5cbdd5f1f920ae1f1fb14d0368d237305e9bffa6965e8",
+      "import_seconds": 3.8274088660255075,
+      "extraction_seconds": 8.037467555142939,
+      "batch": "final-first12-64"
+    },
+    "s1238": {
+      "status": "verified",
+      "threads": 64,
+      "spef_identity": {
+        "sha256": "f2a8df4764ed86221a879f31eb3b0881ab40c175ab8a5c085c8dc3ee2e26158d",
+        "nets": 290,
+        "resistors": 6973,
+        "capacitance_records": 64366
+      },
+      "actual_spef_sha256": "acf853e15739f52e3fd9e1321a2e4cdf7892e11595f5668b05594e1e045d3122",
+      "import_seconds": 3.877072475850582,
+      "extraction_seconds": 8.13832344301045,
+      "batch": "final-first12-64"
+    },
+    "s1488": {
+      "status": "verified",
+      "threads": 64,
+      "spef_identity": {
+        "sha256": "94ea3462921f67c51e599a85fb7d3b6c080dcda8763c9fad222959ddeb60d672",
+        "nets": 325,
+        "resistors": 8939,
+        "capacitance_records": 87151
+      },
+      "actual_spef_sha256": "66442651aed146e1937c2b136c8248c27487851c238d6bbbe676543c3826726e",
+      "import_seconds": 3.876803996041417,
+      "extraction_seconds": 8.238676582928747,
+      "batch": "final-first12-64"
+    },
+    "s5378": {
+      "status": "verified",
+      "threads": 64,
+      "spef_identity": {
+        "sha256": "7f54321d0b39dc845e80bb3ddaff455cbf19912c9ada70ca52edfe32695ad46f",
+        "nets": 774,
+        "resistors": 17220,
+        "capacitance_records": 164296
+      },
+      "actual_spef_sha256": "9ef1c41b37bbf65a3badb58a3f9e266063b5de61905bb2c41dd3a674a03aa07c",
+      "import_seconds": 3.975057946983725,
+      "extraction_seconds": 8.439440560992807,
+      "batch": "final-first12-64"
+    },
+    "s9234": {
+      "status": "verified",
+      "threads": 64,
+      "spef_identity": {
+        "sha256": "f7db8290060284f0860d041aee0b7bd0eb4e88dd7ae754d12a8c9ef6e7945ade",
+        "nets": 577,
+        "resistors": 12193,
+        "capacitance_records": 114564
+      },
+      "actual_spef_sha256": "1cbf8d8a133548fce82c0b99c7e54e5974270c6cf2a742029bbabe6a3f855acc",
+      "import_seconds": 3.9266590857878327,
+      "extraction_seconds": 8.289421991910785,
+      "batch": "final-first12-64"
+    },
+    "s13207": {
+      "status": "verified",
+      "threads": 64,
+      "spef_identity": {
+        "sha256": "64fef990f1890e19f8cf37e6902dab7159595ca720e7eb825a749cebb904450f",
+        "nets": 636,
+        "resistors": 11802,
+        "capacitance_records": 94503
+      },
+      "actual_spef_sha256": "71d733284bf0bc6fe9e6ebc852147b5fe6568bd83f17f01c65cd50be69201e2c",
+      "import_seconds": 3.928108565043658,
+      "extraction_seconds": 8.29228984983638,
+      "batch": "final-first12-64"
+    },
+    "s15850": {
+      "status": "verified",
+      "threads": 64,
+      "spef_identity": {
+        "sha256": "756e06a897f136481c0dd79b9a2afd78ec76fb8f6e616231a27a02ed081691d6",
+        "nets": 1925,
+        "resistors": 40442,
+        "capacitance_records": 371836
+      },
+      "actual_spef_sha256": "d8a22a6e2e7126d0487e9a3ce0e79483b995203f03fd4e22ba6a3082f42ed206",
+      "import_seconds": 4.278056444134563,
+      "extraction_seconds": 9.192305027041584,
+      "batch": "final-first12-64"
+    },
+    "s35932": {
+      "status": "verified",
+      "threads": 64,
+      "spef_identity": {
+        "sha256": "daf7387d1e48a82bd501d1d071bb61d2381ed5c6a0ce41854903481c192c5685",
+        "nets": 5837,
+        "resistors": 120975,
+        "capacitance_records": 1129946
+      },
+      "actual_spef_sha256": "8660d8446ebad70f43e23f61c4b570a7543ee8a19960ace581c519b956a20950",
+      "import_seconds": 5.128883800003678,
+      "extraction_seconds": 11.799514613114297,
+      "batch": "final-first12-64"
+    },
+    "s38417": {
+      "status": "verified",
+      "threads": 64,
+      "spef_identity": {
+        "sha256": "daaed6552df2d2d187478780224e57b1c163c4da5042340c993120d843cb099d",
+        "nets": 5573,
+        "resistors": 121868,
+        "capacitance_records": 1110124
+      },
+      "actual_spef_sha256": "288513c2836a5a20ce7951a037299b1b93812368b32b2d9bb6e21c6d6536fcd5",
+      "import_seconds": 5.130458049941808,
+      "extraction_seconds": 11.849582391791046,
+      "batch": "final-first12-64"
+    },
+    "s38584": {
+      "status": "verified",
+      "threads": 64,
+      "spef_identity": {
+        "sha256": "f53f788be42035723b29afce463c0c02648e69fae3c8e179cc3ad70b468b3e91",
+        "nets": 6585,
+        "resistors": 139416,
+        "capacitance_records": 1315722
+      },
+      "actual_spef_sha256": "9d3ded49e30c137df233a8d288492d89602a189efed76ff622d0ebc38deec818",
+      "import_seconds": 5.330416249111295,
+      "extraction_seconds": 12.34911223128438,
+      "batch": "final-first12-64"
+    },
+    "nvdla": {
+      "status": "verified",
+      "threads": 64,
+      "spef_identity": {
+        "sha256": "998ef274efcee6ccf831bddab37d5c2db79d1c31d8af34770913e0c520deb837",
+        "nets": 159982,
+        "resistors": 3539007,
+        "capacitance_records": 34519302
+      },
+      "actual_spef_sha256": "f7179c9dfea3a53acec577ad34775b76a5964f86e328699d56cf569c6ef36061",
+      "import_seconds": 44.33371323207393,
+      "extraction_seconds": 208.5990151176229,
+      "batch": "final-first12-64"
+    },
+    "ariane": {
+      "status": "verified",
+      "threads": 64,
+      "spef_identity": {
+        "sha256": "7127ff06c33244924c595f97bd4333c0f04c6158c96db10e17ad55b4eaebac5c",
+        "nets": 127361,
+        "resistors": 3135994,
+        "capacitance_records": 29159084
+      },
+      "actual_spef_sha256": "54ee49de136216e67c5b7b6422311e2c1c95e47bab41a39cdf694d32d0c3840a",
+      "import_seconds": 38.41072032926604,
+      "extraction_seconds": 169.64997681090608,
+      "batch": "final-first12-64"
+    },
+    "blackparrot": {
+      "status": "verified",
+      "threads": 64,
+      "spef_identity": {
+        "sha256": "ba77e71dc16ad3655d225dd8040f644e84e6bf20a11d0d186305d463d2b3cfe8",
+        "nets": 867154,
+        "resistors": 21595771,
+        "capacitance_records": 207136431
+      },
+      "actual_spef_sha256": "686fbe13d4096ec58d6d4f07b84c96f4d1255345e6e27a024221a8bf6aa3600f",
+      "import_seconds": 252.37088163103908,
+      "extraction_seconds": 2308.7507249312475,
+      "batch": "final-blackparrot-64"
+    }
+  },
+  "batches": [
+    {
+      "record": "provenance/reproduction/final-first12-64.json",
+      "sha256": "47a6c8aadec9f8743238c7cc13689a941451b823b2cae075638b30f92959bc97",
+      "started": "2026-11-21T10:03:28.609888+00:00",
+      "finished": "2026-11-21T10:16:04.304906+00:00"
+    },
+    {
+      "record": "provenance/reproduction/final-blackparrot-64.json",
+      "sha256": "2b13bd96a9e7683948a07c56e2d1a80df838756095388fcbe427b187f5e2448c",
+      "started": "2026-11-21T10:00:32.386515+00:00",
+      "finished": "2026-11-21T10:50:28.908760+00:00"
+    }
+  ],
+  "field_solver_rerun": false,
+  "raphael_run": false,
+  "sta_rerun": false,
+  "baseline_extractor_rerun": false,
+  "dataset": {
+    "verified_files": 86,
+    "verified_bytes": 4026677154,
+    "manifest_sha256": "637a56ab07d01ba03a6c0038e3038545ab3135dfb71f39565f43a19f59a3dd31"
+  },
+  "native_summary_rounding": [
+    {
+      "metric": "s1238/openrcx/coupling/mean",
+      "recomputed": -0.461,
+      "published": -0.462,
+      "bound_pp": 0.001
+    },
+    {
+      "metric": "s9234/openrcx/coupling/std",
+      "recomputed": 1.666,
+      "published": 1.665,
+      "bound_pp": 0.001
+    }
+  ],
+  "native_observations_reanalyzed": true,
+  "native_qor_observations": 30,
+  "native_qor_signed_differences": 120,
+  "blackparrot_run_resources": {
+    "max_rss_kib": 268863212,
+    "wall_time": "50:01.83",
+    "note": "Whole one-command process tree; maximum RSS reported by GNU time, not a summed simultaneous-memory measurement."
+  }
+}

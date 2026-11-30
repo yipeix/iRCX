@@ -1,0 +1,125 @@
+{
+  "wall_s": 5.103649444878101,
+  "user_s": 4.931194,
+  "system_s": 0.1325,
+  "maxrss_kib": 36860,
+  "returncode": 0,
+  "status": "completed",
+  "log_bytes": 21043,
+  "fixture": {
+    "name": "fc3d_W40_L10",
+    "solver": "fc3d",
+    "dimension": 3,
+    "half_window_um": 40.0,
+    "length_um": 10.0,
+    "input": "evidence/synthetic/W40/L10/wires.lst",
+    "boxes": [
+      {
+        "name": "target",
+        "bounds": [
+          -0.5,
+          0.0,
+          1.0,
+          0.5,
+          10.0,
+          2.0
+        ]
+      },
+      {
+        "name": "neighbor1",
+        "bounds": [
+          -2.5,
+          0.0,
+          1.0,
+          -1.5,
+          10.0,
+          2.0
+        ]
+      },
+      {
+        "name": "neighbor2",
+        "bounds": [
+          1.5,
+          0.0,
+          1.0,
+          2.5,
+          10.0,
+          2.0
+        ]
+      },
+      {
+        "name": "ground",
+        "bounds": [
+          -40.0,
+          -40.0,
+          -0.5,
+          40.0,
+          50.0,
+          0.0
+        ]
+      }
+    ],
+    "panels": 24
+  },
+  "accuracy": 0.005,
+  "threads": 1,
+  "physics": {
+    "complete_matrices": 10,
+    "last_relative_change": 0.00429012,
+    "refined_panels": 4752,
+    "iteration_converged": true,
+    "last_attempted_panels": 4752,
+    "last_complete_matrix_panels": 4752,
+    "names": [
+      "g1_target",
+      "g2_neighbor1",
+      "g3_neighbor2",
+      "g4_ground"
+    ],
+    "matrix_F": [
+      [
+        5.44647e-16,
+        -1.43978e-16,
+        -1.43865e-16,
+        -2.52513e-16
+      ],
+      [
+        -1.43997e-16,
+        4.90601e-16,
+        -1.11768e-17,
+        -3.29425e-16
+      ],
+      [
+        -1.43858e-16,
+        -1.11528e-17,
+        4.90661e-16,
+        -3.2959e-16
+      ],
+      [
+        -2.52646e-16,
+        -3.29394e-16,
+        -3.294e-16,
+        4.45906e-15
+      ]
+    ],
+    "finite": true,
+    "max_asymmetry_fraction": 4.2609877418112556e-05,
+    "minimum_diagonal_F": 4.90601e-16,
+    "max_positive_offdiagonal_F": 0.0,
+    "minimum_row_sum_F": 4.291000000000034e-18,
+    "row_asymmetry_fraction_of_own_diagonal": {
+      "g1_target": 0.0002441948638292622,
+      "g2_neighbor1": 6.318780434617817e-05,
+      "g3_neighbor2": 0.00038723273298674443,
+      "g4_ground": 4.2609877418112556e-05
+    },
+    "physical_check": "report_signs_and_asymmetry_no_silent_clipping"
+  },
+  "screen": {
+    "accepted": true,
+    "reasons": [],
+    "print_roundoff_relative": 5e-06,
+    "scope": "convergence and signs only; symmetry remains separately reported, not an absolute-error certificate"
+  },
+  "matrix_units": "F"
+}

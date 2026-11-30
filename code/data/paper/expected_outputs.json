@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "description": "Original adopted SPEF identities; full output comparison ignores only timestamp, vendor and name escapes. No prediction is generated from these records.",
+  "cases": {
+    "s713": {
+      "top": "s713",
+      "spef": "cases/s713/spef/s713_typical_25C.spef",
+      "original_spef_sha256": "6689da21edab1c383d2c8f99aca6a8251d234c8175968e37651a702e9dbb4248",
+      "spef_identity": {
+        "sha256": "4800cc1bf589c8e2428705f9b746e9aa3b54ac1c5ed30d67dedcfb9b7591e240",
+        "nets": 121,
+        "resistors": 1926,
+        "capacitance_records": 16708
+      }
+    },
+    "s1238": {
+      "top": "s1238",
+      "spef": "cases/s1238/spef/s1238_typical_25C.spef",
+      "original_spef_sha256": "4998f24997531458ad7b37386a1b284e9164d9160b83cbd83db0a62a18c52d96",
+      "spef_identity": {
+        "sha256": "3a34595199a8a9a7a11f356fde8706436dd2d9e4dfaf4342e44339663214aae4",
+        "nets": 290,
+        "resistors": 6973,
+        "capacitance_records": 86992
+      }
+    },
+    "s1488": {
+      "top": "s1488",
+      "spef": "cases/s1488/spef/s1488_typical_25C.spef",
+      "original_spef_sha256": "a6029c86a3105000b92f573735b0fd966e2052a710c6316c53ca2bb75087d32d",
+      "spef_identity": {
+        "sha256": "4278f844c7f82a8416dc797e3439d338b2f7e3986c3198a04c921eb5971e75ea",
+        "nets": 325,
+        "resistors": 8939,
+        "capacitance_records": 131273
+      }
+    },
+    "s5378": {
+      "top": "s5378",
+      "spef": "cases/s5378/spef/s5378_typical_25C.spef",
+      "original_spef_sha256": "d77a0df860c2c49af2f730a2ad7201985cb6aa704a113b5f3784d520d59dad85",
+      "spef_identity": {
+        "sha256": "1a18fc45ad4c36da4b7325012431250ccf578dc23181aa416ad3c5e8fc10583b",
+        "nets": 774,
+        "resistors": 17220,
+        "capacitance_records": 214224
+      }
+    },
+    "s9234": {
+      "top": "s9234",
+      "spef": "cases/s9234/spef/s9234_typical_25C.spef",
+      "original_spef_sha256": "0e22614d1665a9a9512bb139999a54a30ec453636e06c13fc05f8de4be45b1c6",
+      "spef_identity": {
+        "sha256": "ee42c6899c4d1cf48430c8c1bf03a483bcc4d708c8b98e890b1e9dd1ae082695",
+        "nets": 577,
+        "resistors": 12193,
+        "capacitance_records": 143646
+      }
+    },
+    "s13207": {
+      "top": "s13207",
+      "spef": "cases/s13207/spef/s13207_typical_25C.spef",
+      "original_spef_sha256": "79ecaf0810b8b52d6590c96af64de635ba952e488f64887b13d20a634a468895",
+      "spef_identity": {
+        "sha256": "5c8beb86c2bca9ec5b0775e1de46f91d2687578b1d9f6dc810d1044d07e0d9bb",
+        "nets": 636,
+        "resistors": 11802,
+        "capacitance_records": 109883
+      }
+    },
+    "s15850": {
+      "top": "s15850",
+      "spef": "cases/s15850/spef/s15850_typical_25C.spef",
+      "original_spef_sha256": "2c4f3db7d588fdfbb12e8ef97ee03c2df7daf474ef5964c0a083882f0f20299d",
+      "spef_identity": {
+        "sha256": "c64a68ddd823db2369d1e1ba4af245fafa5c3a4aa30d7fda5090515bee316f99",
+        "nets": 1925,
+        "resistors": 40442,
+        "capacitance_records": 451380
+      }
+    },
+    "s35932": {
+      "top": "s35932",
+      "spef": "cases/s35932/spef/s35932_typical_25C.spef",
+      "original_spef_sha256": "eef9070c4ef895dc5aa5050585f431b31dd121791206970f95969c7818d8c11f",
+      "spef_identity": {
+        "sha256": "b1231d4b6d5ef3653f5c7270a4297749a728a3031c73e82a55af3ef9f1858c8c",
+        "nets": 5837,
+        "resistors": 120975,
+        "capacitance_records": 1389806
+      }
+    },
+    "s38417": {
+      "top": "s38417",
+      "spef": "cases/s38417/spef/s38417_typical_25C.spef",
+      "original_spef_sha256": "5b42b869fcb07646aadcacb69e9b260db9548018aa898deb6d1b21d4a8975512",
+      "spef_identity": {
+        "sha256": "50fb5e6350086155c46ce28bf954bf14bd8acfbb2009699806c79cbec0069ef3",
+        "nets": 5573,
+        "resistors": 121868,
+        "capacitance_records": 1327060
+      }
+    },
+    "s38584": {
+      "top": "s38584",
+      "spef": "cases/s38584/spef/s38584_typical_25C.spef",
+      "original_spef_sha256": "ea200e1745bcd0d4caaf9a95afc98c1f8411eaaa146b21cc808fa516bb4f6ba5",
+      "spef_identity": {
+        "sha256": "27107cd6faf0e38f3d86bd0f469f9209ad0ab87701beb25109819757ea3f5307",
+        "nets": 6585,
+        "resistors": 139416,
+        "capacitance_records": 1624528
+      }
+    },
+    "nvdla": {
+      "top": "NV_NVDLA_partition_c",
+      "spef": "cases/nvdla/spef/NV_NVDLA_partition_c_typical_25C.spef",
+      "original_spef_sha256": "c7255b0381207e9d526799298a42c143f952ee81b06ef403a32b0c485043aa09",
+      "spef_identity": {
+        "sha256": "611d05e33ea6b50fd60422781fefa2b788c1a49587cdb9022dda56613bc8ae17",
+        "nets": 159982,
+        "resistors": 3539007,
+        "capacitance_records": 45676526
+      }
+    },
+    "ariane": {
+      "top": "ariane",
+      "spef": "cases/ariane/spef/ariane_typical_25C.spef",
+      "original_spef_sha256": "55cdbd4c670a8ea040e678e8535ea6e0c160ba4e96e80af864c69e0b5986ec3f",
+      "spef_identity": {
+        "sha256": "c07909ddb6bf33953a981bcba92d754b260e51bcec72ea589dc679ac51528691",
+        "nets": 127361,
+        "resistors": 3135994,
+        "capacitance_records": 37925446
+      }
+    },
+    "blackparrot": {
+      "top": "bsg_chip",
+      "spef": "cases/blackparrot/spef/bsg_chip_typical_25C.spef",
+      "original_spef_sha256": "eaf367852baed3ad4be18c2acad8cf7434a4042a0d0b1073fc56e416d5f9b039",
+      "spef_identity": {
+        "sha256": "65da94c557a4f4627fb3093cf467a76127f03affb82f68d229b84ac7fb2a5ff3",
+        "nets": 867154,
+        "resistors": 21595771,
+        "capacitance_records": 273488777
+      }
+    }
+  }
+}

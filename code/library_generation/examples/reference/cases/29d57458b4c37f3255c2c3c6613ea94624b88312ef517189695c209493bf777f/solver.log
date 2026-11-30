@@ -1,0 +1,111 @@
+${FASTERCap_BUILD_SOURCE}/wxWidgets/src/common/platinfo.cpp(171): assert "Assert failure" failed in InitForCurrentPlatform(): failed to initialize wxPlatformInfo
+Running FasterCap version 6.0.7
+Copyright 2019 FastFieldSolvers S.R.L. http://www.fastfieldsolvers.com, All Rights reserved
+Starting capacitance extraction with the following parameters:
+Input file: section.lst
+Auto calculation with max error: 0.01
+Remark: Auto option overrides all other Manual settings
+
+2D Solver Engine invoked
+Solution scheme (-g): Collocation, GMRES tolerance (-t): 0.005
+Out-of-core free memory to link memory condition (-f): 5
+Potential interaction coefficient to mesh refinement ratio (-d): 1
+Mesh curvature (-mc): 3
+Number of input panels to solver engine: 892
+
+Iteration number #0 ***************************
+
+***************************************
+Refining the geometry.. 
+Refinement completed
+Mesh refinement (-m): 1e+32
+***************************************
+Computing the links.. 
+Number of panels after refinement: 892
+Number of links to be computed: 1782
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 
+Capacitance matrix is:
+Dimension 1 x 1
+g1_w0  1.09948e-11 
+
+
+Solve statistics:
+Number of input panels: 892 of which 892 conductors and 0 dielectric
+Number of input panels to solver engine: 892
+Number of panels after refinement: 892
+Number of potential estimates: 2673
+Number of links: 2674 (uncompressed 795664, compression ratio is 99.7%)
+Max recursion level: 12
+Max Mesh relative refinement value: 0.00533101
+Iteration time: 0.006442s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 16923 kilobytes
+
+Iteration number #1 ***************************
+
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.00376959
+***************************************
+Computing the links.. 
+Number of panels after refinement: 1024
+Number of links to be computed: 630172
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+Capacitance matrix is:
+Dimension 1 x 1
+g1_w0  1.3123e-11 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.161635
+
+Solve statistics:
+Number of input panels: 892 of which 892 conductors and 0 dielectric
+Number of input panels to solver engine: 892
+Number of panels after refinement: 1024
+Number of potential estimates: 945258
+Number of links: 631196 (uncompressed 1048576, compression ratio is 39.8%)
+Max recursion level: 22
+Max Mesh relative refinement value: 0.00376372
+Iteration time: 0.098344s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 17027 kilobytes
+
+Iteration number #2 ***************************
+
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.00266135
+***************************************
+Computing the links.. 
+Number of panels after refinement: 1278
+Number of links to be computed: 1092700
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+Capacitance matrix is:
+Dimension 1 x 1
+g1_w0  1.30988e-11 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.00231044
+
+Solve statistics:
+Number of input panels: 892 of which 892 conductors and 0 dielectric
+Number of input panels to solver engine: 892
+Number of panels after refinement: 1278
+Number of potential estimates: 1639050
+Number of links: 1093978 (uncompressed 1633284, compression ratio is 33.0%)
+Max recursion level: 24
+Max Mesh relative refinement value: 0.00266069
+Iteration time: 0.161981s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 33556 kilobytes
+
+Total allocated memory: 33556 kilobytes
+Total time: 0.370069s (0 days, 0 hours, 0 mins, 0 s)
+
+

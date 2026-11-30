@@ -1,0 +1,133 @@
+Start testing: Nov 21 16:25 CST
+----------------------------------------------------------
+1/8 Testing: geometry_integral
+1/8 Test: geometry_integral
+Command: "${BUILD}/geometric_scale_test"
+Directory: ${BUILD}
+"geometry_integral" start time: Nov 21 16:25 CST
+Output:
+----------------------------------------------------------
+geometric scale checks passed
+<end of output>
+Test time =   6.12 sec
+----------------------------------------------------------
+Test Passed.
+"geometry_integral" end time: Nov 21 16:26 CST
+"geometry_integral" time elapsed: 00:00:06
+----------------------------------------------------------
+
+2/8 Testing: finite_lookup
+2/8 Test: finite_lookup
+Command: "${BUILD}/finite_table_test" "${BUILD}/finite-fixture.captab"
+Directory: ${BUILD}
+"finite_lookup" start time: Nov 21 16:26 CST
+Output:
+----------------------------------------------------------
+finite table tests passed
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"finite_lookup" end time: Nov 21 16:26 CST
+"finite_lookup" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/8 Testing: finite_intervals
+3/8 Test: finite_intervals
+Command: "${BUILD}/finite_neighbors_test"
+Directory: ${BUILD}
+"finite_intervals" start time: Nov 21 16:26 CST
+Output:
+----------------------------------------------------------
+finite interval tests passed
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"finite_intervals" end time: Nov 21 16:26 CST
+"finite_intervals" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/8 Testing: base_lookup
+4/8 Test: base_lookup
+Command: "${BUILD}/table_test" "${BUILD}/base-fixture.captab"
+Directory: ${BUILD}
+"base_lookup" start time: Nov 21 16:26 CST
+Output:
+----------------------------------------------------------
+table exact, unseen, reflection, fallback, malformed and concurrent queries passed
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"base_lookup" end time: Nov 21 16:26 CST
+"base_lookup" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/8 Testing: missing_solver_stops
+5/8 Test: missing_solver_stops
+Command: "${BUILD}/solver_missing_test"
+Directory: ${BUILD}
+"missing_solver_stops" start time: Nov 21 16:26 CST
+Output:
+----------------------------------------------------------
+No 2-D field solver configured: set CAPTAB_SOLVER_CONFIG or use run.sh
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"missing_solver_stops" end time: Nov 21 16:26 CST
+"missing_solver_stops" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/8 Testing: synthetic_process
+6/8 Test: synthetic_process
+Command: "${BUILD}/library_generation/process_dump" "${SOURCE}/library_generation/examples/synthetic.itf" "${BUILD}/synthetic-process.txt"
+Directory: ${BUILD}
+"synthetic_process" start time: Nov 21 16:26 CST
+Output:
+----------------------------------------------------------
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"synthetic_process" end time: Nov 21 16:26 CST
+"synthetic_process" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/8 Testing: solver_gateway
+7/8 Test: solver_gateway
+Command: "/usr/bin/python3" "-B" "${SOURCE}/tests/solver_gateway_check.py" "${BUILD}/library_generation/base_characterize" "${BUILD}/library_generation/fallback_characterize"
+Directory: ${BUILD}
+"solver_gateway" start time: Nov 21 16:26 CST
+Output:
+----------------------------------------------------------
+requests 1 fallback 0
+field solver: solver exited 42; see /tmp/captab gateway with spaces ux4515yl/cases/02548e08b109004c5ad49dece830962cae3cdbb30a3b810aa8b15272bb53af00/solver.log
+requests 1 fallback 1
+Gateway protocol, units, grounded context, paths with spaces and failure checks passed
+<end of output>
+Test time =   0.93 sec
+----------------------------------------------------------
+Test Passed.
+"solver_gateway" end time: Nov 21 16:26 CST
+"solver_gateway" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/8 Testing: pipeline_contract
+8/8 Test: pipeline_contract
+Command: "/usr/bin/python3" "-B" "${SOURCE}/tests/pipeline_check.py" "${BUILD}/library_generation"
+Directory: ${BUILD}
+"pipeline_contract" start time: Nov 21 16:26 CST
+Output:
+----------------------------------------------------------
+Pipeline success, hashes, overwrite protection and failure publication checks passed
+<end of output>
+Test time =   7.97 sec
+----------------------------------------------------------
+Test Passed.
+"pipeline_contract" end time: Nov 21 16:26 CST
+"pipeline_contract" time elapsed: 00:00:07
+----------------------------------------------------------
+
+End testing: Nov 21 16:26 CST

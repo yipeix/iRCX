@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-21",
+  "status": "passed",
+  "scope": "Current OpenRCX release extension: 13 exact archived baseline SPEFs, 58 checks and fresh s713 extraction. Historical all-13 and sanitizer validation applies to the unchanged extraction implementation; see validation_basis.",
+  "source_sha256": "74907088966ef8a40fa33c59a0dac6b0eac1b3a38ced30f053287bd36b1f4759",
+  "compiled_source_sha256": "4e10288853207dd0dd9e79756c10d046b29e881c0a58375afcb3bbc6f471c416",
+  "python_release_tests": 45,
+  "python_preparation_tests": 4,
+  "cpp_and_process_tests": 9,
+  "total_tests": 58,
+  "address_sanitizer": {
+    "status": "passed",
+    "tests": 9,
+    "scope": "Prior run on identical compiled sources; not rerun for this data/packaging addition"
+  },
+  "undefined_behavior_sanitizer": {
+    "status": "passed",
+    "tests": 9,
+    "scope": "Prior run on identical compiled sources; not rerun for this data/packaging addition"
+  },
+  "full_chip_designs_verified": 13,
+  "original_solver_sources_distributed": 0,
+  "field_solver_compatibility_headers": 3,
+  "origin_bindings_in_release": 305,
+  "dataset": {
+    "verified_files": 100,
+    "verified_bytes": 8208708144,
+    "manifest_sha256": "59280cbb19b2bd6a99e1661141c52eff4421bdea20608c70c1eebff3effd4ec8"
+  },
+  "native_observation_analysis": "all 13 capacitance populations; ten-design endpoints and 120 signed QoR differences",
+  "native_summary_rounding": [
+    {
+      "metric": "s1238/openrcx/coupling/mean",
+      "recomputed": -0.461,
+      "published": -0.462,
+      "bound_pp": 0.001
+    },
+    {
+      "metric": "s9234/openrcx/coupling/std",
+      "recomputed": 1.666,
+      "published": 1.665,
+      "bound_pp": 0.001
+    }
+  ],
+  "physical_example": {
+    "record": "library_generation/examples/reference/reproduction.json",
+    "backend": "FasterCap 6.0.7",
+    "base_rows": 64,
+    "paired_rows": 32,
+    "actual_solves": 126,
+    "failed_target_solves": 0,
+    "paired_quarantines": 0,
+    "auxiliary_matrix_sign_diagnostic_cases": 3,
+    "training_queries_exact": 96
+  },
+  "raphael": {
+    "interface": true,
+    "actual_solver_validated": false,
+    "reason": "Installation unavailable; user explicitly requested skipping validation"
+  },
+  "independent_review": "no unresolved Critical or Important findings",
+  "full_chip_record": "provenance/reproduction.json",
+  "archive_audit": "Recorded separately beside the final zip to avoid a self-referential archive hash",
+  "full_suite_rerun_for_this_extension": false,
+  "fresh_current_release_extraction_cases": [
+    "s713"
+  ],
+  "validation_basis": {
+    "extension": "provenance/openrcx_release.json",
+    "historical_verification": "provenance/reproduction/pre-openrcx-verification.json",
+    "historical_verification_sha256": "a3b5bc988f0e68d311d091c29cf399c736c302a666ad85de3da965ba7deafd30",
+    "historical_full_chip_record": "provenance/reproduction.json",
+    "compiled_source_unchanged": true
+  },
+  "openrcx_baseline_spefs_verified": 13,
+  "openrcx_baseline_bytes": 4182020612,
+  "historical_full_suite_threads": 64
+}

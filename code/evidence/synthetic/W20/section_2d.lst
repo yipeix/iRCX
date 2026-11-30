@@ -1,0 +1,17 @@
+* 2D three wires over a finite-width ground conductor
+S target -0.5 1 0.5 1
+S target 0.5 1 0.5 2
+S target 0.5 2 -0.5 2
+S target -0.5 2 -0.5 1
+S neighbor1 -2.5 1 -1.5 1
+S neighbor1 -1.5 1 -1.5 2
+S neighbor1 -1.5 2 -2.5 2
+S neighbor1 -2.5 2 -2.5 1
+S neighbor2 1.5 1 2.5 1
+S neighbor2 2.5 1 2.5 2
+S neighbor2 2.5 2 1.5 2
+S neighbor2 1.5 2 1.5 1
+S ground -20 -0.5 20 -0.5
+S ground 20 -0.5 20 0
+S ground 20 0 -20 0
+S ground -20 0 -20 -0.5

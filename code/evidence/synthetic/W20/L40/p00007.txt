@@ -1,0 +1,2 @@
+0 controlled planar stack
+Q neighbor1 -2.5 0 1 -1.5 0 1 -1.5 40 1 -2.5 40 1

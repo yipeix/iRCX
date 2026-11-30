@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-22",
+  "status": "passed",
+  "scope": "Add the 13 complete original StarRC reference SPEFs and download/comparison guidance. Data, documentation and release metadata only; no production or test source changes and no new extraction/STA/field-solver run.",
+  "source_sha256": "74907088966ef8a40fa33c59a0dac6b0eac1b3a38ced30f053287bd36b1f4759",
+  "compiled_source_sha256": "4e10288853207dd0dd9e79756c10d046b29e881c0a58375afcb3bbc6f471c416",
+  "dataset": {
+    "verified_files": 114,
+    "verified_bytes": 29401422294,
+    "manifest_sha256": "7c589c88e904dd0659830abde5f7816d9e9ba82b313ce689274e473c082577fc"
+  },
+  "fresh_checks": {
+    "release_boundary_tests": 8,
+    "log": "provenance/starrc-release-checks.log",
+    "log_sha256": "af72439959cbe402cd1fc6dc8cae66563177fcc3f49277bda1aeb98209c93b0c",
+    "dataset_verification": "tools/paper_data.py: all 114 entries passed"
+  },
+  "validation_basis": {
+    "previous_release": "provenance/reproduction/pre-starrc-verification.json",
+    "previous_release_sha256": "dca6c90f3413b2c88a7293b00da10503fe90b0c1483ec35fd8823e116f4ec1f5",
+    "historical_13_design_extraction": "provenance/reproduction.json",
+    "historical_openrcx_extension": "provenance/openrcx_release.json",
+    "extraction_source_unchanged": true,
+    "full_extraction_rerun": false,
+    "sanitizers_rerun": false,
+    "commercial_reference_or_sta_rerun": false,
+    "field_solver_rerun": false
+  },
+  "starrc_reference_spefs_verified": 13,
+  "starrc_reference_bytes": 21192705735,
+  "openrcx_baseline_spefs_verified": 13,
+  "openrcx_baseline_bytes": 4182020612,
+  "original_solver_sources_distributed": 0,
+  "field_solver_compatibility_headers": 3,
+  "extension": "provenance/starrc_release.json",
+  "archive_audit": "Recorded separately beside the completed archive, including all-member checks and reconstruction from GitHub-sized parts.",
+  "raphael": {
+    "interface": true,
+    "actual_solver_validated": false,
+    "reason": "Installation unavailable; user requested skipping validation"
+  },
+  "paper_version_binding": "provenance/paper_release.json",
+  "paper_tag": "paper-v1-20261103"
+}

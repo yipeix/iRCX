@@ -1,0 +1,526 @@
+{
+  "validated": true,
+  "cases": {
+    "s713": {
+      "seconds": [
+        20.27,
+        19.74,
+        19.66
+      ],
+      "median_seconds": 19.74,
+      "max_rss_kib": [
+        1806336,
+        1806336,
+        1806336
+      ],
+      "records": {
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s713/t1_r1/run.json": "9b7e92d70244d7076189cae29e9ec87844ddf46e52cafce6ceb24be97707bceb",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s713/t1_r2/run.json": "6219f6e22d959952380a19a217b4d4391dd261b5ad575830cb8df9656449196d",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s713/t1_r3/run.json": "b0732e8a1d97a0bcb4fdced23adbb18e0e3399f7ba1a9b67c55444244327a589"
+      }
+    },
+    "s1238": {
+      "seconds": [
+        21.52,
+        21.38,
+        21.35
+      ],
+      "median_seconds": 21.38,
+      "max_rss_kib": [
+        1818624,
+        1818624,
+        1818624
+      ],
+      "records": {
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s1238/t1_r1/run.json": "c049da066fa8c5866a379463808fce6bb1301cf8a8131579d5c61cfc34036d74",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s1238/t1_r2/run.json": "e5138dc0f1cf982960baa99f4f0e2004e7c81a4113928d9ac1876b72ba6675dc",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s1238/t1_r3/run.json": "557d2a51a7685ec36c389ef38cce930c1498840f89ffed1a4556b54cfbd13cf8"
+      }
+    },
+    "s1488": {
+      "seconds": [
+        23.02,
+        22.5,
+        22.26
+      ],
+      "median_seconds": 22.5,
+      "max_rss_kib": [
+        1824768,
+        1824768,
+        1824768
+      ],
+      "records": {
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s1488/t1_r1/run.json": "da4e5757915d85ea91732335b005d1dbe40e1cf2bec0a606c18be98a5f5d2d66",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s1488/t1_r2/run.json": "c8f254e830344317fc012faa10ced5fe9ad94e003b945f9fa5954cd50864d2c6",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s1488/t1_r3/run.json": "99933a171b755ee0c53178acb66d5ce5a529e8f2536da01f4b49dff78be006ae"
+      }
+    },
+    "s5378": {
+      "seconds": [
+        27.07,
+        27.15,
+        25.22
+      ],
+      "median_seconds": 27.07,
+      "max_rss_kib": [
+        1870184,
+        1870184,
+        1869668
+      ],
+      "records": {
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s5378/t1_r1/run.json": "b47cec04639f8b57dc615ac317d710b0053ebb49072e13e3c3e7caf59619f871",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s5378/t1_r2/run.json": "f446687b129988d7feafd353dc64004b654a2598e0a0311a519247cc212e4119",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s5378/t1_r3/run.json": "cf453b1de447f5fc24cc24121899054dc912d8d4ef473f73e6157ad336452bea"
+      }
+    },
+    "s9234": {
+      "seconds": [
+        26.33,
+        23.63,
+        23.74
+      ],
+      "median_seconds": 23.74,
+      "max_rss_kib": [
+        1836128,
+        1836128,
+        1836072
+      ],
+      "records": {
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s9234/t1_r1/run.json": "25eca2ae217cde9d0f97c35a907ea8eec09412865993d84fc4c996fb91205dae",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s9234/t1_r2/run.json": "5847cdfaf13b2c806281846fec7b7772158b54cbaa61172f5e5d7fda66767dc5",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s9234/t1_r3/run.json": "59e965b25e28322661f5dcb5d61f54f4f6e5f41efc0b95240ea059de49687855"
+      }
+    },
+    "s13207": {
+      "seconds": [
+        25.25,
+        23.28,
+        22.56
+      ],
+      "median_seconds": 23.28,
+      "max_rss_kib": [
+        1833312,
+        1833092,
+        1833096
+      ],
+      "records": {
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s13207/t1_r1/run.json": "d6c327b80d728ab3e33ece9caad92b688ff303d76297adf0d92947bae39aeae5",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s13207/t1_r2/run.json": "f4592461e587a4859b91de16d4891aa945c685d210738ce9f8c6c1711976c4e0",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s13207/t1_r3/run.json": "ead2d16780f9e9c4cf4ab793178d1259b6bc1c2a78f51f9a30973a4041374271"
+      }
+    },
+    "s15850": {
+      "seconds": [
+        35.24,
+        33.44,
+        33.24
+      ],
+      "median_seconds": 33.44,
+      "max_rss_kib": [
+        2135568,
+        2135420,
+        2135568
+      ],
+      "records": {
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s15850/t1_r1/run.json": "4156a9d8c43cf28214f946ee8bee5e65d875be6ddbe2f451dd5d7e7aa547e79e",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s15850/t1_r2/run.json": "77776c4352697152b593db39f452e605dd1619806c1b36b810511cfd09eab3e2",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s15850/t1_r3/run.json": "a5bc33612fccf25551be6dac4e37befb824fb207daa8f6bba130244dc00f869b"
+      }
+    },
+    "s35932": {
+      "seconds": [
+        70.92,
+        69.33,
+        68.58
+      ],
+      "median_seconds": 69.33,
+      "max_rss_kib": [
+        3066376,
+        3066892,
+        3065596
+      ],
+      "records": {
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s35932/t1_r1/run.json": "1a63581ef4f9d436652520c0333d9089ecfa26a8c0a81ca28cb6430f6c06ce32",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s35932/t1_r2/run.json": "b5ee520f363fe9fe3c12dc4cc2e557308f56d16f98ded1c1e29bb73c6203d9f8",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s35932/t1_r3/run.json": "eab659d25a44429c62c646fea231d2cd4df6cc17a429a789d29580a79916c2d9"
+      }
+    },
+    "s38417": {
+      "seconds": [
+        66.3,
+        64.82,
+        65.23
+      ],
+      "median_seconds": 65.23,
+      "max_rss_kib": [
+        2948780,
+        2948740,
+        2948400
+      ],
+      "records": {
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s38417/t1_r1/run.json": "1efdacb82b0b35b3344cde17c3e9f2e49bf86b0daec4bba46958b9b9b1018829",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s38417/t1_r2/run.json": "1def00f7d072dfc542221ff5b5de9ef22522f5c6f5f472ee0bf46ed620b09617",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s38417/t1_r3/run.json": "a6d16f3ceb32144e05f2b9435bec4a748e4174790d488167c33f580f4f44af33"
+      }
+    },
+    "s38584": {
+      "seconds": [
+        76.83,
+        77.18,
+        77.71000000000001
+      ],
+      "median_seconds": 77.18,
+      "max_rss_kib": [
+        3216068,
+        3213380,
+        3213380
+      ],
+      "records": {
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s38584/t1_r1/run.json": "f5ae6ed7aa51e85b14439dd8c486d5ac4549159f883a54a1c955d4cc33c9137f",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s38584/t1_r2/run.json": "b9420b31bfe38b191f6693acfaa7d30459bf22646fa29f4f807db459ea303e39",
+        "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/xlayer/s38584/t1_r3/run.json": "192c6959fec6c9807827bcf4b8ba8bcfa59153388c4048117c6360c96f8d973b"
+      }
+    }
+  },
+  "baselines": {
+    "iccad": {
+      "s713": {
+        "seconds": [
+          22.94,
+          21.36,
+          21.41
+        ],
+        "median_seconds": 21.41,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s713/run.json": "b25153be6689944d81992345766e646714ca332f1a4a0e811cc25df863eae017",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s713/run.json": "c7e7cba6dc63bd2bd3c80831e5779f30ce44dab56c6e5973be5bf6bfb129c064",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s713/run.json": "395c24510e5c154890167ba8891cd3e971d86b9a6b5d856d43143b5a8e067210"
+        }
+      },
+      "s1238": {
+        "seconds": [
+          36.0,
+          36.13,
+          36.01
+        ],
+        "median_seconds": 36.01,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s1238/run.json": "4f80dce0a365e934b9080e145c096aeff9abe79fa18f44d4414fad5294d65a17",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s1238/run.json": "5065c3c484fc0ecdd32137dd81ed86f357138d52c9f34f546c6568b8465f8154",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s1238/run.json": "e5207c257774e65b0843b2a70cddfd9742c0b42f8a6a19e211d7677456232021"
+        }
+      },
+      "s1488": {
+        "seconds": [
+          43.03,
+          42.66,
+          42.7
+        ],
+        "median_seconds": 42.7,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s1488/run.json": "55767b20a100800e456bf9753a23d2e1f1665aa888c18dbafb664c0e179fff90",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s1488/run.json": "1b6eb29106f858249580183a4274f062ec68b463d8e4e0903e9722bcf9841e7d",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s1488/run.json": "e4d1847bb0139396f46c9c82231a95c85f8232a7007715a34b81a4ca9c30169e"
+        }
+      },
+      "s5378": {
+        "seconds": [
+          53.55,
+          53.42,
+          53.29
+        ],
+        "median_seconds": 53.42,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s5378/run.json": "564ad4e76b098317ba07c1b0dd17d0a9d3b169a10f1f6ebdffefa7095c23f4ea",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s5378/run.json": "dbba463fa6bca99d9ebde8fdf9324aab837e75c5b22fa7b6ccdea7062ac823e2",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s5378/run.json": "af23dc7ec4349eed440d0674e00e296da0d57f1a0aa2e91979a8dd710127386d"
+        }
+      },
+      "s9234": {
+        "seconds": [
+          41.03,
+          41.52,
+          41.29
+        ],
+        "median_seconds": 41.29,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s9234/run.json": "6009d7fe6fee85f186ae10d85d7e6d1f3e1a3939e75e9eeb67c0a59865fdcf2c",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s9234/run.json": "51ba741ba4dec6116ea5b69cee21bffeec15cfcb27fcc8c95c71ac8dae2eb6bd",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s9234/run.json": "2f30b9d80f9c92fa844966a5714596653ce68cb48237adc47185faec62f75c46"
+        }
+      },
+      "s13207": {
+        "seconds": [
+          35.87,
+          35.96,
+          35.9
+        ],
+        "median_seconds": 35.9,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s13207/run.json": "4929ac8f511fa0d0b0abcec7337d7df71a130cbd7001b72c1b5f221da15da092",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s13207/run.json": "90ea3c1e431b4976b490a65084cb34f2ede63c697d8678c09e94e3a513d5691a",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s13207/run.json": "82c16088afaece8231dc9fd7b91cb1be92c6da2914ff5598705c24e3cca307eb"
+        }
+      },
+      "s15850": {
+        "seconds": [
+          83.58,
+          82.91,
+          82.38
+        ],
+        "median_seconds": 82.91,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s15850/run.json": "9abb32620361e7fae9de9f5ecab742d3411c1385df004b70e2c9fb77d4702975",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s15850/run.json": "f5f8b45b988733859ebab10ff0dc3a8334fb01549ef1afc66fbde152e22338ee",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s15850/run.json": "a810be2ca6a821f9a1eafd3e538fc768cd2dfe76f700fd865cc8c0765622fb86"
+        }
+      },
+      "s35932": {
+        "seconds": [
+          199.25,
+          201.13,
+          198.74
+        ],
+        "median_seconds": 199.25,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s35932/run.json": "8a502c0502a68baf3307475665708c2f6e9965753a37e87cad9486d5b1f20552",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s35932/run.json": "343286eebb964e6679bdf627160ea8d35d2e2399abc4073586ed7ebb80ac9fe9",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s35932/run.json": "ce434ed90bceb09d50a53a400669c5ee8baf00763b4ea0de1c993cebd4e4f676"
+        }
+      },
+      "s38417": {
+        "seconds": [
+          199.74,
+          198.52,
+          198.38
+        ],
+        "median_seconds": 198.52,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s38417/run.json": "45979e77b87dd006ee4339c6ea936923fc5232a9adf7be46e49e6371c0dca1d6",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s38417/run.json": "db875d4d3f77176fc67fa49e3280ed27cad736ddd84756df9b1052345fb0901e",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s38417/run.json": "b6ac04a7d0cd0fd0e9ac01f4cea34c5ba20d0a9c13fc0d9cedfb2af5521acdfc"
+        }
+      },
+      "s38584": {
+        "seconds": [
+          246.18,
+          246.96,
+          248.77
+        ],
+        "median_seconds": 246.96,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s38584/run.json": "fa4179c8260be1b92b01055c7fc1c8dc1bc4576ed3e13f000e86357e10ff9263",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s38584/run.json": "d24e057ee045429842bcaeb20605e4ca3d9ac5ca0b770f6c7b4755f445a7e040",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s38584/run.json": "ddbede68b6b95485f09fe73c2ca58bd9d24d5b52617ac789ca18732e24a52ca9"
+        }
+      }
+    },
+    "openrcx": {
+      "s713": {
+        "seconds": [
+          3.5,
+          3.47,
+          3.5
+        ],
+        "median_seconds": 3.5,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s713/t1_r1/run.json": "8b2f0982b2a07a1ad0eebee4aeec25e6c1a7624a5b7e1058eb5ebfbac28f285a",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s713/t1_r2/run.json": "4362090820998454760f95930003a1eaffff90c33063e8cc42dfc65956f30a2b",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s713/t1_r3/run.json": "1e6fc2ac1077fb29d6763fba9bea0396557163551a059c1de0f493a433e4fc70"
+        }
+      },
+      "s1238": {
+        "seconds": [
+          3.48,
+          3.51,
+          3.5
+        ],
+        "median_seconds": 3.5,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s1238/t1_r1/run.json": "8f8eabdedb27a59f36deada2afab7f7f3963f418ef78288a5a427f4069c69bba",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s1238/t1_r2/run.json": "ef795ecc3100dd8aa1e1c00577117beea48f0d1aa3fd88e58f41538d1d822d56",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s1238/t1_r3/run.json": "22a11440aa009686ba4a22d2cb641128fa1d62b72b9f10307d94af7c67c7bbf8"
+        }
+      },
+      "s1488": {
+        "seconds": [
+          3.53,
+          3.54,
+          3.51
+        ],
+        "median_seconds": 3.53,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s1488/t1_r1/run.json": "962b5b6673c12d5b4e9b6c44f6031e5247ae3dcee73d789b07c184faf384c963",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s1488/t1_r2/run.json": "a9b3eb9da875fcab7a7ebf7eb6794ef7f52073a9900f2ffd3abf58daca9bc95d",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s1488/t1_r3/run.json": "b34c4c4a5bdbad8ef01e07681bd046c679fe3b1fc057301c4298217cf6a20168"
+        }
+      },
+      "s5378": {
+        "seconds": [
+          3.61,
+          3.6,
+          3.59
+        ],
+        "median_seconds": 3.6,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s5378/t1_r1/run.json": "5ade9c2d9b22c716d3132f3a103fcf8a4f04a0798a639ecd6a6381a1892e6e85",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s5378/t1_r2/run.json": "ca7c80b56e07da6c602867762537069d982f1cb0ce87dac10c71091d7f41cb5a",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s5378/t1_r3/run.json": "2c6a87da36c375539180bdce3734b13a666491a77b79cc19d47e8ae1b8e9b345"
+        }
+      },
+      "s9234": {
+        "seconds": [
+          3.52,
+          3.54,
+          3.54
+        ],
+        "median_seconds": 3.54,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s9234/t1_r1/run.json": "0008cef039a175a8f9f95c0762efea717f96002b5ce12e7fb03c44b66425769f",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s9234/t1_r2/run.json": "87f0f68b2f9661fc5201aa16a89398431b9440b01066e6bcf24dc7342c8c8e6b",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s9234/t1_r3/run.json": "ac42b26acb1f5879fbcfa4131aa845a647309d42c894e65a27893b5d4a0c1ed1"
+        }
+      },
+      "s13207": {
+        "seconds": [
+          3.54,
+          3.53,
+          3.54
+        ],
+        "median_seconds": 3.54,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s13207/t1_r1/run.json": "1b858b07499ccb3057e5098cc18b45b8c9c6f17a4303f569b2f1fef182f8eee0",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s13207/t1_r2/run.json": "2a9b579dd6a7dbf805f0e6a5c4eca59c497751956ad4750b6efd077977e79e51",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s13207/t1_r3/run.json": "4ebd6383de460458df2a43825cab58537da9788f612a9b2f9b0731f2cc55c48c"
+        }
+      },
+      "s15850": {
+        "seconds": [
+          3.86,
+          3.87,
+          3.85
+        ],
+        "median_seconds": 3.86,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s15850/t1_r1/run.json": "6188309b6b2afb9459c9a5998c5a41b6c0d5979ad78744593632bd3ed1d192f2",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s15850/t1_r2/run.json": "3a65b01ddf7516eb4dfc14185cd3180db1fc49070288dc67f987ca3592bded06",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s15850/t1_r3/run.json": "1ab2815bea5862fc0d8569b6b97d07c9422098ca40a9b8d97f806a58e026aa74"
+        }
+      },
+      "s35932": {
+        "seconds": [
+          4.8,
+          4.98,
+          4.88
+        ],
+        "median_seconds": 4.88,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s35932/t1_r1/run.json": "7a8177d55840db4b8dc43fe3528a8738200ce0e74d940e169dae67dd13b640e9",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s35932/t1_r2/run.json": "df6d74d916ce0039c2006d9879f1a5d570bf7eaaa7a54f20c28621ce074cbb3c",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s35932/t1_r3/run.json": "33ee3c342d80432f25fa09745a565729c62e60a200e4df38764c22a2ae4e2337"
+        }
+      },
+      "s38417": {
+        "seconds": [
+          4.79,
+          4.79,
+          4.79
+        ],
+        "median_seconds": 4.79,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s38417/t1_r1/run.json": "a66752c972c1392f8aa15ef33f3ff7eb3aff978f4201c69b13011b1446e11a49",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s38417/t1_r2/run.json": "5b99103758fac1b0440023711c3c3d05d6ee95848bbce1efce025046e85a5c53",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s38417/t1_r3/run.json": "3472e6ed9d927922825edfb5a32e95115d1bf1f65086edb737314fc89543e399"
+        }
+      },
+      "s38584": {
+        "seconds": [
+          5.08,
+          5.07,
+          5.08
+        ],
+        "median_seconds": 5.08,
+        "records": {
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s38584/t1_r1/run.json": "edbf74584a073a04871aa11d6dac28448d94e572f61f4d412dddae7a0a45dcdf",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s38584/t1_r2/run.json": "c6b0ae224810941d96dca48921d0ed7a167879b52a4cbd261002cc25424ce530",
+          "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/far3-paper-20261123/runtime/openrcx/s38584/t1_r3/run.json": "26d9596004db366354211c4921ba13d01ffd22c0e51f0b09fe01982bf0858ba1"
+        }
+      }
+    }
+  },
+  "totals": {
+    "iccad": 958.37,
+    "openrcx": 39.82,
+    "ircx": 382.89
+  },
+  "sources": {
+    "/nfs/share/home/xuyipei/paper/overleaf-online/evidence/table_reorganization_20261102/analysis.json": "a553226020f3a2d87cb3b1bf751c51fb546ca81c69639bdfd46a23042a0a14db",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/xlayer-paper-20261127/runtime/openrcx/results.json": "69894db94644b2729d745772eb52b036ebed8bef676b3dea0f16bdbad46c66af",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s713/run.json": "b25153be6689944d81992345766e646714ca332f1a4a0e811cc25df863eae017",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s713/time.txt": "bc972114a118ea4148aa20320446c09e555bb72781d53eb7b14483a82b1749f9",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s713/run.json": "c7e7cba6dc63bd2bd3c80831e5779f30ce44dab56c6e5973be5bf6bfb129c064",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s713/time.txt": "358c4cb2eec5f1b23b231619e91bbcbfaee0741e2a0d4138df02ae344da599aa",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s713/run.json": "395c24510e5c154890167ba8891cd3e971d86b9a6b5d856d43143b5a8e067210",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s713/time.txt": "63af83d043504387c9a4ebf335657fa63da33b197c031df1f4f57c185ac3e7bb",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s1238/run.json": "4f80dce0a365e934b9080e145c096aeff9abe79fa18f44d4414fad5294d65a17",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s1238/time.txt": "0b703660bd838645d8b1b1e90032bea6d27cf3963746b9f3d234bb54b9cbeabc",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s1238/run.json": "5065c3c484fc0ecdd32137dd81ed86f357138d52c9f34f546c6568b8465f8154",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s1238/time.txt": "2a7aa0d19d4c53b13c0399d21062632751ae6193ce442a29a485f5a6031c90e9",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s1238/run.json": "e5207c257774e65b0843b2a70cddfd9742c0b42f8a6a19e211d7677456232021",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s1238/time.txt": "ed35532571722ab1fde7e2c3171f66c4fbc0dae875ea9dabea9e5e2d1ca26720",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s1488/run.json": "55767b20a100800e456bf9753a23d2e1f1665aa888c18dbafb664c0e179fff90",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s1488/time.txt": "ea948b2c88265295b75a365e3aa5146d6acf1725a7fd8bcd9b1bb41b7803e727",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s1488/run.json": "1b6eb29106f858249580183a4274f062ec68b463d8e4e0903e9722bcf9841e7d",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s1488/time.txt": "a4519804cea1460cd1d9d653d7719677bb0415697986e7a4d26d92cde8d67c0b",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s1488/run.json": "e4d1847bb0139396f46c9c82231a95c85f8232a7007715a34b81a4ca9c30169e",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s1488/time.txt": "88ba4b5d51d38b0c0d4a625805b5c8f470b9c2a6856ce68dd918b601328ffb81",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s5378/run.json": "564ad4e76b098317ba07c1b0dd17d0a9d3b169a10f1f6ebdffefa7095c23f4ea",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s5378/time.txt": "7ca0cef036330c98920e61614e969c0886447f42a78cc25f7478124b6119c85a",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s5378/run.json": "dbba463fa6bca99d9ebde8fdf9324aab837e75c5b22fa7b6ccdea7062ac823e2",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s5378/time.txt": "d4590d2c845d01a16c84ad6f0bed4337350bbe40a490d4fd0c188b7d1f63916d",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s5378/run.json": "af23dc7ec4349eed440d0674e00e296da0d57f1a0aa2e91979a8dd710127386d",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s5378/time.txt": "4972bc179076ce33c5e4d30f51be4f6edb514d60386ca19ac41ab15298659584",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s9234/run.json": "6009d7fe6fee85f186ae10d85d7e6d1f3e1a3939e75e9eeb67c0a59865fdcf2c",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s9234/time.txt": "26e7cf92e65f33c348994728589fc69524a500d6f3d01559722d7faee15c9e56",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s9234/run.json": "51ba741ba4dec6116ea5b69cee21bffeec15cfcb27fcc8c95c71ac8dae2eb6bd",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s9234/time.txt": "3e1599cdb86efd50be73e52eef2ab37d4cb81cf73060abdeb46334f4218a1a84",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s9234/run.json": "2f30b9d80f9c92fa844966a5714596653ce68cb48237adc47185faec62f75c46",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s9234/time.txt": "85d9635200cecc31ec65ffe5e5fcfaf2a6d8b3bc98b87e867e6d097b95998d8a",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s13207/run.json": "4929ac8f511fa0d0b0abcec7337d7df71a130cbd7001b72c1b5f221da15da092",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s13207/time.txt": "39b8d68f320466d4cfbce2a438122a1fe030ad284a0d2312c69c324fc76b6764",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s13207/run.json": "90ea3c1e431b4976b490a65084cb34f2ede63c697d8678c09e94e3a513d5691a",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s13207/time.txt": "f4a1419d9f4d66f00d1c86c7d84344b163d7fee9066273159bb61ea892670c56",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s13207/run.json": "82c16088afaece8231dc9fd7b91cb1be92c6da2914ff5598705c24e3cca307eb",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s13207/time.txt": "f714e60625881880c96a8ae108c3997d8ec815b9a20d914aacdb765f11e3c1bd",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s15850/run.json": "9abb32620361e7fae9de9f5ecab742d3411c1385df004b70e2c9fb77d4702975",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s15850/time.txt": "b5768f7e0fb6ce61f2c3dff4ea7eafc7db3d52c46db9b5b639cdab1904c8165c",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s15850/run.json": "f5f8b45b988733859ebab10ff0dc3a8334fb01549ef1afc66fbde152e22338ee",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s15850/time.txt": "d8690b8aa9fed8fbe71774b1efb69a4914993e03528d2816beb6b1f47a17a409",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s15850/run.json": "a810be2ca6a821f9a1eafd3e538fc768cd2dfe76f700fd865cc8c0765622fb86",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s15850/time.txt": "e4e2b82c766620450b96a427fc89b2ae880231fce9a679bdc0f9cb3e487198df",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s35932/run.json": "8a502c0502a68baf3307475665708c2f6e9965753a37e87cad9486d5b1f20552",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s35932/time.txt": "b2a2fbe77626df7c5d437912b61210e19ecb03c2a70dd42ab94edd73c3c44579",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s35932/run.json": "343286eebb964e6679bdf627160ea8d35d2e2399abc4073586ed7ebb80ac9fe9",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s35932/time.txt": "86a351cb18846389240a992f0ce9f3411593e89143ed7e11e14362696b34d427",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s35932/run.json": "ce434ed90bceb09d50a53a400669c5ee8baf00763b4ea0de1c993cebd4e4f676",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s35932/time.txt": "6e57b31bfb4aa13ef70de5f3a8f74db6d47aaff3db28b63905b14344ac4ebe1e",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s38417/run.json": "45979e77b87dd006ee4339c6ea936923fc5232a9adf7be46e49e6371c0dca1d6",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s38417/time.txt": "ac1e42dc50549d5e0a6ee0f43d4be31ac91e3325e354932ae574a3cb64ea7bf0",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s38417/run.json": "db875d4d3f77176fc67fa49e3280ed27cad736ddd84756df9b1052345fb0901e",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s38417/time.txt": "eea73f81136cf5e530acc60202f5691c997965035b69782e8fa89f30bf1ffaa6",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s38417/run.json": "b6ac04a7d0cd0fd0e9ac01f4cea34c5ba20d0a9c13fc0d9cedfb2af5521acdfc",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s38417/time.txt": "e36e483eee4a816745a9ef94386bfa2cc3354a173050e614c7a0e926933c06fa",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s38584/run.json": "fa4179c8260be1b92b01055c7fc1c8dc1bc4576ed3e13f000e86357e10ff9263",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r1/s38584/time.txt": "160c37346ba3d198c96d1c17f973c6e39c63fe8bdd9e942aa2d01f41321b247c",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s38584/run.json": "d24e057ee045429842bcaeb20605e4ca3d9ac5ca0b770f6c7b4755f445a7e040",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r2/s38584/time.txt": "45fe8b7c3651f6959c0d1bf210d82bbb404760f39b1345f5beeef0c8b2290734",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s38584/run.json": "ddbede68b6b95485f09fe73c2ca58bd9d24d5b52617ac789ca18732e24a52ca9",
+    "/nfs/share/home/xuyipei/paper/overleaf-online/.build/refresh_20261022/local/conference_t1_r3/s38584/time.txt": "f5774f759c92701f47b193f65d6cb470aa22c63b7e46120c289890bf58bf053c"
+  },
+  "sum_median_seconds": 382.89,
+  "library_mib": 279.7397804260254,
+  "threads": 1,
+  "repeats": 3,
+  "host": "gpu07.edacluster.com",
+  "affinity": "64"
+}

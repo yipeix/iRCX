@@ -1,0 +1,26 @@
+\subsection{Larger Designs}
+\label{sec:large-designs}
+% 中文译文：我们用同一套库、同一提取器和相同的 OpenRCX 规则，另外评估三个更大的开源设计：一个深度学习加速器分区、Ariane 处理器核和 BlackParrot 多核芯片，分别匹配 159,982、127,361 和 867,154 个网络。配置与 ISCAS 设计完全相同，不随设计规模或布线风格调整。对地电容 MAE 本文为 12.15\%、10.88\%、11.89\%，OpenRCX 为 17.15\%、18.85\%、19.35\%；逐网总电容 MAE 本文为 6.53\%、6.08\%、6.41\%，OpenRCX 为 9.21\%、9.42\%、9.62\%。在双方都匹配的网络对上，耦合 MAE 相当（0.468\%、0.371\%、0.370\% 对 0.505\%、0.370\%、0.379\%）。
+With the same library, extractor, and OpenRCX rules, we evaluate three
+larger open-source designs: an NVDLA partition, the Ariane core, and the
+BlackParrot multicore chip, with 159,982, 127,361, and 867,154 matched
+nets. The configuration is identical to that used for the ISCAS designs;
+nothing is adjusted for design size or routing style. Ground MAEs are
+12.15\%, 10.88\%, and 11.89\% for our method versus 17.15\%, 18.85\%,
+and 19.35\% for OpenRCX; net-total MAEs are 6.53\%, 6.08\%, and 6.41\%
+versus 9.21\%, 9.42\%, and 9.62\% [\Cref{fig:fullchip-summary}]. On
+pairs matched by both, coupling MAE with the denominator of
+\eqref{eq:full-chip-errors} is comparable (0.468\%, 0.371\%, and 0.370\%
+versus 0.505\%, 0.370\%, and 0.379\%).
+
+\begin{figure}[!tbp]
+\centering
+\includegraphics[width=\columnwidth]{figs/fullchip_summary.pdf}
+% 中文译文：图注：全部十三个设计的全芯片电容误差，按网络数排序。(a) 逐网总电容 MAE；(b) 对地电容 MAE。两种提取器在各设计上使用相同的匹配网络。
+\caption{Full-chip capacitance errors over all thirteen designs, ordered
+by net count; shading marks the three larger designs. (a) Net-total MAE.
+(b) Ground MAE. Both extractors use the same matched nets in each design.}
+\label{fig:fullchip-summary}
+\end{figure}
+
+% 中文译文：静态时序分析验证

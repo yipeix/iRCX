@@ -1,0 +1,14 @@
+{
+  "backend": "raphael",
+  "executable": "raphael",
+  "timeout_seconds": 120,
+  "options": {
+    "accuracy": 0.01,
+    "grid_points": 10000,
+    "max_refinements": 4,
+    "half_width": 60.0,
+    "ground_z": 0.0,
+    "ground_thickness": 0.1,
+    "background_er": 1.0
+  }
+}

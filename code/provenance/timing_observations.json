@@ -1,0 +1,126 @@
+{
+  "description": "All original native QoR WNS/TNS/NVP observations for 10 designs and reference/iRCX/explicit OpenRCX; ns converted to ps; no STA rerun",
+  "files": {
+    "s713/reference": {
+      "source": "overleaf-online/.build/paper_update_20261030/pt/s713/reference/report_qor_summary_raw.rpt",
+      "sha256": "ee0a3553039703e91fca9fd5ff8807b996f8d86dba9caebf982f1cfb67527872"
+    },
+    "s713/ircx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/reports/pt/finite/s713/report_qor_summary_raw.rpt",
+      "sha256": "2b3dbb2da26405ce9d8f917c577b08f93dd883feff2dc04c77e55bc4eb633919"
+    },
+    "s713/openrcx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/tcad-additional-validation/openrcx/reports/pt/explicit/s713/report_qor_summary_raw.rpt",
+      "sha256": "9c247db3dc4aa682dc3222a930062007513cf919e866ce24a6c0630443602fc5"
+    },
+    "s1238/reference": {
+      "source": "overleaf-online/.build/paper_update_20261030/pt/s1238/reference/report_qor_summary_raw.rpt",
+      "sha256": "af3108ed4329d52ed8226b13d923d9a36ec6a76666a30122bb0e7d2e73a82f8b"
+    },
+    "s1238/ircx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/reports/pt/finite/s1238/report_qor_summary_raw.rpt",
+      "sha256": "73c7dee323df5f6ffc6e0993a371acbfe2b0e68ccb7da5762b125b33eebec0c3"
+    },
+    "s1238/openrcx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/tcad-additional-validation/openrcx/reports/pt/explicit/s1238/report_qor_summary_raw.rpt",
+      "sha256": "377e36e2a1cf41f7e80910f30c343ff72564b4f465ba70a1b4b82d67ff48471b"
+    },
+    "s1488/reference": {
+      "source": "overleaf-online/.build/paper_update_20261030/pt/s1488/reference/report_qor_summary_raw.rpt",
+      "sha256": "7b2e9111b391ec885acdfa55112c88fb38c5bd80eb90846f4fb724d7b0de26dd"
+    },
+    "s1488/ircx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/reports/pt/finite/s1488/report_qor_summary_raw.rpt",
+      "sha256": "4bfdd1959f4ec97607d72d9d319cacd06ac2ecd1b28d1cd26065ad9c696ba315"
+    },
+    "s1488/openrcx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/tcad-additional-validation/openrcx/reports/pt/explicit/s1488/report_qor_summary_raw.rpt",
+      "sha256": "19975906fad7618517d59bb356a5bfda2869b5e6d1dcb04618b16758ae766bd1"
+    },
+    "s5378/reference": {
+      "source": "overleaf-online/.build/paper_update_20261030/pt/s5378/reference/report_qor_summary_raw.rpt",
+      "sha256": "d4b5678dad3ef47385f7aac941120e112c88137c1a00c6667cad53d0cd2b3d69"
+    },
+    "s5378/ircx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/reports/pt/finite/s5378/report_qor_summary_raw.rpt",
+      "sha256": "8e16b7a4ae38469aa6c926f7ffe84697bb497aeac7e07534cb8acfcb4d6a9004"
+    },
+    "s5378/openrcx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/tcad-additional-validation/openrcx/reports/pt/explicit/s5378/report_qor_summary_raw.rpt",
+      "sha256": "b17b4351a7c57ed04914edcc20ef59747aaaaf3d2a8d662e229c2e2321db2a0c"
+    },
+    "s9234/reference": {
+      "source": "overleaf-online/.build/paper_update_20261030/pt/s9234/reference/report_qor_summary_raw.rpt",
+      "sha256": "db7e5d2854582960eee6c08ffb6aeb4b6e9497285b38cb784f05b2f74b5409fb"
+    },
+    "s9234/ircx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/reports/pt/finite/s9234/report_qor_summary_raw.rpt",
+      "sha256": "ae7a5ab7b98144ae7d29ece46e1de1b4126271e6a37f65f5090c61dffad774f0"
+    },
+    "s9234/openrcx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/tcad-additional-validation/openrcx/reports/pt/explicit/s9234/report_qor_summary_raw.rpt",
+      "sha256": "1fab7130c79278e40ebc5848ace99dd1ad2401a00b7e55c9474b4d56318aa751"
+    },
+    "s13207/reference": {
+      "source": "overleaf-online/.build/paper_update_20261030/pt/s13207/reference/report_qor_summary_raw.rpt",
+      "sha256": "798f5d7ee26396abdac593a53a3d59b0cff40cd37605db407679dbabc5adf790"
+    },
+    "s13207/ircx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/reports/pt/finite/s13207/report_qor_summary_raw.rpt",
+      "sha256": "ab1c26be0a1f0c79bc5ad2fc7d41d4a000e9f012091293ffc746173205673053"
+    },
+    "s13207/openrcx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/tcad-additional-validation/openrcx/reports/pt/explicit/s13207/report_qor_summary_raw.rpt",
+      "sha256": "3ed63bd132bbdc34d5983c498473ff67e5898e1485b05357ee18cbf6ef2c8872"
+    },
+    "s15850/reference": {
+      "source": "overleaf-online/.build/paper_update_20261030/pt/s15850/reference/report_qor_summary_raw.rpt",
+      "sha256": "7b74e8360dffef913771489c978388874e0b6c71753790c2da12091d87308bb7"
+    },
+    "s15850/ircx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/reports/pt/finite/s15850/report_qor_summary_raw.rpt",
+      "sha256": "3ae5861d01d04f6c8181e96b024f4c2720d83b6d0d8cc59e5f9c2a39cb7fd6ea"
+    },
+    "s15850/openrcx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/tcad-additional-validation/openrcx/reports/pt/explicit/s15850/report_qor_summary_raw.rpt",
+      "sha256": "093a6d02f046c705040ffa39a20d819d2343faf87dbd4a819604e5df3982f45b"
+    },
+    "s35932/reference": {
+      "source": "overleaf-online/.build/paper_update_20261030/pt/s35932/reference/report_qor_summary_raw.rpt",
+      "sha256": "508c0b28e82883730ed3f23f97cb832f8f69a8590e8d06b010e77aeecd8909aa"
+    },
+    "s35932/ircx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/reports/pt/finite/s35932/report_qor_summary_raw.rpt",
+      "sha256": "671567bbf36e6e9a7ce5c24b14bff73bf0b3276675faf7dfe06c264bfc3ca00b"
+    },
+    "s35932/openrcx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/tcad-additional-validation/openrcx/reports/pt/explicit/s35932/report_qor_summary_raw.rpt",
+      "sha256": "58072a3de5498b6872568e9049621e16d9a4fd20758e7b1344ad04b5a6eab67a"
+    },
+    "s38417/reference": {
+      "source": "overleaf-online/.build/paper_update_20261030/pt/s38417/reference/report_qor_summary_raw.rpt",
+      "sha256": "cc8de62fa0d96b73142c0a5c9657a99a3c66c29e27338af65b7657e847daf716"
+    },
+    "s38417/ircx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/reports/pt/finite/s38417/report_qor_summary_raw.rpt",
+      "sha256": "5ab4c0b42a17857805a1346fcefab9ccc4c2166f5d3a4b8c2b6ecd8a3423ab35"
+    },
+    "s38417/openrcx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/tcad-additional-validation/openrcx/reports/pt/explicit/s38417/report_qor_summary_raw.rpt",
+      "sha256": "652baceb45db7a9b186c9f44395fd21895a1b169e2720aabe222ac6afb3e0dd5"
+    },
+    "s38584/reference": {
+      "source": "overleaf-online/.build/paper_update_20261030/pt/s38584/reference/report_qor_summary_raw.rpt",
+      "sha256": "d96be731fcb579f77e2635595c4052fd893369e5b9fa6638d35b2533dadfc7ef"
+    },
+    "s38584/ircx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/reports/pt/finite/s38584/report_qor_summary_raw.rpt",
+      "sha256": "d2f3823277895eceed7e52add1a1ee2f6bb610d527f29eb52fc2f41d31a9a9cb"
+    },
+    "s38584/openrcx": {
+      "source": "overleaf-online/ccfa-workfiles/experiments/tcad-additional-validation/openrcx/reports/pt/explicit/s38584/report_qor_summary_raw.rpt",
+      "sha256": "f759da642a969b40238ee3e64dd652538ad346cc1848b7f41a9a1fc75c3eea48"
+    }
+  },
+  "export_sha256": "f977dfd5b45f751982fd0e1c9243fca5a9bd86e82770b87cb9cb8b3e21201e50"
+}

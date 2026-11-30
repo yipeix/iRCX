@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-30",
+  "title": "iRCX: A Full-Flow Open-Source Parasitic Extractor Based on Pattern Matching",
+  "manuscript": "overleaf-online/main.tex",
+  "main_sha256": "9cac1efb5d614a3118788a163c6aaba91068128a1e95d0aafbc5e99c7e119516",
+  "supplement_sha256": "bab4fe95c7d891870043ef2abad7de1d8b498d72c518f7ad2940868826de8b87",
+  "referenced_table_sha256": {
+    "tables/characterization_cost_focus.tex": "bec1d7f97e964e446b684fb5863e00ddac5a0c3074efdec200bd9a3cf3e6791f",
+    "tables/library_budget_text.tex": "c81ca2f0a66192dadbd14219a65fdf70a32e268c12c08c99e3fce6b465cf0e6e",
+    "tables/dimensional_fixture_text.tex": "cede959df1b1664fb6d7448ca1c65973f182a7d70db8b8842592217ed918c33f",
+    "tables/pattern_library_preparation_focus.tex": "f6b7e75376db2d2c349b8510200c46473983abe6f050949cc8b61079935f2bf5",
+    "tables/representation_validation_focus.tex": "9bc43a9a7b87d93025d793bb90e60c71ca9c03f6a22c53b26f421eddb25c4687",
+    "tables/finite_library_validation_focus.tex": "03213bfb892aa4aadde36c67ac669d409ff47bc085fb2e3968a2ad71b3df1923",
+    "tables/capacitance_accuracy_wide.tex": "bce5d64022ffd91a7c9426139376780e272ad9e4102fcd9a5361e874bcb735b8",
+    "tables/fullchip_results_focus.tex": "4d782c468d820be2736a81f1e3400e7a9407d2cfb71ee1ae291075fbee006040",
+    "tables/timing_validation_wide.tex": "9c9bbd259dbebd017916839cfb0dbbfceb0aa0b805e7dba49b0736138b8034b9",
+    "tables/primary_timing_focus.tex": "8333e3caae34d4d2c005b2c4b3cc75e967cc15db07a42c7a1319f76923712901",
+    "tables/pattern_ablation.tex": "1268fdb893bd577595f407ca6f351e3e541f43c1228cc5a2f33d547d3ee466e0",
+    "tables/field_table_coverage_focus.tex": "0df0a5ddd65378f20ca61647e47650703fd41c9f85f48f5b71cae4be4225485a",
+    "tables/extraction_runtime_two.tex": "0dc7704f69f1bc3454bf4263f9161572db3237248676a790fd974868a6e453ac",
+    "tables/conclusion_results_focus.tex": "9d581b29f6299a5b3953f9be10d2bdb26310c02948c85acec59fee4118ce153d"
+  },
+  "adopted_source_bindings_verified": 179,
+  "later_V2_and_fine_grid_used": false,
+  "release_date": "2026-11-21",
+  "release_scope": "Independent library generation and full-chip extraction; original captab/DEF; 13 complete OpenRCX SPEFs; complete archived native comparison populations",
+  "previous_binding": {
+    "date": "2026-11-20",
+    "main_sha256": "fa25f317c3c49b441c4eeaa11f59051fac30be305e2fdceb48ab98a6280fd1b7",
+    "description": "Initial packaging snapshot; current binding includes 2026-11-21 figure references and expanded tables."
+  },
+  "supplement": "overleaf-online/supplementary/tcad-supplement.tex",
+  "bound_at_utc": "2026-11-21T13:53:13.706384+00:00",
+  "binding_note": "Bound to the current separately maintained manuscript. All 14 included table/paragraph inputs remain identical to the validated release evidence; packaging did not edit the manuscript.",
+  "preceding_local_release_binding": {
+    "main_sha256": "43c46a6a857462fda667bec3e993240b9fe325991a755850605684eb38e39a1a",
+    "bound_at_utc": "2026-11-21T10:49:37.335196+00:00",
+    "note": "All 14 experimental table inputs and supplement are unchanged."
+  }
+}

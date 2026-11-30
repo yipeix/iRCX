@@ -1,0 +1,115 @@
+{
+  "common_ordered_pairs": 383318,
+  "cases": {
+    "s713": {
+      "common_ordered_pairs": 1404,
+      "methods": {
+        "ircx": {
+          "paper_mae_percent": 1.1028198005698004
+        },
+        "openrcx": {
+          "paper_mae_percent": 1.2459786324786326
+        }
+      }
+    },
+    "s1238": {
+      "common_ordered_pairs": 5902,
+      "methods": {
+        "ircx": {
+          "paper_mae_percent": 0.7477638088783463
+        },
+        "openrcx": {
+          "paper_mae_percent": 0.8199806845137242
+        }
+      }
+    },
+    "s1488": {
+      "common_ordered_pairs": 8660,
+      "methods": {
+        "ircx": {
+          "paper_mae_percent": 0.6330002309468822
+        },
+        "openrcx": {
+          "paper_mae_percent": 0.669643648960739
+        }
+      }
+    },
+    "s5378": {
+      "common_ordered_pairs": 15598,
+      "methods": {
+        "ircx": {
+          "paper_mae_percent": 0.664952558020259
+        },
+        "openrcx": {
+          "paper_mae_percent": 0.7267980510321835
+        }
+      }
+    },
+    "s9234": {
+      "common_ordered_pairs": 9438,
+      "methods": {
+        "ircx": {
+          "paper_mae_percent": 0.8045634668361942
+        },
+        "openrcx": {
+          "paper_mae_percent": 0.8969474464929009
+        }
+      }
+    },
+    "s13207": {
+      "common_ordered_pairs": 7334,
+      "methods": {
+        "ircx": {
+          "paper_mae_percent": 1.0619005999454596
+        },
+        "openrcx": {
+          "paper_mae_percent": 1.2342347968366514
+        }
+      }
+    },
+    "s15850": {
+      "common_ordered_pairs": 30872,
+      "methods": {
+        "ircx": {
+          "paper_mae_percent": 0.8033251490023322
+        },
+        "openrcx": {
+          "paper_mae_percent": 0.9082419668307852
+        }
+      }
+    },
+    "s35932": {
+      "common_ordered_pairs": 100698,
+      "methods": {
+        "ircx": {
+          "paper_mae_percent": 0.6855541023654889
+        },
+        "openrcx": {
+          "paper_mae_percent": 0.7706599435937158
+        }
+      }
+    },
+    "s38417": {
+      "common_ordered_pairs": 86638,
+      "methods": {
+        "ircx": {
+          "paper_mae_percent": 0.8051281077587201
+        },
+        "openrcx": {
+          "paper_mae_percent": 0.9038618850850665
+        }
+      }
+    },
+    "s38584": {
+      "common_ordered_pairs": 116774,
+      "methods": {
+        "ircx": {
+          "paper_mae_percent": 0.7696132186959426
+        },
+        "openrcx": {
+          "paper_mae_percent": 0.8625577354548101
+        }
+      }
+    }
+  }
+}

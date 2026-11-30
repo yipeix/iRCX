@@ -1,0 +1,47 @@
+{
+  "status": "Adopted for manuscript on 2026-11-27; post-etch geometry, paired 2-D tables, patterned-layer crossing retention, and distant interlayer parallel table",
+  "recorded_binary_sha256": "d005f037280aa9fc485ec6e597676288badaade2fce7a27c4f06ba0eb8c181f2",
+  "environment": {
+    "IRCX_CROSS_CONTEXT": "pixel",
+    "IRCX_INTERPOLATION": "linear",
+    "IRCX_PAD_COMPLETION": "1",
+    "IRCX_PAD_AVOID_CROSS": "1",
+    "IRCX_PAD_AVOID_PIXEL": "0",
+    "IRCX_MULTI_MODE": "prebuilt",
+    "IRCX_MULTI_RANK": "3",
+    "IRCX_SEARCH_TRACKS": "80",
+    "IRCX_PATTERN_GRID": "fallback.captab",
+    "IRCX_PATTERN_ASSEMBLY": "reciprocal_physical_ground",
+    "OMP_NUM_THREADS": "16",
+    "OMP_DYNAMIC": "FALSE",
+    "OMP_WAIT_POLICY": "PASSIVE",
+    "IRCX_PATTERN_TABLE": "patterns.captab",
+    "IRCX_PATCH_COVERAGE": "1",
+    "OMP_PROC_BIND": "TRUE",
+    "OMP_PLACES": "cores",
+    "IRCX_FINITE_INTERPOLATION": "kernel_coordinate",
+    "IRCX_FINITE_TABLE": "finite.captab",
+    "IRCX_XLAYER_TABLE": "xlayer.captab"
+  },
+  "libraries": {
+    "IRCX_PATTERN_TABLE": {
+      "filename": "patterns.captab",
+      "sha256": "b9e69a7a9c733c00634270068f2d420ef05aaa75baae05a700fcfb842ede7f28"
+    },
+    "IRCX_PATTERN_GRID": {
+      "filename": "fallback.captab",
+      "sha256": "98fa86bb220409ce7450482f2ee724013208cd81b349f44b3ff8655038169076"
+    },
+    "IRCX_FINITE_TABLE": {
+      "filename": "finite.captab",
+      "sha256": "0f652fa1c01d2ae3f09b23ee9e0834e0a927fa68af6897af1685d9a100d89674"
+    },
+    "IRCX_XLAYER_TABLE": {
+      "filename": "xlayer.captab",
+      "sha256": "f36e890f5e87196bd4f3bfdb78adbcf0f76f5f494cf0d8c21901beb504c66f36"
+    }
+  },
+  "binary_distributed": false,
+  "tables_distributed": true,
+  "dataset_manifest": "data/paper/manifest.json"
+}

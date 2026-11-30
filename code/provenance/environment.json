@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-21",
+  "openroad": {
+    "version_output": "GITDIR-NOTFOUND",
+    "executable_sha256": "192c73bbcff3f99aa1e8349b8c78e12b091ca558e9141159def9bc280b248d87",
+    "nix_store_path": "/nix/store/n0wik5nd5cq57nl2dvxrf8cdwfv89x05-openroad",
+    "nix_derivation": "/nix/store/yamq550rk9v28idf72zriliay0nq83pl-openroad.drv",
+    "source_store_path": "/nix/store/c9771pgyyi9qsvd1vm8h4qbhvwn69bi7-source",
+    "source_revision": "not embedded in this locally available build; no revision inferred",
+    "api_source_sha256": {
+      "src/odb/include/odb/db.h": "f27209d085275351c92690269b104eab1aa9086ea533355d35a815aaf5b44756",
+      "src/odb/include/odb/dbWireCodec.h": "307d0f607aa2f7c7811b27c17efe1c46d49ee5b79f5d044f1af122b72fe00bb3",
+      "CMakeLists.txt": "5b8093252de54dc32759d57ce6cb2ff09cb2845aa85d37821d3cabaf9e114772"
+    },
+    "required_capabilities": "Python/OpenDB with dbWireDecoder, getPoint_ext, dbWire.getData, LEF/DEF readers; actual geometry regression run before reproduction"
+  },
+  "tools": {
+    "cxx": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+    "cmake": "cmake version 3.28.3",
+    "python": "Python 3.12.3"
+  },
+  "validation_hardware": {
+    "Architecture": "x86_64",
+    "CPU(s)": "384",
+    "Model name": "AMD EPYC 9654 96-Core Processor",
+    "Thread(s) per core": "2",
+    "Core(s) per socket": "96",
+    "Socket(s)": "2",
+    "extraction_threads": 64,
+    "note": "Shared machine; reproduction timing is separate from the original paper runtime experiment."
+  }
+}

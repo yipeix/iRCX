@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-21",
+  "release_scope": "Personal standalone library construction and adopted lookup/geometry kernels",
+  "license": "BSD-3-Clause for personal code; original third-party notices preserved",
+  "origin_bindings_in_release": 210,
+  "historical_full_extraction_hashes": "frozen_source_hashes.json records the original 179-file build identity, not the inventory of this release",
+  "preserved": "Predetermined samplers and seeds, etch geometry, V1 table semantics, lookup/geometric algorithms, historical evidence",
+  "modified_copied_files": {
+    "library_generation/src/generate_multi_cache_rank3.cpp": "External process solver, observed target/neighbor prefix; grounded contexts retained; C++ formatting.",
+    "library_generation/src/finite_solver.cpp": "External process solver, observed target/neighbor prefix; grounded contexts retained; C++ formatting.",
+    "library_generation/src/same_section_2d.cpp": "External process solver with the original full response order; C++ formatting.",
+    "library_generation/fallback/generate_process_patterns.cpp": "External process solver; observe target/lateral prefix and ground context geometry; reject every nonfinite or negative reduced coefficient before output; C++ formatting.",
+    "library_generation/solver_interface/FDM2D.hpp": "Interface-only declaration, remove unused dependencies; C++ formatting.",
+    "library_generation/solver_interface/FDMConductor.hpp": "Initialize otherwise-unused y bounds in the 2-D constructor; explicit default copy constructor; C++ formatting.",
+    "library_generation/solver_interface/FDMDielectricLayer.hpp": "Explicit default copy constructor; C++ formatting.",
+    "library_generation/scripts/pack.py": "Reject incomplete, nonfinite or negative coefficients before creating output; exclusive output creation; Python formatting.",
+    "library_generation/scripts/prepare.py": "Refuse existing output, remove hardcoded demonstration entry point, preserve quality and packing logic; Python formatting."
+  },
+  "formatting": "clang-format 18.1.8 Google/100 columns; Black 24.10.0, 100 columns; generated and third-party C++ excluded",
+  "new_code": [
+    "External Raphael/FasterCap/private adapters; no field algorithm",
+    "Independent build and fail-closed process-to-captab pipeline",
+    "Synthetic processes and protocol tests",
+    "Source/build/solver/output provenance",
+    "Source-only archive scanner"
+  ],
+  "excluded": [
+    "Private FDM2D implementation and internals",
+    "All objects, archives, shared libraries and executables",
+    "Full-chip layout ingestion, netlist assembly and timing integration",
+    "Original licensed process/design inputs and derived tables",
+    "Private SDKs, credentials, caches and nested archives"
+  ],
+  "full_chip_implementation_claimed_released": false,
+  "original_solver_numerics_reproduced": false,
+  "manuscript_modified": false
+}

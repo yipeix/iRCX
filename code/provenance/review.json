@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-21",
+  "review_type": "Independent read-only code review followed by focused repair review",
+  "critical_findings": 0,
+  "important_findings": 2,
+  "open_important_findings": 0,
+  "findings": [
+    {
+      "issue": "Fallback accepted rounding-small negative reduced ground capacitance",
+      "resolution": "Reject every nonfinite or negative reduced coefficient before output; no clipping",
+      "regression": "solver_gateway CTest; pre-fix failure and post-fix pass observed"
+    },
+    {
+      "issue": "Raphael retry could read result.out left by a failed attempt",
+      "resolution": "Delete result.out before each invocation and bump adapter cache schema to 6",
+      "regression": "test_raphael_retry_rejects_output_left_by_failed_attempt; pre-fix failure and post-fix pass observed"
+    }
+  ],
+  "focused_followup": "Both Important findings confirmed closed; no new blocking issue in repair scope",
+  "physical_solver_rerun_by_reviewer": false,
+  "raphael_validation": "Protocol/fixture only; real installation not available and user requested skipping"
+}

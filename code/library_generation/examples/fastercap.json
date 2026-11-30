@@ -1,0 +1,15 @@
+{
+  "backend": "fastercap",
+  "executable": "FasterCap",
+  "timeout_seconds": 120,
+  "options": {
+    "accuracy": 0.01,
+    "galerkin": false,
+    "max_segment_length": 0.5,
+    "half_width": 60.0,
+    "ground_z": 0.0,
+    "ground_thickness": 0.1,
+    "background_er": 1.0,
+    "preconditioner": "jacobi"
+  }
+}

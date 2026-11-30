@@ -1,0 +1,146 @@
+{
+  "schema": 1,
+  "date": "2026-11-21",
+  "status": "verified",
+  "scope": "Add 13 original adopted OpenRCX SPEFs and clearer input/directory guidance; preserve the already verified numerical extraction implementation. No fresh baseline/field/STA tool run.",
+  "source_sha256": "74907088966ef8a40fa33c59a0dac6b0eac1b3a38ced30f053287bd36b1f4759",
+  "compiled_source_sha256": "4e10288853207dd0dd9e79756c10d046b29e881c0a58375afcb3bbc6f471c416",
+  "source_delta": {
+    "tests/test_release.py": {
+      "before": "86d7543d9cc99e21a0145d9f7aeb594e8f2caf3a1ea01dace9e41b62bd3e9898",
+      "after": "ee263ab1f715762506ab4962e62be7908f1fa6e725b14bd6adbb1987fd50687d"
+    },
+    "tools/release.py": {
+      "before": "bca98a3cadf144a1d27cd275a7e7a8327a7ebf4980dc18552c832f1015d4604c",
+      "after": "115783bd3309c121cb2beb5330a3b3f9bede22cc55cf8a766f41f12d982b9a5c"
+    }
+  },
+  "extraction_and_workflow_sources_unchanged": true,
+  "previous_release_archive_sha256": "b474d7f962e84f1c33c6dc45aab9f0dabedfb020636b78415372babe6fc714ba",
+  "previous_full_extraction_record": {
+    "file": "provenance/reproduction.json",
+    "sha256": "c7fed268af32c1739149cfb9ce369a5d815720713928a0e252a121b48e343be1",
+    "source_sha256": "1cfd5f8d83b173904a6ec7fc61c4a524ff261f32fce99c7ca75b8a3cc1f949c8",
+    "designs": 13,
+    "rerun_for_this_extension": false
+  },
+  "historical_data_entries_unchanged": 86,
+  "dataset": {
+    "verified_files": 100,
+    "verified_bytes": 8208708144,
+    "manifest_sha256": "59280cbb19b2bd6a99e1661141c52eff4421bdea20608c70c1eebff3effd4ec8"
+  },
+  "openrcx_baselines": {
+    "designs": 13,
+    "bytes": 4182020612,
+    "index": "data/paper/baselines/openrcx/index.json",
+    "index_sha256": "d121e27e5bae1044eabe80e7747f576cb0ace51536556dd3cfe77cf2d2f72e28",
+    "all_raw_spefs_match_original_run_and_comparison_hashes": true,
+    "all_copied_files_rehashed": true
+  },
+  "baseline_tool_identities": {
+    "s713": {
+      "program": "OpenROAD",
+      "spef_version_header": "v2.0-26373-g54e7b7c463-local-release",
+      "original_executable_sha256": "0ff08ebbbbb3663ad52bd5e83faf027b5ed999b58a1db6015ad3c385393e1db9",
+      "original_run_record_sha256": "309b91952b5e77f1317a58482825ade9057c62307a5ec79a450a69d7b7d04b0c"
+    },
+    "s1238": {
+      "program": "OpenROAD",
+      "spef_version_header": "v2.0-26373-g54e7b7c463-local-release",
+      "original_executable_sha256": "0ff08ebbbbb3663ad52bd5e83faf027b5ed999b58a1db6015ad3c385393e1db9",
+      "original_run_record_sha256": "0625da423e6bf5d9956858b9adc86a5dd177446fed77e4a4c45c786e451cce6e"
+    },
+    "s1488": {
+      "program": "OpenROAD",
+      "spef_version_header": "v2.0-26373-g54e7b7c463-local-release",
+      "original_executable_sha256": "0ff08ebbbbb3663ad52bd5e83faf027b5ed999b58a1db6015ad3c385393e1db9",
+      "original_run_record_sha256": "08ef396cf53faa2470755aa14eb69d5d4d14e19c20c21c57677ebbb812a2dda6"
+    },
+    "s5378": {
+      "program": "OpenROAD",
+      "spef_version_header": "v2.0-26373-g54e7b7c463-local-release",
+      "original_executable_sha256": "0ff08ebbbbb3663ad52bd5e83faf027b5ed999b58a1db6015ad3c385393e1db9",
+      "original_run_record_sha256": "118ca64175d142f8e8b9051fc65b677fed1498788a10b112b3de2ef4e71d093b"
+    },
+    "s9234": {
+      "program": "OpenROAD",
+      "spef_version_header": "v2.0-26373-g54e7b7c463-local-release",
+      "original_executable_sha256": "0ff08ebbbbb3663ad52bd5e83faf027b5ed999b58a1db6015ad3c385393e1db9",
+      "original_run_record_sha256": "b0c364e6558dec56d994a30d455595baf447e20017a25f089cbcd01eb4ba02ac"
+    },
+    "s13207": {
+      "program": "OpenROAD",
+      "spef_version_header": "v2.0-26373-g54e7b7c463-local-release",
+      "original_executable_sha256": "0ff08ebbbbb3663ad52bd5e83faf027b5ed999b58a1db6015ad3c385393e1db9",
+      "original_run_record_sha256": "5117aa41f8b9f0bc8f4b6e32f6ac6a39f67438cb8e25149abd83c7c6f1cefe9c"
+    },
+    "s15850": {
+      "program": "OpenROAD",
+      "spef_version_header": "v2.0-26373-g54e7b7c463-local-release",
+      "original_executable_sha256": "0ff08ebbbbb3663ad52bd5e83faf027b5ed999b58a1db6015ad3c385393e1db9",
+      "original_run_record_sha256": "93cb5289c14a2051ca1441a57031026fac345854933544f01953e1bf5e84d4e1"
+    },
+    "s35932": {
+      "program": "OpenROAD",
+      "spef_version_header": "v2.0-26373-g54e7b7c463-local-release",
+      "original_executable_sha256": "0ff08ebbbbb3663ad52bd5e83faf027b5ed999b58a1db6015ad3c385393e1db9",
+      "original_run_record_sha256": "52d9e4c8c319977aa5ad62455bfb968475d6a634afa14cdf87531be357329cce"
+    },
+    "s38417": {
+      "program": "OpenROAD",
+      "spef_version_header": "v2.0-26373-g54e7b7c463-local-release",
+      "original_executable_sha256": "0ff08ebbbbb3663ad52bd5e83faf027b5ed999b58a1db6015ad3c385393e1db9",
+      "original_run_record_sha256": "961540454f889340ef18447048f32facf88c3e5d917c4db39f4e9cf4e93e653b"
+    },
+    "s38584": {
+      "program": "OpenROAD",
+      "spef_version_header": "v2.0-26373-g54e7b7c463-local-release",
+      "original_executable_sha256": "0ff08ebbbbb3663ad52bd5e83faf027b5ed999b58a1db6015ad3c385393e1db9",
+      "original_run_record_sha256": "5133aacb7657d6367d60a738cb563986f9edba8b641d382e0ae16bb3d2ecdb1f"
+    },
+    "nvdla": {
+      "program": "OpenROAD",
+      "spef_version_header": "GITDIR-NOTFOUND",
+      "original_executable_sha256": "192c73bbcff3f99aa1e8349b8c78e12b091ca558e9141159def9bc280b248d87",
+      "original_run_record_sha256": "aa8409f36e7886ec7f98e13e2c2c9f7684a6b94275ea863755be306b6348b18c"
+    },
+    "ariane": {
+      "program": "OpenROAD",
+      "spef_version_header": "GITDIR-NOTFOUND",
+      "original_executable_sha256": "192c73bbcff3f99aa1e8349b8c78e12b091ca558e9141159def9bc280b248d87",
+      "original_run_record_sha256": "37d040028ffaabdc35435ae1eef13caf20d86ba367f852124895c9e1df4720dd"
+    },
+    "blackparrot": {
+      "program": "OpenROAD",
+      "spef_version_header": "GITDIR-NOTFOUND",
+      "original_executable_sha256": "192c73bbcff3f99aa1e8349b8c78e12b091ca558e9141159def9bc280b248d87",
+      "original_run_record_sha256": "8179c7d53dabcb7ab6645b6e6b84aa8bdb08f6d8cf272ae62d4c23d8cf1e00f1"
+    }
+  },
+  "fresh_current_release_run": {
+    "record": "provenance/reproduction/openrcx-extension-s713.json",
+    "sha256": "9d837083ff499ed3f964727f34dd4ef6225a9f3723e8b0a08da531afcb1e2208",
+    "cases": [
+      "s713"
+    ],
+    "threads": 4,
+    "status": "verified"
+  },
+  "checks": {
+    "python_release_tests": 45,
+    "python_preparation_tests": 4,
+    "cpp_and_process_tests": 9,
+    "total_tests": 58,
+    "log": "provenance/openrcx-checks.log",
+    "log_sha256": "e937a039e0df77b88b4f838a896a7d3512a9c62d94c0e3b35045e4394a018935",
+    "real_openroad_boundary_check": "passed during fresh s713 reproduction"
+  },
+  "sanitizers": {
+    "tests": 9,
+    "status": "passed on unchanged compiled sources in preceding validation",
+    "record": "provenance/reproduction/pre-openrcx-verification.json"
+  },
+  "independent_review": "No Critical or Important findings. Corrected three documentation paths identified in review. Recorded original baseline executable identities and version headers; final archive audit is separate.",
+  "archive_audit": "Recorded beside the completed archive; every member is independently streamed and checked before replacing the previous local release."
+}

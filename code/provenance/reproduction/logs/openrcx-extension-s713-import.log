@@ -1,0 +1,460 @@
+OpenROAD GITDIR-NOTFOUND 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0388] unsupported LEF58_ENCLOSUREEDGE property for layer CO :"ENCLOSUREEDGE ABOVE 0.015 WIDTH 0.08 PARALLEL 0.18 WITHIN 0.06 ;"
+[WARNING ODB-0254] unsupported LEF58_SPACING property for layer M1 :"SPACING 0.07 NOTCHLENGTH 0.155 CONCAVEENDS 0.055 ; "
+[WARNING ODB-0256] unsupported LEF58_SPACINGTABLE property for layer M1 :"
+       SPACINGTABLE JOGTOJOGSPACING 0.3 JOGWIDTH 0.22
+       SHORTJOGSPACING 0.06
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.29 LONGJOGSPACING 0.08
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.19 LONGJOGSPACING 0.10
+       WIDTH 0.47 PARALLEL 0.5 WITHIN 0.32 LONGJOGSPACING 0.13
+       WIDTH 0.63 PARALLEL 0.7 WITHIN 0.34 LONGJOGSPACING 0.15
+       WIDTH 1.50 PARALLEL 1.5 WITHIN 0.50 LONGJOGSPACING 0.30 ; "
+[INFO ODB-0388] unsupported LEF58_EOLSPACING property for layer VIA1 :"
+        EOLSPACING 0.08 0.09 CUTCLASS VSINGLECUT TO VDOUBLECUT 0.085 0.09 ENDWIDTH 0.07 PRL -0.04
+        ENCLOSURE 0.04 0.00 EXTENSION 0.065 0.12 SPANLENGTH 0.055 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer VIA1 :"
+        EOLENCLOSURE 0.070 CUTCLASS VSINGLECUT ABOVE 0.030 PARALLELEDGE 0.115 EXTENSION 0.070 0.025 MINLENGTH 0.050 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer VIA1 :"
+        EOLENCLOSURE 0.070 CUTCLASS VDOUBLECUT ABOVE 0.030 PARALLELEDGE 0.115 EXTENSION 0.070 0.025 MINLENGTH 0.050 ; "
+[INFO ODB-0388] unsupported LEF58_ENCLOSUREEDGE property for layer VIA1 :"
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT 0.015000 WIDTH 0.160500 PARALLEL 0.100000 WITHIN 0.130000 ;
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT ABOVE 0.010000 WIDTH 0.070500 PARALLEL 0.100000 WITHIN 0.100000 ; 
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT ABOVE 0.005000 WIDTH 0.055500 PARALLEL 0.100000 WITHIN 0.065000 ;
+        ENCLOSUREEDGE CUTCLASS VSINGLECUT ABOVE 0.005000 WIDTH 0.050500 PARALLEL 0.100000 WITHIN 0.060000 EXCEPTTWOEDGES ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT 0.015000 WIDTH 0.160500 PARALLEL 0.100000 WITHIN 0.130000 ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT ABOVE 0.010000 WIDTH 0.070500 PARALLEL 0.100000 WITHIN 0.100000 ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT ABOVE 0.005000 WIDTH 0.055500 PARALLEL 0.100000 WITHIN 0.065000 ;
+	ENCLOSUREEDGE CUTCLASS VDOUBLECUT ABOVE 0.005000 WIDTH 0.050500 PARALLEL 0.100000 WITHIN 0.060000 EXCEPTTWOEDGES ;
+        ENCLOSUREEDGE CUTCLASS VSINGLECUT ABOVE 0.01 CONVEXCORNERS 0.120 0.060 PARALLEL 0.051 LENGTH 0.1  ;
+        ENCLOSUREEDGE CUTCLASS VDOUBLECUT ABOVE 0.01 CONVEXCORNERS 0.120 0.060 PARALLEL 0.051 LENGTH 0.1 ; "
+[WARNING ODB-0254] unsupported LEF58_SPACING property for layer M2 :"SPACING 0.07 NOTCHLENGTH 0.155 CONCAVEENDS 0.055 ; "
+[WARNING ODB-0256] unsupported LEF58_SPACINGTABLE property for layer M2 :"
+       SPACINGTABLE JOGTOJOGSPACING 0.3 JOGWIDTH 0.22
+       SHORTJOGSPACING 0.06
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.29 LONGJOGSPACING 0.08
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.19 LONGJOGSPACING 0.10
+       WIDTH 0.47 PARALLEL 0.5 WITHIN 0.32 LONGJOGSPACING 0.13
+       WIDTH 0.63 PARALLEL 0.7 WITHIN 0.34 LONGJOGSPACING 0.15
+       WIDTH 1.50 PARALLEL 1.5 WITHIN 0.50 LONGJOGSPACING 0.30 ; "
+[INFO ODB-0388] unsupported LEF58_EOLSPACING property for layer VIA2 :"
+        EOLSPACING 0.08 0.09 CUTCLASS VSINGLECUT TO VDOUBLECUT 0.085 0.09 ENDWIDTH 0.07 PRL -0.04
+        ENCLOSURE 0.04 0.00 EXTENSION 0.065 0.12 SPANLENGTH 0.055 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer VIA2 :"
+        EOLENCLOSURE 0.070 CUTCLASS VSINGLECUT ABOVE 0.030 PARALLELEDGE 0.115 EXTENSION 0.070 0.025 MINLENGTH 0.050 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer VIA2 :"
+        EOLENCLOSURE 0.070 CUTCLASS VDOUBLECUT ABOVE 0.030 PARALLELEDGE 0.115 EXTENSION 0.070 0.025 MINLENGTH 0.050 ; "
+[INFO ODB-0388] unsupported LEF58_ENCLOSUREEDGE property for layer VIA2 :"
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT 0.015000 WIDTH 0.160500 PARALLEL 0.100000 WITHIN 0.130000 ;
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.010000 WIDTH 0.070500 PARALLEL 0.100000 WITHIN 0.100000 ; 
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.005000 WIDTH 0.055500 PARALLEL 0.100000 WITHIN 0.065000 ;
+        ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.005000 WIDTH 0.050500 PARALLEL 0.100000 WITHIN 0.060000 EXCEPTTWOEDGES ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT 0.015000 WIDTH 0.160500 PARALLEL 0.100000 WITHIN 0.130000 ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.010000 WIDTH 0.070500 PARALLEL 0.100000 WITHIN 0.100000 ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.005000 WIDTH 0.055500 PARALLEL 0.100000 WITHIN 0.065000 ;
+	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.005000 WIDTH 0.050500 PARALLEL 0.100000 WITHIN 0.060000 EXCEPTTWOEDGES ;
+        ENCLOSUREEDGE CUTCLASS VSINGLECUT ABOVE 0.01 CONVEXCORNERS 0.120 0.060 PARALLEL 0.051 LENGTH 0.1  ;
+        ENCLOSUREEDGE CUTCLASS VDOUBLECUT ABOVE 0.01 CONVEXCORNERS 0.120 0.060 PARALLEL 0.051 LENGTH 0.1 ; "
+[WARNING ODB-0256] unsupported LEF58_SPACINGTABLE property for layer M3 :"
+       SPACINGTABLE JOGTOJOGSPACING 0.3 JOGWIDTH 0.22
+       SHORTJOGSPACING 0.06
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.29 LONGJOGSPACING 0.08
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.19 LONGJOGSPACING 0.10
+       WIDTH 0.47 PARALLEL 0.5 WITHIN 0.32 LONGJOGSPACING 0.13
+       WIDTH 0.63 PARALLEL 0.7 WITHIN 0.34 LONGJOGSPACING 0.15
+       WIDTH 1.50 PARALLEL 1.5 WITHIN 0.50 LONGJOGSPACING 0.30 ; "
+[INFO ODB-0388] unsupported LEF58_CORNERFILLSPACING property for layer M3 :"CORNERFILLSPACING 0.05 EDGELENGTH 0.05 0.12  ADJACENTEOL 0.06 ;"
+[INFO ODB-0388] unsupported LEF58_EOLSPACING property for layer VIA3 :"
+        EOLSPACING 0.08 0.09 CUTCLASS VSINGLECUT TO VDOUBLECUT 0.085 0.09 ENDWIDTH 0.07 PRL -0.04
+        ENCLOSURE 0.04 0.00 EXTENSION 0.065 0.12 SPANLENGTH 0.055 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer VIA3 :"
+        EOLENCLOSURE 0.070 CUTCLASS VSINGLECUT ABOVE 0.030 PARALLELEDGE 0.115 EXTENSION 0.070 0.025 MINLENGTH 0.050 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer VIA3 :"
+        EOLENCLOSURE 0.070 CUTCLASS VDOUBLECUT ABOVE 0.030 PARALLELEDGE 0.115 EXTENSION 0.070 0.025 MINLENGTH 0.050 ; "
+[INFO ODB-0388] unsupported LEF58_ENCLOSUREEDGE property for layer VIA3 :"
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT 0.015000 WIDTH 0.160500 PARALLEL 0.100000 WITHIN 0.130000 ;
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.010000 WIDTH 0.070500 PARALLEL 0.100000 WITHIN 0.100000 ; 
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.005000 WIDTH 0.055500 PARALLEL 0.100000 WITHIN 0.065000 ;
+        ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.005000 WIDTH 0.050500 PARALLEL 0.100000 WITHIN 0.060000 EXCEPTTWOEDGES ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT 0.015000 WIDTH 0.160500 PARALLEL 0.100000 WITHIN 0.130000 ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.010000 WIDTH 0.070500 PARALLEL 0.100000 WITHIN 0.100000 ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.005000 WIDTH 0.055500 PARALLEL 0.100000 WITHIN 0.065000 ;
+	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.005000 WIDTH 0.050500 PARALLEL 0.100000 WITHIN 0.060000 EXCEPTTWOEDGES ;
+        ENCLOSUREEDGE CUTCLASS VSINGLECUT ABOVE 0.01 CONVEXCORNERS 0.120 0.060 PARALLEL 0.051 LENGTH 0.1  ;
+        ENCLOSUREEDGE CUTCLASS VDOUBLECUT ABOVE 0.01 CONVEXCORNERS 0.120 0.060 PARALLEL 0.051 LENGTH 0.1 ; "
+[WARNING ODB-0256] unsupported LEF58_SPACINGTABLE property for layer M4 :"
+       SPACINGTABLE JOGTOJOGSPACING 0.3 JOGWIDTH 0.22
+       SHORTJOGSPACING 0.06
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.29 LONGJOGSPACING 0.08
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.19 LONGJOGSPACING 0.10
+       WIDTH 0.47 PARALLEL 0.5 WITHIN 0.32 LONGJOGSPACING 0.13
+       WIDTH 0.63 PARALLEL 0.7 WITHIN 0.34 LONGJOGSPACING 0.15
+       WIDTH 1.50 PARALLEL 1.5 WITHIN 0.50 LONGJOGSPACING 0.30 ; "
+[INFO ODB-0388] unsupported LEF58_CORNERFILLSPACING property for layer M4 :"CORNERFILLSPACING 0.05 EDGELENGTH 0.05 0.12  ADJACENTEOL 0.06 ;"
+[INFO ODB-0388] unsupported LEF58_EOLSPACING property for layer VIA4 :"
+        EOLSPACING 0.08 0.09 CUTCLASS VSINGLECUT TO VDOUBLECUT 0.085 0.09 ENDWIDTH 0.07 PRL -0.04
+        ENCLOSURE 0.04 0.00 EXTENSION 0.065 0.12 SPANLENGTH 0.055 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer VIA4 :"
+        EOLENCLOSURE 0.070 CUTCLASS VSINGLECUT ABOVE 0.030 PARALLELEDGE 0.115 EXTENSION 0.070 0.025 MINLENGTH 0.050 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer VIA4 :"
+        EOLENCLOSURE 0.070 CUTCLASS VDOUBLECUT ABOVE 0.030 PARALLELEDGE 0.115 EXTENSION 0.070 0.025 MINLENGTH 0.050 ; "
+[INFO ODB-0388] unsupported LEF58_ENCLOSUREEDGE property for layer VIA4 :"
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT 0.015000 WIDTH 0.160500 PARALLEL 0.100000 WITHIN 0.130000 ;
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.010000 WIDTH 0.070500 PARALLEL 0.100000 WITHIN 0.100000 ; 
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.005000 WIDTH 0.055500 PARALLEL 0.100000 WITHIN 0.065000 ;
+        ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.005000 WIDTH 0.050500 PARALLEL 0.100000 WITHIN 0.060000 EXCEPTTWOEDGES ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT 0.015000 WIDTH 0.160500 PARALLEL 0.100000 WITHIN 0.130000 ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.010000 WIDTH 0.070500 PARALLEL 0.100000 WITHIN 0.100000 ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.005000 WIDTH 0.055500 PARALLEL 0.100000 WITHIN 0.065000 ;
+	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.005000 WIDTH 0.050500 PARALLEL 0.100000 WITHIN 0.060000 EXCEPTTWOEDGES ;
+        ENCLOSUREEDGE CUTCLASS VSINGLECUT ABOVE 0.01 CONVEXCORNERS 0.120 0.060 PARALLEL 0.051 LENGTH 0.1  ;
+        ENCLOSUREEDGE CUTCLASS VDOUBLECUT ABOVE 0.01 CONVEXCORNERS 0.120 0.060 PARALLEL 0.051 LENGTH 0.1 ; "
+[WARNING ODB-0256] unsupported LEF58_SPACINGTABLE property for layer M5 :"
+       SPACINGTABLE JOGTOJOGSPACING 0.3 JOGWIDTH 0.22
+       SHORTJOGSPACING 0.06
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.29 LONGJOGSPACING 0.08
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.19 LONGJOGSPACING 0.10
+       WIDTH 0.47 PARALLEL 0.5 WITHIN 0.32 LONGJOGSPACING 0.13
+       WIDTH 0.63 PARALLEL 0.7 WITHIN 0.34 LONGJOGSPACING 0.15
+       WIDTH 1.50 PARALLEL 1.5 WITHIN 0.50 LONGJOGSPACING 0.30 ; "
+[INFO ODB-0388] unsupported LEF58_CORNERFILLSPACING property for layer M5 :"CORNERFILLSPACING 0.05 EDGELENGTH 0.05 0.12  ADJACENTEOL 0.06 ;"
+[INFO ODB-0388] unsupported LEF58_EOLSPACING property for layer VIA5 :"
+        EOLSPACING 0.08 0.09 CUTCLASS VSINGLECUT TO VDOUBLECUT 0.085 0.09 ENDWIDTH 0.07 PRL -0.04
+        ENCLOSURE 0.04 0.00 EXTENSION 0.065 0.12 SPANLENGTH 0.055 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer VIA5 :"
+        EOLENCLOSURE 0.070 CUTCLASS VSINGLECUT ABOVE 0.030 PARALLELEDGE 0.115 EXTENSION 0.070 0.025 MINLENGTH 0.050 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer VIA5 :"
+        EOLENCLOSURE 0.070 CUTCLASS VDOUBLECUT ABOVE 0.030 PARALLELEDGE 0.115 EXTENSION 0.070 0.025 MINLENGTH 0.050 ; "
+[INFO ODB-0388] unsupported LEF58_ENCLOSUREEDGE property for layer VIA5 :"
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT 0.015000 WIDTH 0.160500 PARALLEL 0.100000 WITHIN 0.130000 ;
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.010000 WIDTH 0.070500 PARALLEL 0.100000 WITHIN 0.100000 ; 
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.005000 WIDTH 0.055500 PARALLEL 0.100000 WITHIN 0.065000 ;
+        ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.005000 WIDTH 0.050500 PARALLEL 0.100000 WITHIN 0.060000 EXCEPTTWOEDGES ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT 0.015000 WIDTH 0.160500 PARALLEL 0.100000 WITHIN 0.130000 ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.010000 WIDTH 0.070500 PARALLEL 0.100000 WITHIN 0.100000 ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.005000 WIDTH 0.055500 PARALLEL 0.100000 WITHIN 0.065000 ;
+	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.005000 WIDTH 0.050500 PARALLEL 0.100000 WITHIN 0.060000 EXCEPTTWOEDGES ;
+        ENCLOSUREEDGE CUTCLASS VSINGLECUT ABOVE 0.01 CONVEXCORNERS 0.120 0.060 PARALLEL 0.051 LENGTH 0.1  ;
+        ENCLOSUREEDGE CUTCLASS VDOUBLECUT ABOVE 0.01 CONVEXCORNERS 0.120 0.060 PARALLEL 0.051 LENGTH 0.1 ; "
+[WARNING ODB-0256] unsupported LEF58_SPACINGTABLE property for layer M6 :"
+       SPACINGTABLE JOGTOJOGSPACING 0.3 JOGWIDTH 0.22
+       SHORTJOGSPACING 0.06
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.29 LONGJOGSPACING 0.08
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.19 LONGJOGSPACING 0.10
+       WIDTH 0.47 PARALLEL 0.5 WITHIN 0.32 LONGJOGSPACING 0.13
+       WIDTH 0.63 PARALLEL 0.7 WITHIN 0.34 LONGJOGSPACING 0.15
+       WIDTH 1.50 PARALLEL 1.5 WITHIN 0.50 LONGJOGSPACING 0.30 ; "
+[INFO ODB-0388] unsupported LEF58_CORNERFILLSPACING property for layer M6 :"CORNERFILLSPACING 0.05 EDGELENGTH 0.05 0.12  ADJACENTEOL 0.06 ;"
+[INFO ODB-0388] unsupported LEF58_EOLSPACING property for layer VIA6 :"
+        EOLSPACING 0.08 0.09 CUTCLASS VSINGLECUT TO VDOUBLECUT 0.085 0.09 ENDWIDTH 0.07 PRL -0.04
+        ENCLOSURE 0.04 0.00 EXTENSION 0.065 0.12 SPANLENGTH 0.055 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer VIA6 :"
+        EOLENCLOSURE 0.070 CUTCLASS VSINGLECUT ABOVE 0.030 PARALLELEDGE 0.115 EXTENSION 0.070 0.025 MINLENGTH 0.050 ; "
+[INFO ODB-0388] unsupported LEF58_EOLENCLOSURE property for layer VIA6 :"
+        EOLENCLOSURE 0.070 CUTCLASS VDOUBLECUT ABOVE 0.030 PARALLELEDGE 0.115 EXTENSION 0.070 0.025 MINLENGTH 0.050 ; "
+[INFO ODB-0388] unsupported LEF58_ENCLOSUREEDGE property for layer VIA6 :"
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT 0.015000 WIDTH 0.160500 PARALLEL 0.100000 WITHIN 0.130000 ;
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.010000 WIDTH 0.070500 PARALLEL 0.100000 WITHIN 0.100000 ; 
+    	ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.005000 WIDTH 0.055500 PARALLEL 0.100000 WITHIN 0.065000 ;
+        ENCLOSUREEDGE CUTCLASS VSINGLECUT  0.005000 WIDTH 0.050500 PARALLEL 0.100000 WITHIN 0.060000 EXCEPTTWOEDGES ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT 0.015000 WIDTH 0.160500 PARALLEL 0.100000 WITHIN 0.130000 ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.010000 WIDTH 0.070500 PARALLEL 0.100000 WITHIN 0.100000 ;
+    	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.005000 WIDTH 0.055500 PARALLEL 0.100000 WITHIN 0.065000 ;
+	ENCLOSUREEDGE CUTCLASS VDOUBLECUT  0.005000 WIDTH 0.050500 PARALLEL 0.100000 WITHIN 0.060000 EXCEPTTWOEDGES ;
+        ENCLOSUREEDGE CUTCLASS VSINGLECUT ABOVE 0.01 CONVEXCORNERS 0.120 0.060 PARALLEL 0.051 LENGTH 0.1  ;
+        ENCLOSUREEDGE CUTCLASS VDOUBLECUT ABOVE 0.01 CONVEXCORNERS 0.120 0.060 PARALLEL 0.051 LENGTH 0.1 ; "
+[WARNING ODB-0256] unsupported LEF58_SPACINGTABLE property for layer M7 :"
+       SPACINGTABLE JOGTOJOGSPACING 0.3 JOGWIDTH 0.22
+       SHORTJOGSPACING 0.06
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.29 LONGJOGSPACING 0.08
+       WIDTH 0.25 PARALLEL 0.3 WITHIN 0.19 LONGJOGSPACING 0.10
+       WIDTH 0.47 PARALLEL 0.5 WITHIN 0.32 LONGJOGSPACING 0.13
+       WIDTH 0.63 PARALLEL 0.7 WITHIN 0.34 LONGJOGSPACING 0.15
+       WIDTH 1.50 PARALLEL 1.5 WITHIN 0.50 LONGJOGSPACING 0.30 ; "
+[INFO ODB-0388] unsupported LEF58_CORNERFILLSPACING property for layer M7 :"CORNERFILLSPACING 0.05 EDGELENGTH 0.05 0.12  ADJACENTEOL 0.06 ;"
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/tech/tsmcn28_9lm6X2ZUTRDL.tlef, created 32 layers, 455 vias
+[WARNING ODB-0220] WARNING (LEFPARS-2007): NAMESCASESENSITIVE statement is obsolete in version 5.6 and later.
+The LEF parser will ignore this statement.
+To avoid this warning in the future, remove this statement from the LEF file with version 5.6 or later. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/ip/PLLTS28HPMLAINT/lef/PLLTS28HPMLAINT.lef at line 10.
+
+[WARNING ODB-0220] WARNING (LEFPARS-2009): USEMINSPACING PIN statement is obsolete in version 5.6 or later.
+ The USEMINSPACING PIN statement will be ignored. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/ip/PLLTS28HPMLAINT/lef/PLLTS28HPMLAINT.lef at line 18.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/ip/PLLTS28HPMLAINT/lef/PLLTS28HPMLAINT.lef, created 1 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp30p140cg.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp30p140cg.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140cg_150a/lef/tcbn28hpcplusbwp30p140cg.lef at line 12519.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140cg_150a/lef/tcbn28hpcplusbwp30p140cg.lef, created 47 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140hvt_110a/lef/tcbn28hpcplusbwp30p140hvt.lef at line 272138.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140hvt_110a/lef/tcbn28hpcplusbwp30p140hvt.lef, created 1098 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140_110a/lef/tcbn28hpcplusbwp30p140.lef at line 272138.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140_110a/lef/tcbn28hpcplusbwp30p140.lef, created 1098 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140lvt_110a/lef/tcbn28hpcplusbwp30p140lvt.lef at line 272138.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140lvt_110a/lef/tcbn28hpcplusbwp30p140lvt.lef, created 1098 library cells
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp30p140mb.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site dcore in tcbn28hpcplusbwp30p140mb.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140mb_170a/lef/tcbn28hpcplusbwp30p140mb.lef at line 22327.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140mb_170a/lef/tcbn28hpcplusbwp30p140mb.lef, created 24 library cells
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp30p140mblvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site dcore in tcbn28hpcplusbwp30p140mblvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140mblvt_170a/lef/tcbn28hpcplusbwp30p140mblvt.lef at line 22327.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140mblvt_170a/lef/tcbn28hpcplusbwp30p140mblvt.lef, created 24 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140opphvt_110a/lef/tcbn28hpcplusbwp30p140opphvt.lef at line 5487.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140opphvt_110a/lef/tcbn28hpcplusbwp30p140opphvt.lef, created 18 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140opp_110a/lef/tcbn28hpcplusbwp30p140opp.lef at line 5487.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140opp_110a/lef/tcbn28hpcplusbwp30p140opp.lef, created 18 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140opplvt_110a/lef/tcbn28hpcplusbwp30p140opplvt.lef at line 5487.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140opplvt_110a/lef/tcbn28hpcplusbwp30p140opplvt.lef, created 18 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp30p140oppuhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140oppuhvt_150a/lef/tcbn28hpcplusbwp30p140oppuhvt.lef at line 5493.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140oppuhvt_150a/lef/tcbn28hpcplusbwp30p140oppuhvt.lef, created 18 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp30p140oppulvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140oppulvt_150a/lef/tcbn28hpcplusbwp30p140oppulvt.lef at line 5493.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140oppulvt_150a/lef/tcbn28hpcplusbwp30p140oppulvt.lef, created 18 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp30p140uhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp30p140uhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site gacore in tcbn28hpcplusbwp30p140uhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140uhvt_140b/lef/tcbn28hpcplusbwp30p140uhvt.lef at line 272156.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140uhvt_140b/lef/tcbn28hpcplusbwp30p140uhvt.lef, created 1098 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp30p140ulvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp30p140ulvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site gacore in tcbn28hpcplusbwp30p140ulvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140ulvt_140b/lef/tcbn28hpcplusbwp30p140ulvt.lef at line 272156.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp30p140ulvt_140b/lef/tcbn28hpcplusbwp30p140ulvt.lef, created 1098 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp35p140cghvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp35p140cghvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcoreExt in tcbn28hpcplusbwp35p140cghvt.lef already seen in tcbn28hpcplusbwp30p140cg.lef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140cghvt_150a/lef/tcbn28hpcplusbwp35p140cghvt.lef at line 12519.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140cghvt_150a/lef/tcbn28hpcplusbwp35p140cghvt.lef, created 47 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp35p140cg.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp35p140cg.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcoreExt in tcbn28hpcplusbwp35p140cg.lef already seen in tcbn28hpcplusbwp30p140cg.lef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140cg_150a/lef/tcbn28hpcplusbwp35p140cg.lef at line 12519.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140cg_150a/lef/tcbn28hpcplusbwp35p140cg.lef, created 47 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140hvt_110a/lef/tcbn28hpcplusbwp35p140hvt.lef at line 264613.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140hvt_110a/lef/tcbn28hpcplusbwp35p140hvt.lef, created 1044 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140_110a/lef/tcbn28hpcplusbwp35p140.lef at line 264613.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140_110a/lef/tcbn28hpcplusbwp35p140.lef, created 1044 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140lvt_110a/lef/tcbn28hpcplusbwp35p140lvt.lef at line 264613.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140lvt_110a/lef/tcbn28hpcplusbwp35p140lvt.lef, created 1044 library cells
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp35p140mbhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site dcore in tcbn28hpcplusbwp35p140mbhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140mbhvt_170a/lef/tcbn28hpcplusbwp35p140mbhvt.lef at line 22327.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140mbhvt_170a/lef/tcbn28hpcplusbwp35p140mbhvt.lef, created 24 library cells
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp35p140mb.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site dcore in tcbn28hpcplusbwp35p140mb.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140mb_170a/lef/tcbn28hpcplusbwp35p140mb.lef at line 22327.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140mb_170a/lef/tcbn28hpcplusbwp35p140mb.lef, created 24 library cells
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp35p140mblvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site dcore in tcbn28hpcplusbwp35p140mblvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140mblvt_170a/lef/tcbn28hpcplusbwp35p140mblvt.lef at line 22327.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140mblvt_170a/lef/tcbn28hpcplusbwp35p140mblvt.lef, created 24 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140opphvt_110a/lef/tcbn28hpcplusbwp35p140opphvt.lef at line 5487.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140opphvt_110a/lef/tcbn28hpcplusbwp35p140opphvt.lef, created 18 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140opp_110a/lef/tcbn28hpcplusbwp35p140opp.lef at line 5487.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140opp_110a/lef/tcbn28hpcplusbwp35p140opp.lef, created 18 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140opplvt_110a/lef/tcbn28hpcplusbwp35p140opplvt.lef at line 5487.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140opplvt_110a/lef/tcbn28hpcplusbwp35p140opplvt.lef, created 18 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp35p140oppuhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140oppuhvt_150a/lef/tcbn28hpcplusbwp35p140oppuhvt.lef at line 5493.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140oppuhvt_150a/lef/tcbn28hpcplusbwp35p140oppuhvt.lef, created 18 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp35p140oppulvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140oppulvt_150a/lef/tcbn28hpcplusbwp35p140oppulvt.lef at line 5493.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140oppulvt_150a/lef/tcbn28hpcplusbwp35p140oppulvt.lef, created 18 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp35p140uhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp35p140uhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site gacore in tcbn28hpcplusbwp35p140uhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140uhvt_140b/lef/tcbn28hpcplusbwp35p140uhvt.lef at line 264631.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140uhvt_140b/lef/tcbn28hpcplusbwp35p140uhvt.lef, created 1044 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp35p140ulvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp35p140ulvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site gacore in tcbn28hpcplusbwp35p140ulvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140ulvt_140b/lef/tcbn28hpcplusbwp35p140ulvt.lef at line 264631.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp35p140ulvt_140b/lef/tcbn28hpcplusbwp35p140ulvt.lef, created 1044 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140cgcwhvt_130a/lef/tcbn28hpcplusbwp40p140cgcwhvt.lef at line 6294.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140cgcwhvt_130a/lef/tcbn28hpcplusbwp40p140cgcwhvt.lef, created 22 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140cgcw_130a/lef/tcbn28hpcplusbwp40p140cgcw.lef at line 6294.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140cgcw_130a/lef/tcbn28hpcplusbwp40p140cgcw.lef, created 22 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140cgehvt_110a/lef/tcbn28hpcplusbwp40p140cgehvt.lef at line 6396.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140cgehvt_110a/lef/tcbn28hpcplusbwp40p140cgehvt.lef, created 35 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp40p140cghvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp40p140cghvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcoreExt in tcbn28hpcplusbwp40p140cghvt.lef already seen in tcbn28hpcplusbwp30p140cg.lef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140cghvt_150a/lef/tcbn28hpcplusbwp40p140cghvt.lef at line 12519.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140cghvt_150a/lef/tcbn28hpcplusbwp40p140cghvt.lef, created 47 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp40p140cg.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp40p140cg.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcoreExt in tcbn28hpcplusbwp40p140cg.lef already seen in tcbn28hpcplusbwp30p140cg.lef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140cg_150a/lef/tcbn28hpcplusbwp40p140cg.lef at line 12519.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140cg_150a/lef/tcbn28hpcplusbwp40p140cg.lef, created 47 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp40p140cguhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp40p140cguhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcoreExt in tcbn28hpcplusbwp40p140cguhvt.lef already seen in tcbn28hpcplusbwp30p140cg.lef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140cguhvt_170a/lef/tcbn28hpcplusbwp40p140cguhvt.lef at line 12519.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140cguhvt_170a/lef/tcbn28hpcplusbwp40p140cguhvt.lef, created 47 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140ehvt_110a/lef/tcbn28hpcplusbwp40p140ehvt.lef at line 264613.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140ehvt_110a/lef/tcbn28hpcplusbwp40p140ehvt.lef, created 1044 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140hvt_110a/lef/tcbn28hpcplusbwp40p140hvt.lef at line 264613.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140hvt_110a/lef/tcbn28hpcplusbwp40p140hvt.lef, created 1044 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140_110a/lef/tcbn28hpcplusbwp40p140.lef at line 264613.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140_110a/lef/tcbn28hpcplusbwp40p140.lef, created 1044 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140lvt_110a/lef/tcbn28hpcplusbwp40p140lvt.lef at line 264613.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140lvt_110a/lef/tcbn28hpcplusbwp40p140lvt.lef, created 1044 library cells
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp40p140mbhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site dcore in tcbn28hpcplusbwp40p140mbhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140mbhvt_170a/lef/tcbn28hpcplusbwp40p140mbhvt.lef at line 22327.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140mbhvt_170a/lef/tcbn28hpcplusbwp40p140mbhvt.lef, created 24 library cells
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp40p140mb.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site dcore in tcbn28hpcplusbwp40p140mb.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140mb_170a/lef/tcbn28hpcplusbwp40p140mb.lef at line 22327.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140mb_170a/lef/tcbn28hpcplusbwp40p140mb.lef, created 24 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140oppehvt_110a/lef/tcbn28hpcplusbwp40p140oppehvt.lef at line 5487.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140oppehvt_110a/lef/tcbn28hpcplusbwp40p140oppehvt.lef, created 18 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140opphvt_110a/lef/tcbn28hpcplusbwp40p140opphvt.lef at line 5487.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140opphvt_110a/lef/tcbn28hpcplusbwp40p140opphvt.lef, created 18 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140opp_110a/lef/tcbn28hpcplusbwp40p140opp.lef at line 5487.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140opp_110a/lef/tcbn28hpcplusbwp40p140opp.lef, created 18 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140opplvt_110a/lef/tcbn28hpcplusbwp40p140opplvt.lef at line 5487.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140opplvt_110a/lef/tcbn28hpcplusbwp40p140opplvt.lef, created 18 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp40p140oppuhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140oppuhvt_150a/lef/tcbn28hpcplusbwp40p140oppuhvt.lef at line 5493.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140oppuhvt_150a/lef/tcbn28hpcplusbwp40p140oppuhvt.lef, created 18 library cells
+[INFO ODB-0394] Duplicate site core in tcbn28hpcplusbwp40p140uhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site bcore in tcbn28hpcplusbwp40p140uhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[INFO ODB-0394] Duplicate site gacore in tcbn28hpcplusbwp40p140uhvt.lef already seen in tsmcn28_9lm6X2ZUTRDL.tlef
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140uhvt_140b/lef/tcbn28hpcplusbwp40p140uhvt.lef at line 264631.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tcbn28hpcplusbwp40p140uhvt_140b/lef/tcbn28hpcplusbwp40p140uhvt.lef, created 1044 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/tpbn28v_9lm.lef at line 205.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/tpbn28v_9lm.lef, created 7 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/tpbn28v.lef at line 108.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/tpbn28v.lef, created 5 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tphn28hpcpgv18_110a/mt_2/9lm/lef/tphn28hpcpgv18_9lm.lef at line 67271.
+
+[INFO ODB-0227] LEF file: /nfs/share/foundry/t28/tsmc28nmhpcplus/TSMCHOME/digital/Back_End/lef/tphn28hpcpgv18_110a/mt_2/9lm/lef/tphn28hpcpgv18_9lm.lef, created 123 library cells
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts1n28hpcplvtb2048x48m8sw_180a.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts1n28hpcplvtb512x128m4sw_180a.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts1n28hpcplvtb512x64m4sw_180a.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts1n28hpcplvtb8192x64m8sw_180a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta128x32m2f_130a.lef at line 2622.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta128x32m2f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta128x64m2f_130a.lef at line 4734.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta128x64m2f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta128x80m2f_130a.lef at line 5790.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta128x80m2f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta128x8m2f_130a.lef at line 1038.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta128x8m2f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta256x16m2f_130a.lef at line 1601.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta256x16m2f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta256x32m4fw_130a.lef at line 4413.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta256x32m4fw_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta32x128m2f_130a.lef at line 8888.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta32x128m2f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta32x32m2f_130a.lef at line 2552.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta32x32m2f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta512x64m4f_130a.lef at line 6080.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta512x64m4f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x100m2fw_130a.lef at line 10183.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x100m2fw_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x128m2f_130a.lef at line 8923.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x128m2f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x128m2fw_130a.lef at line 12899.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x128m2fw_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x32m2f_130a.lef at line 2587.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x32m2f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x64m2f_130a.lef at line 4699.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x64m2f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x80m2f_130a.lef at line 5755.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x80m2f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x88m2fw_130a.lef at line 9019.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x88m2fw_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x8m2f_130a.lef at line 1003.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x8m2f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x92m2fw_130a.lef at line 9407.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x92m2fw_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x96m2fw_130a.lef at line 9795.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta64x96m2fw_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta8x128m2f_130a.lef at line 8818.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta8x128m2f_130a.lef, created 1 library cells
+[WARNING ODB-0220] WARNING (LEFPARS-2001): No VERSION statement found, using the default value 5.8. See file /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta8x144m2f_130a.lef at line 9874.
+
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts5n28hpcplvta8x144m2f_130a.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts6n28hpcplvta16x128m2f_130a.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts6n28hpcplvta2048x32m8sw_130a.lef, created 1 library cells
+[INFO ODB-0227] LEF file: /nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/lef/ts6n28hpcplvta512x2m8f_130a.lef, created 1 library cells
+[INFO ODB-0127] Reading DEF file: /nfs/share/home/xuyipei/paper/code/data/paper/def/s713.def
+[INFO ODB-0128] Design: s713
+[INFO ODB-0130]     Created 61 pins.
+[INFO ODB-0131]     Created 135 components and 556 component-terminals.
+[INFO ODB-0133]     Created 125 nets and 286 connections.
+[INFO ODB-0134] Finished DEF file: /nfs/share/home/xuyipei/paper/code/data/paper/def/s713.def
+Exported 125 regular nets to /nfs/share/home/xuyipei/paper/ccfa-workfiles/artifacts/paper-code/reproduction/openrcx extension s713/cases/s713/layout.jsonl

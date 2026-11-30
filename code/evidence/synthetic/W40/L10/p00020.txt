@@ -1,0 +1,2 @@
+0 controlled planar stack
+Q ground -40 -40 0 40 -40 0 40 50 0 -40 50 0

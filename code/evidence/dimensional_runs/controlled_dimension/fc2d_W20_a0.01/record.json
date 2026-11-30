@@ -1,0 +1,69 @@
+{
+  "wall_s": 180.08723036199808,
+  "user_s": 179.777695,
+  "system_s": 0.280916,
+  "maxrss_kib": 1249740,
+  "returncode": -15,
+  "status": "timeout",
+  "log_bytes": 24838,
+  "fixture": {
+    "name": "fc2d_W20",
+    "solver": "fc2d",
+    "dimension": 2,
+    "half_window_um": 20.0,
+    "input": "evidence/synthetic/W20/section_2d.lst"
+  },
+  "accuracy": 0.01,
+  "threads": 1,
+  "physics": {
+    "complete_matrices": 13,
+    "last_relative_change": null,
+    "refined_panels": 4500,
+    "iteration_converged": false,
+    "last_attempted_panels": 4500,
+    "last_complete_matrix_panels": 4500,
+    "names": [
+      "target",
+      "neighbor1",
+      "neighbor2"
+    ],
+    "matrix_F": [
+      [
+        5.3231e-11,
+        -1.64169e-11,
+        -1.63066e-11
+      ],
+      [
+        -1.62974e-11,
+        4.59444e-11,
+        -1.27193e-12
+      ],
+      [
+        -1.6422e-11,
+        -1.30401e-12,
+        4.59196e-11
+      ]
+    ],
+    "finite": true,
+    "max_asymmetry_fraction": 0.0022449324641656337,
+    "minimum_diagonal_F": 4.59196e-11,
+    "max_positive_offdiagonal_F": 0.0,
+    "minimum_row_sum_F": 2.0507500000000003e-11,
+    "row_asymmetry_fraction_of_own_diagonal": {
+      "target": 0.0022449324641656337,
+      "neighbor1": 0.0026009698679273397,
+      "neighbor2": 0.002513088093101911
+    },
+    "physical_check": "report_signs_and_asymmetry_no_silent_clipping"
+  },
+  "screen": {
+    "accepted": false,
+    "reasons": [
+      "process_not_completed",
+      "iterations_not_converged"
+    ],
+    "print_roundoff_relative": 5e-06,
+    "scope": "convergence and signs only; symmetry remains separately reported, not an absolute-error certificate"
+  },
+  "matrix_units": "F/m"
+}

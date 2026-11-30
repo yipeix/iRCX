@@ -1,0 +1,21 @@
+{
+  "seed": 2026110302,
+  "per_family": 4,
+  "count": 20661,
+  "excluded": 9,
+  "target_design_used": false,
+  "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/scripts/fresh_finite.py",
+  "source_sha256": "9dee48be20b64be35942af7e446a14f2e50581c6bf65e7aa421ec357b4578f26",
+  "run_record_sha256": "e68cdbbc4b49236f69bfc2f1ebf05ebba05a0544f3f534a973f4fc3e7a018f17",
+  "sections_sha256": "eae829ff4f9d689ce71a56c17af313e507bce92ab03dfef1bb8124289862b455",
+  "public_sampler_reproduces_original_keys": true,
+  "excluded_inputs_sha256": {
+    "samples.table": "57caac3d4e4c28bf24913b60bd3e32c8bc56a5d45106bb45b484adf2fbd65a0c",
+    "validation.table": "e93585308908ed248ba29397d8c00d709e0b2d4dbf20bc875d7e36f96d5ade75",
+    "controls.table": "c3edb84b8c93ad7c58793fd846de83f8db6e0bc9d06d1aac5a9d842573eef034"
+  },
+  "valid_field_labels": 20660,
+  "failed_field_labels": 1,
+  "interpolation_error_filter_used": false,
+  "excluded_inputs_distributed": false
+}

@@ -1,0 +1,26 @@
+{
+  "wall_s": 0.02284221723675728,
+  "user_s": 0.014506,
+  "system_s": 0.0062169999999999994,
+  "maxrss_kib": 11012,
+  "returncode": 0,
+  "status": "completed",
+  "log_bytes": 125,
+  "fixture": {
+    "name": "ircx2d_repeat1",
+    "solver": "ircx2d",
+    "dimension": 2,
+    "input": "evidence/synthetic/W20/section_target_input.txt",
+    "boundary": "native FDM substrate and outer boundary"
+  },
+  "threads": 1,
+  "accuracy": null,
+  "fdm": {
+    "solver_wall_s": 0.01727964,
+    "maxwell_ff_per_um": [
+      0.048417631335380976,
+      -0.01449091939445097,
+      -0.014490918534918013
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+* 2D iRCX section: coordinate scale um; capacitance output F/m
+C w0_c0_0.txt 1 0 0
+C w1_c1_0.txt 1 0 0
+C w2_c2_0.txt 1 0 0
+C ground_c3_0.txt 1 0 0 +
+C ground_c4_0.txt 1 0 0

@@ -1,0 +1,572 @@
+{
+  "parasitic_extraction/fullchip/core/database/config/RCXConfig.cc": {
+    "package_sha256": "149071c863ce7e5be2823efd1cdaa3a14a412fff68aafc3e016323e6dc9496aa",
+    "sha256": "75208710c4ca867dd8e1eb75095e69ac765aa3cab18e0011fa42fabf2bfa33cf",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/config/RCXConfig.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/config/RCXConfig.hh": {
+    "package_sha256": "3216c48263dd67d37f81e93dd56e9cd4f943669038935a43649d5fbe04fdb32d",
+    "sha256": "e560b0ebea71fea4f96b3d60f0f212e30d0645932cb11f9d48f584dfaa27c4e4",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/config/RCXConfig.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/design/CornerNetPool.hh": {
+    "package_sha256": "4a817ff5e13cbf556a8a442c12a094b73278ad24c2ad49d54f9b57515daf06c4",
+    "sha256": "1e3720ffb5381eadc05d72b598c13eca6882b9eee2c5a5c3ee014a525ccda795",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/design/CornerNetPool.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/design/LayerTable.hh": {
+    "package_sha256": "fc23a635363cd56a952be31dce67c26f439489dc3d8066d6a6100f08f96c234b",
+    "sha256": "e45dc8183a45ce9a91b1fcf01096eedf8dc682599eba6c25b23e88be56e608f4",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/design/LayerTable.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/design/LayoutData.hh": {
+    "package_sha256": "53ca79df98b83007766182df658f923dd788d19c7322b125fe74f88ed80e3bb5",
+    "sha256": "323cddfcf679d4083b90fad5a0011ed1fe64c6490a3b3bdcc4e8a113f2b2ad03",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/design/LayoutData.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/design/NetEnvironment.hh": {
+    "package_sha256": "4b43dfec0039bc82608abb87e779c1504532e0b6f4060515f54b863e5715f7cd",
+    "sha256": "c6700e158c08776ab29c53b27721047cd5bca09d0cfbd7cd95f29437898aa722",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/design/NetEnvironment.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/design/NetEtchProfile.hh": {
+    "package_sha256": "c41c45e200fe7dbabe149ff960e3a9c661ef897e1d221b7cddb7b168c3dd9b53",
+    "sha256": "73da3f51720b53c41120014d61e86c89ca38b93a18e438d5c4ff61eecc467f43",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/design/NetEtchProfile.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/design/RCTable.hh": {
+    "package_sha256": "15bf3eead3db8ad05d55e52e58bc76282ea449f7c8d459af387601ab87dc4299",
+    "sha256": "2e053264a41be7cd3a3ad09a7bea08c61762e52e86622f1ede3f37ce60d34120",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/design/RCTable.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained. Framework logging replaced by local facade; progress-only counters removed."
+  },
+  "parasitic_extraction/fullchip/core/database/design/RCXData.cc": {
+    "package_sha256": "4c5b070b184f8dfc061844e5268b466b9f4208cff054a71c96d4b0f3e5708a74",
+    "sha256": "6ee1000ba8fd7c02e1f0e262f96dfd05d827669777bd992b2e47efa615ec220a",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/design/RCXData.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/design/RCXData.hh": {
+    "package_sha256": "cbeaf6f2be67e04d6d9aff000711a6979de494f9b5bf003a081ab8dd026c9779",
+    "sha256": "9c8330abcd3085ee045e80f48366ddc8d8b6d012d9962dee3b6e3490536970f3",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/design/RCXData.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/design/ReciprocalCap.hh": {
+    "package_sha256": "e19fad09ed7f4f04356689474b46bc2245ff67d37c7f850a1f537bfd730144ad",
+    "sha256": "fcfb2d3e47a1ce6b6552c67dba86225a1afd1812d00e6d18529785445b704eb8",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/design/ReciprocalCap.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/design/RoutingLayer.hh": {
+    "package_sha256": "d21fb3f750f35142145f98de0344e8bd29c29404a005f6bf30d1dbf3a821c33d",
+    "sha256": "a5a124fbf67646e95ea8df5b0f695aff2a2ecdfd8845d218c0c49ab25b7c3d9a",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/design/RoutingLayer.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/design/SpefContext.hh": {
+    "package_sha256": "7f8d14ac311077e990de287b4b70dbdb74e27458421646c1beaf8529a5128624",
+    "sha256": "9be5d1245c828fa33ab66b29eec1297b5d2cf3d1bdbafe6a0909ec1dcf0277a1",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/design/SpefContext.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/design/TopoPool.cc": {
+    "package_sha256": "1d9cfc4d44a748007ed582fb55d0015846fe090611814a8ee7196296701102e9",
+    "sha256": "6aa9fbf36c6b4d041fbc71249f85ae68433f65c3f398c920f40e93214fe08aa4",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/design/TopoPool.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/design/TopoPool.hh": {
+    "package_sha256": "293a0a408965cb159cfaa4d2199b90791d6ad52c2a8ec548929e92938b0cf9ed",
+    "sha256": "a665d8ad43c33ebe34db4b5881ae176fd85076fe10901c946506eae759e0e095",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/design/TopoPool.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/process/ItfBuilder.cpp": {
+    "package_sha256": "881003b9f9a0d96735a50de3cb1d123c7d7ab1a7323d26cf4fb33296128498d8",
+    "sha256": "d10026f9b22a950c749f0a3a40b5fb7628fc89f0f892047add9c457a5fa819bc",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/process/ItfBuilder.cpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/process/ItfBuilder.hpp": {
+    "package_sha256": "d877d4a80ab5a9149d79d1941ff2f82d6c7cfa3d098dc9ae5b09cbac2f412c47",
+    "sha256": "83c59698ce16715d542e8a24507d4b3d6da3ce56999df991ca837cdb3e98357b",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/process/ItfBuilder.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/process/Layer.cpp": {
+    "package_sha256": "3493120d3b5ae231b5cc147f431cacf9081bfcea4caa25c21af29c39f0758b7d",
+    "sha256": "999ff5997399b75420130b631bee51c91f8dbc8b3652ded5861b8e6519aba094",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/process/Layer.cpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/process/Layer.hpp": {
+    "package_sha256": "28989fa2e8173022823027b93e133c468c988b5aa2e037c76add43880f836737",
+    "sha256": "f204b6e1bcf1ad5e16dd7033ad60387a2163de8b50e9002779ebb6c9e53f6bd1",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/process/Layer.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/process/ProcessCorner.cpp": {
+    "package_sha256": "db34e252c05b9bc137b3cb853ebdd025ec427b8a2aa9659da1bf93d5fef4e90c",
+    "sha256": "2698746ad447ec5447d2d870cb773c891d18b62e2c484fc499e300169654b2f8",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/process/ProcessCorner.cpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/database/process/ProcessCorner.hpp": {
+    "package_sha256": "ed148ef335f8856f02bd6b8ab109b8a9d4ebf37dff9aa89db932bea84e95f5ff",
+    "sha256": "56dc6d0ee98d5cb007bba1da4ef03336587e96199dbc3387ffbb9562559b7651",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/database/process/ProcessCorner.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/flow/extraction/Extraction.cc": {
+    "package_sha256": "eedcf625ace0e367eec32182458f5886fbf944b48bff2e941aa3edba17565cea",
+    "sha256": "a6c6ffd6a6c573c697a0dd376a6271432c632c1f7c6368f8400115135d902abf",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/flow/extraction/Extraction.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained. Framework logging replaced by local facade; progress-only counters removed."
+  },
+  "parasitic_extraction/fullchip/core/flow/extraction/Extraction.hh": {
+    "package_sha256": "a87b22ea361ceacffb2a17336a8f6d49970c09c7ffc002ad6ea2752c81284f27",
+    "sha256": "1a7e9cc48192bf1ea331d7eb98d0b7890bc631daba3731a60a7eb0599fa0018f",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/flow/extraction/Extraction.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/flow/report/Report.cc": {
+    "package_sha256": "112dcf0cf149cdb35cd4f0ecffe2de39ac57d8a201f338af50af1b1089cb7d90",
+    "sha256": "2fe298208dd1e9cd69bd88f01443c11b3e99504f1054869802f8282f5c932156",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/flow/report/Report.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained. Framework logging replaced by local facade; progress-only counters removed."
+  },
+  "parasitic_extraction/fullchip/core/flow/report/Report.hh": {
+    "package_sha256": "0f1eca1ff866a3331b17837a09f37a0c575b1de7f40741c607ae3009383fd264",
+    "sha256": "bf114ce8c9aa569544cc1dede60de8636bc196fd4213269d0114d366ceff6fec",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/flow/report/Report.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/flow/setup/Setup.cc": {
+    "package_sha256": "637a6e3705e7e92c967f6ecf0c87ad7a0cdf2b8260a7cd68bf9d8797f96abe5a",
+    "sha256": "b1e2ed9817d038eab2da87c108edb2b64ce11fb7ab1eeb34d832be741d12d42f",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/flow/setup/Setup.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained. Former host database adaptation removed; standalone initialization retained. Framework logging replaced by local facade; progress-only counters removed."
+  },
+  "parasitic_extraction/fullchip/core/flow/setup/Setup.hh": {
+    "package_sha256": "cae3c72240f453eab701d917621d755494a4e0ba98dcdf845bea967f2a550d8b",
+    "sha256": "8ec64f13a449601758d80e02d7126a579fcbb807e5f58eb65e09b5f57c2b3afa",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/flow/setup/Setup.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained. Former host database adaptation removed; standalone initialization retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/capacitance/CapTableQuery.cc": {
+    "package_sha256": "aa07f3c62791450cf7a27ca9dd397c781ed6a426151186d418ac9c022a3d9840",
+    "sha256": "ff1c3cf2a613044cd98a49032e09283fcaa54fad978e86165d7f1714beb10a77",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/CapTableQuery.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/capacitance/CapTableQuery.hh": {
+    "package_sha256": "b62713db14b4b3f919785ef16c3c8be4e47752813ed9f07afb835257755f5057",
+    "sha256": "146becd827a8569051c124b676ee13a7c5208ccf97d005e488d1fb2a6cf682b6",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/CapTableQuery.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/capacitance/CapacitanceCalc.cc": {
+    "package_sha256": "5b31c40e43868026800a176a4841250992e23571c13a08ed1f95fefbf9954de7",
+    "sha256": "355d1f7a947ad5b9b64e21196373c066753281f376fc80c70622680840cb8c42",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/CapacitanceCalc.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/capacitance/CapacitanceCalc.hh": {
+    "package_sha256": "659f5d917c5c6ed73b2727978ca42df092e9c6499e963b25f7e229839e16342b",
+    "sha256": "5aa1198c412e013be589345f0d36ec01f8345c84b7fc3c53f8d945d2345231a4",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/CapacitanceCalc.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/capacitance/EdgeCapAccumulator.cc": {
+    "package_sha256": "a03f92752b0ac0c9fb45733b5a1f76e6a3f9294567117b8bef70132a7516462e",
+    "sha256": "d9115fa976733bbf8d198b82523949d910376c460734bf385bf7151d20d4062c",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/EdgeCapAccumulator.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/capacitance/EdgeCapAccumulator.hh": {
+    "package_sha256": "9f703e00dc2f5ed915431441b903dd12592d62b69bc848bcbde3003072f14619",
+    "sha256": "341a18063cb5f9936986142342dc44a2501de167b6e62a0eb60d7568aec6ae9a",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/EdgeCapAccumulator.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/capacitance/MultiNeighborCache.hh": {
+    "package_sha256": "9e62d854d592cf369b93d56e8accc197274cec1f9e637169e73c09d9f39a6f30",
+    "sha256": "8f9a5e9f8e43fd012f35865e85cf7254d0b8768ee8cc7160b047df37ea920631",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/MultiNeighborCache.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained. Explicit empty string default initialization."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/capacitance/PadCompletion.hh": {
+    "package_sha256": "81e4b34844fd3e39ef9bca96921e5a0afdf48483e33c1229e6cd00da897029bc",
+    "sha256": "ed9f560f7c4e70e587b4b2b64db489d11b4e5c87b1a0eaac918f3a43470ce169",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/PadCompletion.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/capacitance/PatchCoverage.hh": {
+    "package_sha256": "b089bf8a7d19cd987d58bf69146eb22547bc081a7a903f3f92fbd27d60f69c19",
+    "sha256": "e3aa55e347bbb848d04f6a6c6c4a35c5ded4afea6a4e43f4f7d02e3df45f0d16",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/PatchCoverage.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/capacitance/PatternAssembly.hpp": {
+    "package_sha256": "0c588c402661429ba7abd1a2f8c1ff6223720341dcab3abe0af8617e3d77c9c0",
+    "sha256": "317df7d493d8b22cde7acf35f6aa1ff62300ac9db8f33f6ab9f03bb628b00ac5",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/PatternAssembly.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/capacitance/PatternGrid.hh": {
+    "package_sha256": "c15e96b5014fc4aa6ef889d4762a544ed6865f50d6f610400e425ee1acb7acf0",
+    "sha256": "23a2ff63b174f044d78ad5716c54beb13a37f173a13769996e9bec13066b1e69",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/capacitance/PatternGrid.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/resistance/ResistanceCalc.cc": {
+    "package_sha256": "8af136bdca143421bed41a274a0aef73d632b95bd0590ef37bb3b0d8ea7c5b3c",
+    "sha256": "b84fad7613e56b2e6990906b96063cca90ae604b59aaf5eba94bd33a9d177f2d",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/resistance/ResistanceCalc.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/resistance/ResistanceCalc.hh": {
+    "package_sha256": "59b3d1453aebae3bc8b7c840337e2d432f43cc11b7e7ef3a2822552766b6d6db",
+    "sha256": "3284a2e54ca31bc54c6a94e57b5d9e54317d7711838cbe09837f4612a33bf943",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/resistance/ResistanceCalc.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/resistance/ResistanceTemperature.hh": {
+    "package_sha256": "e5ea7ad0b40a3db2f2340e7d69954d177e6cafe21d60902cde7fe87091363c6b",
+    "sha256": "123526722770cbd27a792bf15fc33b3429b30229f65547919a9eaa4a11480769",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/resistance/ResistanceTemperature.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/resistance/ViaResistanceModel.cc": {
+    "package_sha256": "81acbdabf4cbc5e785ebaa7cc46b64e21062677e69e20b4328335d8c9a294d48",
+    "sha256": "d29a3101ed76367190549813737dcfe90d6765b81177c5e2686124f8f2b4fc8e",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/resistance/ViaResistanceModel.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/resistance/ViaResistanceModel.hh": {
+    "package_sha256": "1010a2b0b6ef7728a81abffcbf423f9dfe18bdd58b40e842f5e124e4808433b3",
+    "sha256": "5a38b1c5c10c1842550f64c4002bcb1abf56e3a4185a9011d02780cb0bb47504",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/resistance/ViaResistanceModel.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/resistance/WireResistanceModel.cc": {
+    "package_sha256": "78f0c8ffc672eac59ac0adf78dbac42844bbc56b2c549addfe41e71fb138bc09",
+    "sha256": "d2c58358a0d50e8384bab4a85ae9584dbd04f0d0819b0957cec76fd631bc0f54",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/resistance/WireResistanceModel.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/calculate/resistance/WireResistanceModel.hh": {
+    "package_sha256": "12fabe2dc5c765e75020d656f05009c3da419a1f958831b8dac014ed93694d7b",
+    "sha256": "4e9ea639579ded20cd8e9be47a6a3001f83e0f29a619c1d8c6e2a480c6f9a3f9",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/calculate/resistance/WireResistanceModel.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/environment/Environment.cc": {
+    "package_sha256": "4f27a97465325a79ea147d81ff2248627f662101ef9b787fd64903ecf3e85f7f",
+    "sha256": "c187e35ce1ba64454f000199e8e83b3f298d7c0d3f672b17b9234ec293dfd355",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/environment/Environment.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/environment/Environment.hh": {
+    "package_sha256": "ae4028915c8de860c07d82a93349161ae98dabc1f00fb4cd38cffb6c012778bb",
+    "sha256": "5732eb2fefc980dc82745589ad5290d7566e1e165fde482b9652a47d0f5f9f7c",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/environment/Environment.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/environment/ExactCrossCoverage.hh": {
+    "package_sha256": "3b281134bad0f42606ba63e42dfab25a47fe4baf4eb921d2c593ad8589357289",
+    "sha256": "78af14dfdb9bded582128526bc60ff34a85ff20c0efdb715d4b082379a6c06f0",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/environment/ExactCrossCoverage.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/environment/IntervalEngine.hh": {
+    "package_sha256": "e88e3d133b96508edc5313b20cf2486a7cd78694976c910338fb24e7d1367283",
+    "sha256": "ba9e4e17c206f761607646f1c1798ec08fc0f628fe62ccfadcd1b68454489e70",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/environment/IntervalEngine.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/environment/Pixel.hh": {
+    "package_sha256": "de9e8af254be9864775cbbe1e0440287d97a06e77ca36e11401a03af57534167",
+    "sha256": "433a8b92c9cd2f2a9770d5929bda5689ac3d77c2c06440562b3bf5fbca2f4c27",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/environment/Pixel.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/environment/SearchTracks.hh": {
+    "package_sha256": "da74bbd41de78bde1860122a54c01b2a174f0b1c91192eaabbc72581a4402748",
+    "sha256": "e554dad3b86126f4ced63f7605abeaf69aa25f138cdddee52d6c6ac6de238ac5",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/environment/SearchTracks.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/environment/Track.hh": {
+    "package_sha256": "86c4077710583c3d90e846f3cc32c76c0c7b84aee3dc9103238ebcf6fbafb47f",
+    "sha256": "2d3df57e37f11a233092be53004383cc860febcdc9dd5d84f006744e733356d6",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/environment/Track.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/process/MetalDensity.hh": {
+    "package_sha256": "34be37b8112d19d9e9ded4220b34ebb7a52cdc9becc287fc4dc908276cf35cdf",
+    "sha256": "193e72cebc132b5a64f62c710aebf986f029252e428067f5aff5856c3eb38ea5",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/process/MetalDensity.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/process/ProcessVariation.cc": {
+    "package_sha256": "753b7f8b2764aa823b62afb1e69c0fc92bd4209e48b1c86d87b096bc714f136f",
+    "sha256": "323422b12078c3f076ecd8e3cf590e31986096faf0f33ddaf629728cfbacea03",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/process/ProcessVariation.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained. Framework logging replaced by local facade; progress-only counters removed."
+  },
+  "parasitic_extraction/fullchip/core/module/process/ProcessVariation.hh": {
+    "package_sha256": "19afbba5772a3313b3e20a474b9e9b42dfe26d63514a2b248b0e734a14aaf03b",
+    "sha256": "cd5ed743770ee0deb5b4d1d9b95b51ac3ffc1115fd8c6d565ffb1e90b12dbbd8",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/process/ProcessVariation.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/process/ThicknessModel.hh": {
+    "package_sha256": "78464cea9fd1e9b8562023cad33ba34ff14f8775f73bdd1b45cf1057bcf44acf",
+    "sha256": "8b245f20fe1518a706787d8796b8544bdfcc59de95c4d15e4327928b79bd1377",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/process/ThicknessModel.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/process/WidthModel.hh": {
+    "package_sha256": "307739c176e187d20366ec6a26ff7b9ee7cc34fb3a2a8ea08e59ae7df503ce7e",
+    "sha256": "458e47a2a0039afd2e4754a8ef78fe40ebe3d68be0c539d8e65bd35d702f662c",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/process/WidthModel.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/report/SpefDumper.cc": {
+    "package_sha256": "581f1ded9c1726a4ca8e117c002cf7fe642b168c66e68c5fdd039a69db927cd4",
+    "sha256": "551004e296f00f61e87b3b1929989fae2e56a67e9212185b3b2dd0e126c23fa3",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/report/SpefDumper.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained. Detect stream flush/close failures before reporting success."
+  },
+  "parasitic_extraction/fullchip/core/module/report/SpefDumper.hh": {
+    "package_sha256": "05af6c91c47ccab287741bae24cef70144f75b1bdf6ef7406694ff8a2156f8b0",
+    "sha256": "8038c5ce7a2e97b6e1183dfad45c5b3203f75dee12c7384a265e241c0fec2cfc",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/report/SpefDumper.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/report/SpefDumperDNet.cc": {
+    "package_sha256": "f5336a8c9af3d84bc5317138c0892d3624835187c2c93a01d960dbe8d53fbed7",
+    "sha256": "f37a4dcc5338b8fe8a28cc8c5e220cb1e7caf5b158b20bbe8ba0b6accdfaaafe",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/report/SpefDumperDNet.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/report/SpefDumperGeometry.cc": {
+    "package_sha256": "073f1ce4ec3bac7cfbbb597a80f128cb672278004889d6fe448e676625071981",
+    "sha256": "f1e4072098a04fcda63da27f8f379068edaf4c73280bbcc9315b097537c1004c",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/report/SpefDumperGeometry.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/report/SpefDumperHeader.cc": {
+    "package_sha256": "4aabc7099b1c7f4da47fab09560b552956fd93ae08f54ebe931cc425d3aae9ed",
+    "sha256": "2763d8e378b15f6aac73ea7b71b45d0c2c330d2523b6f7873fe708f550ad7028",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/report/SpefDumperHeader.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained. SPEF VENDOR changed to personal author."
+  },
+  "parasitic_extraction/fullchip/core/module/topology/TopologyBuilder.cc": {
+    "package_sha256": "8b2e39ca2a8eea04b231f47658182668f7ce576474db1cfdff26366bd345fa26",
+    "sha256": "90019a5a8a8f2d632c992f1ab5ab6cc92510960faa281df420faf614187dc483",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/topology/TopologyBuilder.cc",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/module/topology/TopologyBuilder.hh": {
+    "package_sha256": "da137d2373dacb1d8aa40204f2087745d6f9da1e14cf3cd8433890cd4322317f",
+    "sha256": "7f5029bfaa993daf58a350a2cd2b981dda3fa29da7fb9e1ef287b8f4264cea96",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/module/topology/TopologyBuilder.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/cap_table/CapTable.cpp": {
+    "package_sha256": "7d7a9c1285ca4bef6fef3b99a0a64a5b897652bcb7c487d439f7002306a384b7",
+    "sha256": "b89650c51c786f5a618e2a8999aeba4938e07bf1fc877b86c7c9c7ceb0f63f4c",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/cap_table/CapTable.cpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/cap_table/CapTable.hpp": {
+    "package_sha256": "a6ff938d2f5cac31d7b2148ba2916e04249f2a23d6d66b6778ee0eb8c92dc65b",
+    "sha256": "12fa6c4da0e79170d346b6d7303a9cfa79430cbc7b3e83e30e887229e2a3053b",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/cap_table/CapTable.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itf1DLUT.hpp": {
+    "package_sha256": "4a509c0c6354dea53affbbe8f0cbdf0fce7f026a0512cfb450c1f97fa7267e14",
+    "sha256": "99059e37d41282c343cea6a111145b92c946b24ba2c8a8d8a515723f6b2c3e10",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itf1DLUT.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itf2DLUT.hpp": {
+    "package_sha256": "3d1de0222d7caf0f8ecdafda588e5e52de2286ea3ccea7c97861d1a496ef904b",
+    "sha256": "c63f6e95515a561787f7e580675a5406664b6ae19baff3198ee098bc5a136c14",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itf2DLUT.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itf_lex.l": {
+    "package_sha256": "059cfc5d018e58f35f5cae096153e7a12975fef757afa932b2ea5b40f917dd0e",
+    "sha256": "7350a5e3405678abdb99e66bb9352f7937c3b5619d3be3609fd259b7b2371833",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itf_lex.l",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itf_parser.yy": {
+    "package_sha256": "5c18e5de057532d29417bd8bdb87ca0d1595539a461cbe45157dd99eff15e291",
+    "sha256": "f5b45647d2dd3dd3d1fe04e0064d88c9ad5c78025aae3653ce020bc13ccd60ef",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itf_parser.yy",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfiConductor.cpp": {
+    "package_sha256": "ba0a1e5df2672b1d840facc574511244c91f318a1eb67ec74480bac072bcd702",
+    "sha256": "bcd81232d376bdb2b91e8742f27497e76057329a49eabcf2cee841559faa809c",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfiConductor.cpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfiConductor.hpp": {
+    "package_sha256": "215b00d954e5d428338aafc45c2bad87522ca910bfa0edb3eab35f61c2c7e03f",
+    "sha256": "206d946c37252687c0d95839552804ab97a4e7042cfcde2611a1d465b72d29bb",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfiConductor.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfiDielectric.cpp": {
+    "package_sha256": "5ac02fd219c59c0e5d28aed7c464da87d49af1d1467953a58947a174deef1094",
+    "sha256": "2111dd9684c8a816e73f09615c456963d64a17b7c660ec398b924f1a57ff355c",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfiDielectric.cpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfiDielectric.hpp": {
+    "package_sha256": "b339158a588443d2fce20461b65f5fa45293610490bf06b7aed66d34a2168492",
+    "sha256": "a3b67171b59403fc9b16e7b02682d5bb23d4b16f81cc44a7d93a7968ff4f8dab",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfiDielectric.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfiVia.cpp": {
+    "package_sha256": "8fcfefa5ca3c2fddc1652b368b2832439a48eea1f9c980498e98914fdd59444e",
+    "sha256": "e4811daa65ced9084a34c942512346a8c49fcb3bfe0f7696d037002ac148d6d8",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfiVia.cpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfiVia.hpp": {
+    "package_sha256": "117e34344d5ff2a34e164a4d1b33edcd533ddd4cdac3269b2b016e454e3f972e",
+    "sha256": "40eba2976d5bb3fb5dfb4312c86321ba9697de41639f43b18fb60dc6b38cc82e",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfiVia.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfrCallBacks.cpp": {
+    "package_sha256": "59f57d5490ba363d04d37b97866afcb881d33b059c7cb4151760db1c22a0bd15",
+    "sha256": "19ee0919e29d5e39279a226ab1f1dc94f0a86bb01cbfa0d8f19dba3ac0acfaae",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfrCallBacks.cpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfrCallBacks.hpp": {
+    "package_sha256": "1831b0006a3b2d417af0678eda18e26a6ff5376d4d7a2f7e3da354fbd795edc2",
+    "sha256": "a61829bc6bff7645a2058f9f6b5de8f31eb40e69eed6cfba23ee7da6be46d7c0",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfrCallBacks.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfrData.cpp": {
+    "package_sha256": "61bbe4591372c3a04def28adb219fc3a888adf9d4bafaf758ca7881aee9fe321",
+    "sha256": "8fd468c91a32541c8413fb4829bf052337ac07906ce3d6922cd5502ec91d74e3",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfrData.cpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfrData.hpp": {
+    "package_sha256": "20ef0499a2583fc2a63a8d356b04b1fd57db68daf8ea3123a38a98e5325dab82",
+    "sha256": "25d22fa0efb78746898b44e53ba008dcbf225394dd9bacbcdf9a178683835fa0",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfrData.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfrReader.cpp": {
+    "package_sha256": "09765b0fae6bf51ea0b92b91a8cbfc63cbcd77677c30a64735f933afb76c70c0",
+    "sha256": "96a66697b7eb92b0224dc135a01f79df434f49c81abdb4b9750e827db06d7b6f",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfrReader.cpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfrReader.hpp": {
+    "package_sha256": "3f4fcb040f8622f802510372e6a80deaecda02bf7dc7245c83dc04001c676adc",
+    "sha256": "687be26b6a78d488d0601e2f92e34605c039bc6d083ce2b569b022de67a92e94",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfrReader.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfrSettings.cpp": {
+    "package_sha256": "3bb5533b53dc8b0cc065dc473b90477311b0b094db9f38bece5256147698520f",
+    "sha256": "4613c316daf3a0bf246173c12cf97d8e35065e39abe6975ef18f41e12a638acb",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfrSettings.cpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/itf/itfrSettings.hpp": {
+    "package_sha256": "d15857979de4856ca2f69d563100ea5f5e9e2951b6d50bca2ecf0aac06eadb59",
+    "sha256": "3fae15f2d3b12a38d79b62ee07a0f2c91cd8f47b8bd09907f963189f43ac15e6",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/itf/itfrSettings.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/mapping/MappingBuilder.cpp": {
+    "package_sha256": "36222b53b19d94c91029bbcad0cf5057704b5a6b649f293e8f3fcc929b5d83fb",
+    "sha256": "0cc41c5bfb5fb07b577a72a062d4f5caeb2c8a96f948e2d7b94bdecc2b72785e",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/mapping/MappingBuilder.cpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/parser/mapping/MappingBuilder.hpp": {
+    "package_sha256": "04776fd34fcccd678a5987a83d0e2a1b844dabae8b3ec7e8321ce9698265ed99",
+    "sha256": "50fa82e124281d49b756bcbfc37fae840b65afbe07a182325934dad4219d70be",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/parser/mapping/MappingBuilder.hpp",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/utils/FormatUtils.hh": {
+    "package_sha256": "d5d80363d8cd46e3dee5e4d0d7e0305bbaec3fa4e5acd41069f41a0932f376f2",
+    "sha256": "e655cb14d96bb3770ff5cd32dcdf1394ebbd078f111fb0adebb1a9841a176ac4",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/utils/FormatUtils.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/utils/Geometry.hh": {
+    "package_sha256": "a28f399f048c3192d54b390d0f9517454f525dba34e53a00e795e20fde2acced",
+    "sha256": "6cb4649da7c68ca47bf3ef920af4ee42a1204fa6065b843f8f005ba21015bd7e",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/utils/Geometry.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/utils/GroupPool.hh": {
+    "package_sha256": "dda0ab2c476e7a841183d984c94ca29ea006b874db4e73df925e57f06f307d18",
+    "sha256": "81c67238de17456864d8e8782d257ff65e27f15c8ef2118e6870b4064de0f349",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/utils/GroupPool.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/utils/HashUtils.hh": {
+    "package_sha256": "6a512c74008846bfa5131525668a188294bdec918e72b69732758f8edb790f4a",
+    "sha256": "c97394b79529ee7a85157dd8ea9035f88d248521370b621e684f0a6f44ecd160",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/utils/HashUtils.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/utils/IntervalUtils.hh": {
+    "package_sha256": "1a66223bf839d21648939f781dce8c201d9cea26ccd95bd8b9cfb123d7a55fe3",
+    "sha256": "acf8b4e190aa3862a0d15c14cce689c22255f42722afed1f2590c7f8e3d8b4d0",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/utils/IntervalUtils.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/utils/ParallelUtils.hh": {
+    "package_sha256": "60c3c41c24c5c37b5f914ef8bf245653f62b1635a467ecadebc9f0442a3f828c",
+    "sha256": "5deb74402e21e410d72a4fef70be81f1f9bab17b9e10110f8a0a72d47b03ccec",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/utils/ParallelUtils.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/utils/PathUtils.hh": {
+    "package_sha256": "5ae535837b6e0c4a9ee7e4d9577b8b605c5386d9706ef5eff9b5f76195824752",
+    "sha256": "f7efc4d4b0fb2bb14fb0173e9860ba9481652b6cc48cbfdbd2dcbed41d0ee604",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/utils/PathUtils.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/utils/StringUtils.hh": {
+    "package_sha256": "78631b828f312f8fe46e238a1c244bef18b79a75d55eb9ef929f06f63fc85549",
+    "sha256": "af3dfbdce86202981a3c62c010cb585c25d9494449c697c48029aeb3ea7e8af6",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/utils/StringUtils.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  },
+  "parasitic_extraction/fullchip/core/utils/Types.hh": {
+    "package_sha256": "2cc6f6da4b74e864551c1d6307624e6202544d09b68363579312268dead62abd",
+    "sha256": "86953e00f3f552e4b471a260b1034d4b150c524f021bf4b69e431e764e39b55f",
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/source_finite/source/utils/Types.hh",
+    "transformation": "Personal author BSD declaration; clang-format and include ordering; adopted numerical algorithms retained."
+  }
+}

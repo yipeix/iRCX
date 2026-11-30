@@ -1,0 +1,97 @@
+{
+  "wall_s": 18600.64924298972,
+  "user_s": 135572.256396,
+  "system_s": 276.206686,
+  "maxrss_kib": 60884268,
+  "returncode": 0,
+  "status": "completed",
+  "threads": 8,
+  "physics": {
+    "complete_matrices": 16,
+    "last_relative_change": 0.198254,
+    "refined_panels": 1244432,
+    "iteration_converged": false,
+    "last_attempted_panels": 1244432,
+    "last_complete_matrix_panels": 1244432,
+    "names": [
+      "g1_wire_M2_w1",
+      "g2_wire_M2_w2",
+      "g3_wire_M2_w3",
+      "g4_wire_M2_w4",
+      "g5_wire_M2_w5",
+      "g6_wire_M0_w0"
+    ],
+    "matrix_F": [
+      [
+        9.46947e-16,
+        -3.98241e-16,
+        -3.8388e-17,
+        -3.9813e-16,
+        -3.83475e-17,
+        -7.09251e-17
+      ],
+      [
+        -3.98733e-16,
+        9.44201e-16,
+        -4.19577e-16,
+        -3.16912e-17,
+        -1.55264e-17,
+        -7.7809e-17
+      ],
+      [
+        -3.81612e-17,
+        -4.19871e-16,
+        6.58743e-16,
+        -1.5524e-17,
+        -1.63076e-17,
+        -1.67074e-16
+      ],
+      [
+        -3.98745e-16,
+        -3.15333e-17,
+        -1.55031e-17,
+        9.44549e-16,
+        -4.19118e-16,
+        -7.74477e-17
+      ],
+      [
+        -3.77847e-17,
+        -1.5155e-17,
+        -1.58103e-17,
+        -4.19831e-16,
+        6.59006e-16,
+        -1.67136e-16
+      ],
+      [
+        -7.39144e-17,
+        -8.00897e-17,
+        -1.7148e-16,
+        -7.98777e-17,
+        -1.71303e-16,
+        8.56139e-16
+      ]
+    ],
+    "finite": true,
+    "max_asymmetry_fraction": 0.004652847519449358,
+    "minimum_diagonal_F": 6.58743e-16,
+    "max_positive_offdiagonal_F": 0.0,
+    "minimum_row_sum_F": 8.644000000000245e-19,
+    "row_asymmetry_fraction_of_own_diagonal": {
+      "g1_wire_M2_w1": 0.003156776461618235,
+      "g2_wire_M2_w2": 0.0024154814493947863,
+      "g3_wire_M2_w3": 0.006688496120641907,
+      "g4_wire_M2_w4": 0.0025726563682773444,
+      "g5_wire_M2_w5": 0.006323159424952125,
+      "g6_wire_M0_w0": 0.005146360579298469
+    },
+    "physical_check": "report_signs_and_asymmetry_no_silent_clipping"
+  },
+  "screen": {
+    "accepted": false,
+    "reasons": [
+      "iterations_not_converged"
+    ],
+    "print_roundoff_relative": 5e-06,
+    "scope": "convergence and signs only; symmetry remains separately reported, not an absolute-error certificate"
+  }
+}

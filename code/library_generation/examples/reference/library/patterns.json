@@ -1,0 +1,22 @@
+{
+  "format": "IRCX_CAP_TABLE_V1",
+  "rows": 64,
+  "process": "${RUN}/process.json",
+  "process_sha256": "f2d5370e615182398ad1356833f8114d165e0f126864bc1a8e59790733ba4b75",
+  "coefficients": "${RUN}/base.table",
+  "coefficients_sha256": "44dc9887c1f6840586c52c04ff0a212d796989334440931864691984b37c9f14",
+  "library": "${RUN}/pending_library/patterns.captab",
+  "library_sha256": "536e17193dcd835a3841ab3e478319333cc0a9f94f49f163970260e73a2d80f8",
+  "target_designs_used": false,
+  "reference_capacitances_used": false,
+  "neural_network_used": false,
+  "interpolation": {
+    "method": "bounded local affine log-coefficient interpolation",
+    "neighbors": 64,
+    "ridge": 0.0001,
+    "distance_power": 3
+  },
+  "samples_per_family": 1,
+  "sample_seed": 2026102601,
+  "prepared_at": 1795248709.4246767
+}

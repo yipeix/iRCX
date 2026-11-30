@@ -1,0 +1,322 @@
+${FASTERCap_BUILD_SOURCE}/wxWidgets/src/common/platinfo.cpp(171): assert "Assert failure" failed in InitForCurrentPlatform(): failed to initialize wxPlatformInfo
+Running FasterCap version 6.0.7
+Copyright 2019 FastFieldSolvers S.R.L. http://www.fastfieldsolvers.com, All Rights reserved
+Starting capacitance extraction with the following parameters:
+Input file: section.lst
+Auto calculation with max error: 0.01
+Remark: Auto option overrides all other Manual settings
+
+2D Solver Engine invoked
+Solution scheme (-g): Collocation, GMRES tolerance (-t): 0.005
+Out-of-core free memory to link memory condition (-f): 5
+Potential interaction coefficient to mesh refinement ratio (-d): 1
+Mesh curvature (-mc): 3
+Number of input panels to solver engine: 512
+
+Iteration number #0 ***************************
+
+***************************************
+Refining the geometry.. 
+Refinement completed
+Mesh refinement (-m): 1e+32
+***************************************
+Computing the links.. 
+Number of panels after refinement: 512
+Number of links to be computed: 1034
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_w0  1.19048e-10 -5.31338e-11 -7.29385e-11 6.18673e-13 
+g2_w1  -5.32692e-11 4.52168e-11 2.07608e-11 2.24115e-14 
+g3_w2  -7.31415e-11 2.09459e-11 6.6626e-11 -1.32584e-12 
+g4_w3  1.24182e-12 -1.75798e-12 -3.25193e-12 1.2844e-11 
+Warning: capacitance matrix has a non-negative off-diagonal element at row 1 col 4
+Warning: capacitance matrix has a non-negative off-diagonal element at row 2 col 3
+Warning: capacitance matrix has a non-negative off-diagonal element at row 2 col 4
+Warning: capacitance matrix has a non-negative off-diagonal element at row 3 col 2
+Warning: capacitance matrix has a non-negative off-diagonal element at row 4 col 1
+Warning: capacitance matrix is not diagonally dominant due to row 1
+Warning: capacitance matrix is not diagonally dominant due to row 2
+Warning: capacitance matrix is not diagonally dominant due to row 3
+
+
+Solve statistics:
+Number of input panels: 512 of which 512 conductors and 0 dielectric
+Number of input panels to solver engine: 512
+Number of panels after refinement: 512
+Number of potential estimates: 1551
+Number of links: 1546 (uncompressed 262144, compression ratio is 99.4%)
+Max recursion level: 12
+Max Mesh relative refinement value: 0.00974126
+Iteration time: 0.007362s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 16761 kilobytes
+
+Iteration number #1 ***************************
+
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.00688811
+***************************************
+Computing the links.. 
+Number of panels after refinement: 588
+Number of links to be computed: 184964
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_w0  5.5769e-11 -1.74048e-11 -3.42431e-11 -2.84203e-13 
+g2_w1  -1.72984e-11 2.88568e-11 -3.08418e-12 -4.99313e-13 
+g3_w2  -3.46401e-11 -3.11762e-12 4.59898e-11 -1.4535e-12 
+g4_w3  -2.17484e-13 -5.27971e-13 -1.4913e-12 1.54146e-11 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 1.09944
+
+Solve statistics:
+Number of input panels: 512 of which 512 conductors and 0 dielectric
+Number of input panels to solver engine: 512
+Number of panels after refinement: 588
+Number of potential estimates: 277446
+Number of links: 185552 (uncompressed 345744, compression ratio is 46.3%)
+Max recursion level: 21
+Max Mesh relative refinement value: 0.00688746
+Iteration time: 0.079277s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 16830 kilobytes
+
+Iteration number #2 ***************************
+
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.00487017
+***************************************
+Computing the links.. 
+Number of panels after refinement: 738
+Number of links to be computed: 318522
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_w0  5.82851e-11 -1.882e-11 -3.52274e-11 -4.14595e-13 
+g2_w1  -1.89752e-11 3.06848e-11 -3.14472e-12 -5.74966e-13 
+g3_w2  -3.50898e-11 -3.25685e-12 4.65275e-11 -1.26931e-12 
+g4_w3  -3.15998e-13 -5.81229e-13 -1.36559e-12 1.56085e-11 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.039646
+
+Solve statistics:
+Number of input panels: 512 of which 512 conductors and 0 dielectric
+Number of input panels to solver engine: 512
+Number of panels after refinement: 738
+Number of potential estimates: 477783
+Number of links: 319260 (uncompressed 544644, compression ratio is 41.4%)
+Max recursion level: 22
+Max Mesh relative refinement value: 0.00486888
+Iteration time: 0.142064s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 16937 kilobytes
+
+Iteration number #3 ***************************
+
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.00344282
+***************************************
+Computing the links.. 
+Number of panels after refinement: 1050
+Number of links to be computed: 662702
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_w0  5.94461e-11 -1.87993e-11 -3.64475e-11 -4.19248e-13 
+g2_w1  -1.89384e-11 3.07058e-11 -3.16352e-12 -5.74422e-13 
+g3_w2  -3.63457e-11 -3.21537e-12 4.76985e-11 -1.28685e-12 
+g4_w3  -3.24217e-13 -5.89936e-13 -1.34393e-12 1.55994e-11 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.0232974
+
+Solve statistics:
+Number of input panels: 512 of which 512 conductors and 0 dielectric
+Number of input panels to solver engine: 512
+Number of panels after refinement: 1050
+Number of potential estimates: 994053
+Number of links: 663752 (uncompressed 1102500, compression ratio is 39.8%)
+Max recursion level: 23
+Max Mesh relative refinement value: 0.00344251
+Iteration time: 0.303276s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 17156 kilobytes
+
+Iteration number #4 ***************************
+
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.00243422
+***************************************
+Computing the links.. 
+Number of panels after refinement: 1452
+Number of links to be computed: 1269268
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_w0  6.03446e-11 -1.95377e-11 -3.65807e-11 -4.14806e-13 
+g2_w1  -1.94699e-11 3.15274e-11 -3.40976e-12 -5.86247e-13 
+g3_w2  -3.65433e-11 -3.41029e-12 4.81592e-11 -1.3363e-12 
+g4_w3  -3.73762e-13 -5.74472e-13 -1.32007e-12 1.56059e-11 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.015659
+
+Solve statistics:
+Number of input panels: 512 of which 512 conductors and 0 dielectric
+Number of input panels to solver engine: 512
+Number of panels after refinement: 1452
+Number of potential estimates: 1903902
+Number of links: 1270720 (uncompressed 2108304, compression ratio is 39.7%)
+Max recursion level: 24
+Max Mesh relative refinement value: 0.00243421
+Iteration time: 0.614195s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 33819 kilobytes
+
+Iteration number #5 ***************************
+
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.00172124
+***************************************
+Computing the links.. 
+Number of panels after refinement: 2106
+Number of links to be computed: 2655988
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_w0  6.09074e-11 -1.94859e-11 -3.72056e-11 -4.30837e-13 
+g2_w1  -1.94914e-11 3.15328e-11 -3.38617e-12 -5.69439e-13 
+g3_w2  -3.70977e-11 -3.44903e-12 4.87419e-11 -1.27459e-12 
+g4_w3  -3.76104e-13 -5.96729e-13 -1.30507e-12 1.57123e-11 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.011647
+
+Solve statistics:
+Number of input panels: 512 of which 512 conductors and 0 dielectric
+Number of input panels to solver engine: 512
+Number of panels after refinement: 2106
+Number of potential estimates: 3983982
+Number of links: 2658094 (uncompressed 4435236, compression ratio is 40.1%)
+Max recursion level: 25
+Max Mesh relative refinement value: 0.00172121
+Iteration time: 1.303396s (0 days, 0 hours, 0 mins, 1 s)
+Iteration allocated memory: 50660 kilobytes
+
+Iteration number #6 ***************************
+
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.00121708
+***************************************
+Computing the links.. 
+Number of panels after refinement: 2903
+Number of links to be computed: 5064972
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_w0  6.17271e-11 -1.9964e-11 -3.75439e-11 -4.26014e-13 
+g2_w1  -1.98986e-11 3.20072e-11 -3.41856e-12 -6.04852e-13 
+g3_w2  -3.75993e-11 -3.36117e-12 4.91792e-11 -1.30139e-12 
+g4_w3  -4.19096e-13 -5.82574e-13 -1.28317e-12 1.57125e-11 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.0127914
+
+Solve statistics:
+Number of input panels: 512 of which 512 conductors and 0 dielectric
+Number of input panels to solver engine: 512
+Number of panels after refinement: 2903
+Number of potential estimates: 7597458
+Number of links: 5067875 (uncompressed 8427409, compression ratio is 39.9%)
+Max recursion level: 26
+Max Mesh relative refinement value: 0.00121705
+Iteration time: 2.542423s (0 days, 0 hours, 0 mins, 2 s)
+Iteration allocated memory: 84017 kilobytes
+
+Iteration number #7 ***************************
+
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.000860582
+***************************************
+Computing the links.. 
+Number of panels after refinement: 4210
+Number of links to be computed: 10588772
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 
+GMRES Iteration: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_w0  6.21889e-11 -1.99715e-11 -3.79862e-11 -4.37264e-13 
+g2_w1  -1.98884e-11 3.19832e-11 -3.41323e-12 -5.72734e-13 
+g3_w2  -3.80532e-11 -3.34279e-12 4.96098e-11 -1.29155e-12 
+g4_w3  -4.67699e-13 -5.63193e-13 -1.25404e-12 1.57702e-11 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.00845691
+
+Solve statistics:
+Number of input panels: 512 of which 512 conductors and 0 dielectric
+Number of input panels to solver engine: 512
+Number of panels after refinement: 4210
+Number of potential estimates: 15883158
+Number of links: 10592982 (uncompressed 17724100, compression ratio is 40.2%)
+Max recursion level: 27
+Max Mesh relative refinement value: 0.000860578
+Iteration time: 5.529777s (0 days, 0 hours, 0 mins, 5 s)
+Iteration allocated memory: 183297 kilobytes
+
+Total allocated memory: 183297 kilobytes
+Total time: 10.672915s (0 days, 0 hours, 0 mins, 10 s)
+
+

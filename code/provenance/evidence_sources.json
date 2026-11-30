@@ -1,0 +1,217 @@
+{
+  "evidence/capacitance_details.csv": {
+    "source": "overleaf-online/supplementary/capacitance_details.csv",
+    "source_sha256": "f8fe23579900239a8db0b44a05a6d5a3b4b2c4c567cee3f03afc6ff3588668c5",
+    "transformation": "Keep all rows except historical ICCAD method; preserve cells and populations; normalize CSV newlines."
+  },
+  "evidence/endpoint_slack_accuracy.csv": {
+    "source": "overleaf-online/supplementary/endpoint_slack_accuracy.csv",
+    "source_sha256": "9572fe41a7bef31ab17ddea424b947e811bb243d0c3d4ed70ee43afb02cdcbda",
+    "transformation": "Keep all rows except historical ICCAD method; preserve cells and populations; normalize CSV newlines."
+  },
+  "evidence/timing_details.csv": {
+    "source": "overleaf-online/supplementary/timing_details.csv",
+    "source_sha256": "d4056ac5055486fcc92aea0bd59ff9d3b7ad00557f0fc1f58182fd72e389efb5",
+    "transformation": "Keep all rows except historical ICCAD method; preserve cells and populations; normalize CSV newlines."
+  },
+  "evidence/total_capacitance_accuracy.csv": {
+    "source": "overleaf-online/supplementary/total_capacitance_accuracy.csv",
+    "source_sha256": "c6c5a0ac11026d69f2bd59c4bd67f23ac82c0a4d485ec6de09b3251750c2dc0b",
+    "transformation": "Keep all rows except historical ICCAD method; preserve cells and populations; normalize CSV newlines."
+  },
+  "evidence/controlled_dimension.csv": {
+    "source": "overleaf-online/supplementary/controlled_dimension.csv",
+    "source_sha256": "b481aea255e769cca1580aa61a5956940058ca1e4196c8a7b893040aa1e8befe",
+    "transformation": "Keep all rows except historical ICCAD method; preserve cells and populations; normalize CSV newlines."
+  },
+  "evidence/library_budget.csv": {
+    "source": "overleaf-online/supplementary/library_budget.csv",
+    "source_sha256": "1a9602409e3ff919620803af1a64f4277e346e7ecb9b0794eebb79e947c6ceac",
+    "transformation": "Keep all rows except historical ICCAD method; preserve cells and populations; normalize CSV newlines."
+  },
+  "evidence/characterization.json": {
+    "source": "overleaf-online/evidence/library_characterization_20261117/analysis.json",
+    "source_sha256": "c7b8170070691f09119e89503eb735412bf406c4d41c513414e112e2ea38278b",
+    "transformation": "Select original cost summaries; omit raw input paths."
+  },
+  "evidence/library_budget.json": {
+    "source": "overleaf-online/evidence/library_characterization_20261117/analysis.json",
+    "source_sha256": "c7b8170070691f09119e89503eb735412bf406c4d41c513414e112e2ea38278b",
+    "transformation": "All original budget rows; direct controls are supplementary."
+  },
+  "evidence/dimension.json": {
+    "source": "overleaf-online/evidence/library_characterization_20261117/dimension.json",
+    "source_sha256": "da70e7661a33ce219cc89dbfd3ff0c341b0895d08437c9c62dc463886bbab4b5",
+    "transformation": "Select numerical evidence and protocol; omit source-path maps when present."
+  },
+  "evidence/common_pairs.json": {
+    "source": "overleaf-online/evidence/library_characterization_20261117/common_pairs.json",
+    "source_sha256": "76751421367e52710e0287aaf2b562e8aedc1809e2d25d1da4134c4ffded6b46",
+    "transformation": "Select numerical evidence and protocol; omit source-path maps when present."
+  },
+  "evidence/coordinates.json": {
+    "source": "overleaf-online/evidence/method_evidence_20261104/coordinates.json",
+    "source_sha256": "c963c18e6d644c8ecae97a870c515f9edbdfb87567fbe2a5e29ba3f28f1c0773",
+    "transformation": "Select numerical evidence and protocol; omit source-path maps when present."
+  },
+  "evidence/neighbor_sensitivity.json": {
+    "source": "overleaf-online/evidence/pattern_sensitivity_20261103/analysis.json",
+    "source_sha256": "e3cf8126e4ac6cf6ff334124526a42e28186aa171556fd2900c3cb366abb5d5e",
+    "transformation": "Select numerical evidence and protocol; omit source-path maps when present."
+  },
+  "evidence/matched_cost.json": {
+    "source": "overleaf-online/evidence/library_characterization_20261117/matched_cost.json",
+    "source_sha256": "da9c95747117db61c4e6efeae65275a1daf89f2eb7a10888c089e5e16dfbf41f",
+    "transformation": "Select numerical evidence and protocol; omit source-path maps when present."
+  },
+  "evidence/large_designs.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/large-designs-20261118/results.json",
+    "source_sha256": "09f740fb9557fa2c27e67460ab8403736233fedb2682ea58819a50899efc5726",
+    "transformation": "All three designs, both methods and component metrics; omit licensed input locations. Remove the tool-log path from def_counts."
+  },
+  "evidence/pattern_ablation.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/pattern-ablation-20261119/results.json",
+    "source_sha256": "074dbb122ae7d4897a52fb9b6d89b703e1c19e70b21890fef3aba4773e21c5bd",
+    "transformation": "Four reported ablations; all ten ISCAS and both larger-design ground/total results."
+  },
+  "evidence/runtime.json": {
+    "source": "overleaf-online/evidence/finite_interlayer_20261103/analysis.json",
+    "source_sha256": "063e8f0144c37fe882fef6e1934dcb184961ac1da166d4b72c53e823c6a884f0",
+    "transformation": "Select original OpenRCX and Ours single-thread runtime summaries; omit the historical third method and parallel column."
+  },
+  "evidence/paper_tables/larger_designs.tex": {
+    "source": "overleaf-online/main.tex",
+    "source_sha256": "fa25f317c3c49b441c4eeaa11f59051fac30be305e2fdceb48ab98a6280fd1b7",
+    "transformation": "Exact Larger Designs section excerpt."
+  },
+  "provenance/adopted_configuration.json": {
+    "source": "overleaf-online/evidence/finite_interlayer_20261103/configuration.json",
+    "source_sha256": "bebc5f51c9667d51932f1d806102b49dfbe25377b44f7bc5d3f408ad1fc62d80",
+    "transformation": "Replace input paths with basenames; historical binary hash is identity only."
+  },
+  "provenance/frozen_source_hashes.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/build/finite_bin_build.json",
+    "source_sha256": "d763f28a0b4b53d60215831193d7d291461b8226c776b6787b7f0f68e3c48354",
+    "transformation": "179 original component bindings, relative paths."
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc2d_W20_a0.005/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc2d_W20_a0.005/record.json",
+    "source_sha256": "a07ed3cd562f661dbe14de2aed520f7251fada955ab30e3126078c2b2234ad88",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc2d_W20_a0.01/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc2d_W20_a0.01/record.json",
+    "source_sha256": "a96e3a15749456a8d56031458819e9c3a99b5f245a790c773ae9774c60a0c2fc",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc2d_W40_a0.005/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc2d_W40_a0.005/record.json",
+    "source_sha256": "957f6858fa661e6c5081bfeffa3c890ae5ffb9b6819c73aec64a58076a3e9495",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc2d_W40_a0.01/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc2d_W40_a0.01/record.json",
+    "source_sha256": "a6b5b09c464600b1cd8d4401bbe4df53e443552449c3bbf967a3aa46ce7747ab",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W20_L10_a0.005/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W20_L10_a0.005/record.json",
+    "source_sha256": "340a9f7a383e2aac00199a80c295a4d832788bdbced8242cd6b87e9659612567",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W20_L10_a0.01/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W20_L10_a0.01/record.json",
+    "source_sha256": "245c351d06e390b7c15beebbedf4fc3928be4adf8cf70a836ca96997d3669e80",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W20_L2_a0.005/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W20_L2_a0.005/record.json",
+    "source_sha256": "54b888289e40cd89766e2ef70e7512f9198652f8a5ba732fcabc305424a9a4ca",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W20_L2_a0.01/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W20_L2_a0.01/record.json",
+    "source_sha256": "070468220274125cfdc9966e29676356def7540f84ffda915f2c4921890c6f0d",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W20_L40_a0.005/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W20_L40_a0.005/record.json",
+    "source_sha256": "d2a302dba16ba6ee85ff30bbe99ec47f131836e98b0d794b362993905fea6d90",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W20_L40_a0.01/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W20_L40_a0.01/record.json",
+    "source_sha256": "e7705382f4059b3381757b7d47f25068f0e80a693f03012760498e0bb30682fc",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W40_L10_a0.005/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W40_L10_a0.005/record.json",
+    "source_sha256": "96dd27e215bc3620aa05be413ce00a0952d858ffcb085d9866086bd1f20f1abd",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension/fc3d_W40_L10_a0.01/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/fc3d_W40_L10_a0.01/record.json",
+    "source_sha256": "88b8ba750e8558fc0891358e462bfdf07c2ccdec895371dbbb60095137f9a04d",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension/ircx2d/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension/ircx2d/record.json",
+    "source_sha256": "39b6392c4c4fbb109ab6d3cde8967c246b9e21de3165518e0e962cfa3b281c47",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/fc3d_W20_L10/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/fc3d_W20_L10/record.json",
+    "source_sha256": "78a66e689c7eb87c50a7444d0e17f45a9be572dcaf82b289f2a90e2f0de04687",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/fc3d_W20_L2/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/fc3d_W20_L2/record.json",
+    "source_sha256": "a787a489912ef3036fdbded158280323df73a97729580afafed03bb86af8358a",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/fc3d_W20_L40/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/fc3d_W20_L40/record.json",
+    "source_sha256": "2b49d34884bc320a9d05e5941d79206649926c2037365e91bef4c2a99fadc711",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/fc3d_W40_L10/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/fc3d_W40_L10/record.json",
+    "source_sha256": "29147976807f74b5172ed20e2aaa3c9b386bf09599fb9ab5836504b622c83959",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/ircx2d_repeat0/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/ircx2d_repeat0/record.json",
+    "source_sha256": "075a0ad9b3f7ad46615de8a7eb99f872b5639cad2203381acc48cd9bb50cac62",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/ircx2d_repeat1/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/ircx2d_repeat1/record.json",
+    "source_sha256": "78bf07d2299a8e746af23a34b58cab8e3e1d9591a0b6babe29b8031971378a91",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/ircx2d_repeat2/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/ircx2d_repeat2/record.json",
+    "source_sha256": "59ae6f15100b35e09fdd0651b6b23e614757301cebb64c27a3af30aee02030f2",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/ircx2d_repeat3/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/ircx2d_repeat3/record.json",
+    "source_sha256": "bfa76aa4f0f558edf3db55f80da602b34e93b3b93ed54ef8bb9f37e9fc575bc1",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/dimensional_runs/controlled_dimension_refined/ircx2d_repeat4/record.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/controlled_dimension_refined/ircx2d_repeat4/record.json",
+    "source_sha256": "0015fb6926cff30cc7852ca6356c29b1c415059bf9647f2d5d9888e783368746",
+    "transformation": "Remove host/absolute command; map synthetic input path; retain outcomes, failures, timing and matrices."
+  },
+  "evidence/full_stack_attempt.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/results/full_stack_eda08/record.json",
+    "source_sha256": "d61fd38e804827cc89ea455ed88444f81004887dbf22874fcc95e8216356cbbc",
+    "transformation": "Select timing/memory, matrix/convergence and outcome; omit process input and host locations."
+  },
+  "provenance/validation_protocol.json": {
+    "source": "overleaf-online/ccfa-workfiles/experiments/conservative-capacitance/reports/finite_fresh/run.json",
+    "source_sha256": "e68cdbbc4b49236f69bfc2f1ebf05ebba05a0544f3f534a973f4fc3e7a018f17",
+    "transformation": "Selection metadata plus fresh byte-identical request replay; original licensed geometry inputs omitted."
+  }
+}

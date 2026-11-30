@@ -1,0 +1,37 @@
+% Derived by evidence/wide_tables.py from supplementary/*.csv and the conference net-total statistics; do not edit by hand.
+\begin{table*}[!t]
+\centering
+% 中文译文：全芯片逐网总电容、对地电容和耦合电容误差（%）。
+\caption{Full-chip net-total, ground, and coupling capacitance errors (\%).}
+\label{tab:cap-accuracy}
+\small
+\setlength{\tabcolsep}{2pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lrrrrrrrrrrrrrrrrrrr@{}}
+\toprule
+ & & \multicolumn{6}{c}{Net-total error $e_t$} & \multicolumn{6}{c}{Ground error $e_g$} & \multicolumn{6}{c}{Coupling error $e_c$} \\
+\cmidrule(lr){3-8}\cmidrule(lr){9-14}\cmidrule(l){15-20}
+ & & \multicolumn{2}{c}{ICCAD'25} & \multicolumn{2}{c}{OpenRCX} & \multicolumn{2}{c}{iRCX} & \multicolumn{2}{c}{ICCAD'25} & \multicolumn{2}{c}{OpenRCX} & \multicolumn{2}{c}{iRCX} & \multicolumn{2}{c}{ICCAD'25} & \multicolumn{2}{c}{OpenRCX} & \multicolumn{2}{c}{iRCX} \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}\cmidrule(lr){9-10}\cmidrule(lr){11-12}\cmidrule(lr){13-14}\cmidrule(lr){15-16}\cmidrule(lr){17-18}\cmidrule(l){19-20}
+Design & Nets & MAE & P95 & MAE & P95 & MAE & P95 & MAE & Std. & MAE & Std. & MAE & Std. & MAE & Std. & MAE & Std. & MAE & Std. \\
+\midrule
+s713 & 121 & 25.38 & 49.4 & 13.65 & 31.5 & \textbf{8.20} & \textbf{23.1} & 23.50 & 22.28 & 13.12 & 16.77 & \textbf{12.12} & \textbf{16.19} & 3.824 & 6.355 & 1.246 & 2.022 & 0.876 & 1.732 \\
+s1238 & 290 & 27.48 & 47.1 & 12.66 & 29.8 & \textbf{7.48} & \textbf{21.5} & 18.47 & 25.79 & 13.68 & 19.13 & \textbf{12.88} & \textbf{18.22} & 2.477 & 4.583 & 0.820 & 1.654 & 0.623 & 1.343 \\
+s1488 & 325 & 31.92 & 50.5 & 13.51 & 30.7 & \textbf{6.58} & \textbf{19.5} & 14.85 & 19.88 & 12.19 & 15.92 & \textbf{11.56} & \textbf{15.57} & 1.971 & 3.885 & 0.670 & 1.419 & 0.532 & 1.203 \\
+s5378 & 774 & 25.94 & 46.2 & 10.17 & 26.9 & \textbf{6.98} & \textbf{22.0} & 22.22 & 24.91 & 12.26 & \textbf{15.77} & \textbf{11.88} & 16.35 & 2.451 & 4.815 & 0.727 & 1.499 & 0.514 & 1.155 \\
+s9234 & 577 & 23.82 & 45.8 & 11.08 & 27.3 & \textbf{6.69} & \textbf{18.5} & 24.16 & 26.84 & 12.83 & 16.90 & \textbf{12.07} & \textbf{16.29} & 2.785 & 5.237 & 0.897 & 1.665 & 0.609 & 1.260 \\
+s13207 & 636 & 21.13 & 45.4 & 12.53 & 31.0 & \textbf{8.53} & \textbf{22.9} & 30.08 & 29.34 & \textbf{14.12} & \textbf{19.69} & 14.19 & 20.54 & 3.544 & 6.670 & 1.234 & 2.231 & 0.761 & 1.600 \\
+s15850 & 1,925 & 23.20 & 45.5 & 10.91 & 28.2 & \textbf{7.92} & \textbf{22.5} & 26.89 & 31.19 & 14.41 & 20.11 & \textbf{13.87} & \textbf{20.02} & 2.853 & 5.520 & 0.908 & 1.787 & 0.609 & 1.366 \\
+s35932 & 5,837 & 21.24 & 42.9 & 9.43 & 26.0 & \textbf{7.93} & \textbf{22.5} & 27.76 & 28.30 & 15.12 & \textbf{19.66} & \textbf{14.37} & 19.88 & 2.652 & 5.996 & 0.771 & 1.726 & 0.510 & 1.254 \\
+s38417 & 5,573 & 21.93 & 43.7 & 10.23 & 26.6 & \textbf{7.94} & \textbf{22.8} & 26.09 & 28.24 & \textbf{14.24} & \textbf{19.27} & 14.61 & 20.93 & 2.847 & 5.805 & 0.904 & 1.821 & 0.601 & 1.365 \\
+s38584 & 6,585 & 23.69 & 45.5 & 11.01 & 28.8 & \textbf{7.85} & \textbf{22.9} & 25.09 & 34.01 & 14.59 & \textbf{19.57} & \textbf{13.74} & 19.97 & 2.678 & 5.385 & 0.863 & 1.790 & 0.583 & 1.352 \\
+\midrule
+Average & -- & 24.57 & 46.2 & 11.52 & 28.7 & \textbf{7.61} & \textbf{21.8} & 23.91 & 27.08 & 13.66 & \textbf{18.28} & \textbf{13.13} & 18.39 & 2.808 & 5.425 & 0.904 & 1.761 & 0.622 & 1.363 \\
+\bottomrule
+\end{tabular*}
+\par
+\vspace{3pt}
+\begin{minipage}{\textwidth}\footnotesize
+% 中文译文：ICCAD'25 为会议版提取器。e_t 和 e_g 分别除以参考总电容和参考对地电容，e_c 除以参考网络总电容。MAE 为绝对误差均值，P95 为绝对误差第 95 百分位，Std. 为带符号误差围绕其均值的离散程度。三种方法匹配相同的 22,643 个网络。耦合统计采用各方法自己的全部匹配网络对：ICCAD'25 为 376,094 个有序对，OpenRCX 为 383,336 个，iRCX 为 592,786 个，三个集合不同，因此耦合数值不加粗排名。Average 行对各设计等权平均。加粗表示总电容和对地电容中最低的数值。
+\textit{Note:} ICCAD'25 is the conference version of the extractor \cite{Xu2025}. $e_t$ and $e_g$ divide by the reference total and reference ground capacitance, and $e_c$ by the reference net total capacitance. MAE averages absolute errors, P95 is the 95th percentile of absolute error, and Std. measures the spread of signed errors around their mean. All methods match the same 22,643 nets. Coupling statistics use all matched pairs reported for each method, 376,094 ordered pairs for ICCAD'25, 383,336 for OpenRCX, and 592,786 for iRCX; the sets differ, so coupling values are not ranked. The Average row weights designs equally. Bold marks the lowest net-total and ground values.
+\end{minipage}
+\end{table*}

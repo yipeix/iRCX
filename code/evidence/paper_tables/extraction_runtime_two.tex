@@ -1,0 +1,32 @@
+% Single-thread columns of the archived runtime table (2026-11-19).
+\begin{table}[tbp]
+\centering
+% 中文译文：提取耗时：三次运行的中位数（s）。
+\caption{Single-thread extraction runtime: median of three runs (s).}
+\label{tab:conf-runtime}
+\small
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Design & OpenRCX & Ours \\
+\midrule
+s713 & \textbf{7.49} & 11.68 \\
+s1238 & \textbf{7.76} & 13.13 \\
+s1488 & \textbf{7.75} & 13.87 \\
+s5378 & \textbf{8.10} & 16.37 \\
+s9234 & \textbf{7.99} & 14.73 \\
+s13207 & \textbf{7.97} & 13.99 \\
+s15850 & \textbf{9.12} & 23.51 \\
+s35932 & \textbf{12.44} & 55.58 \\
+s38417 & \textbf{12.33} & 53.98 \\
+s38584 & \textbf{13.30} & 64.00 \\
+\midrule
+ISCAS total & \textbf{94.25} & 280.84 \\
+\bottomrule
+\end{tabular*}
+\par
+\vspace{3pt}
+\begin{minipage}{\columnwidth}\footnotesize
+% 中文译文：最快的方法加粗。总计为十个设计中位数之和。
+\textit{Note:} Bold marks the faster method. Totals sum the ten design medians.
+\end{minipage}
+\end{table}

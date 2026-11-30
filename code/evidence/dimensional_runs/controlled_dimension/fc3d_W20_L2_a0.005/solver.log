@@ -1,0 +1,429 @@
+/nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/source/fastercap_fallback/wxWidgets/src/common/platinfo.cpp(171): assert "Assert failure" failed in InitForCurrentPlatform(): failed to initialize wxPlatformInfo
+Running FasterCap version 6.0.7
+Copyright 2019 FastFieldSolvers S.R.L. http://www.fastfieldsolvers.com, All Rights reserved
+Starting capacitance extraction with the following parameters:
+Input file: /nfs/share/home/xuyipei/paper/overleaf-online/ccfa-workfiles/experiments/openrcx-fastercap-20261116/data/controlled_dimension/W20/L2/wires.lst
+Auto calculation with max error: 0.005
+Remark: Auto option overrides all other Manual settings
+
+3D Solver Engine invoked
+Solution scheme (-g): Galerkin, GMRES tolerance (-t): 0.0025
+Out-of-core free memory to link memory condition (-f): 1
+Potential interaction coefficient to mesh refinement ratio (-d): 1
+Mesh curvature (-mc): 3
+Number of input panels to solver engine: 172
+***************************************
+Iteration number #0 
+***************************************
+Refining the geometry.. 
+Refinement completed
+Mesh refinement (-m): 1e+32
+***************************************
+Computing the links.. 
+Number of panels after refinement: 172
+Number of links to be computed: 348
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iterations: 4 
+GMRES Iterations: 4 
+GMRES Iterations: 4 
+GMRES Iterations: 3 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_target  1.10394e-16 -2.75658e-17 -2.77649e-17 -7.97557e-17 
+g2_neighbor1  -2.83889e-17 1.0244e-16 -7.08353e-18 -6.9577e-17 
+g3_neighbor2  -2.86555e-17 -7.3539e-18 1.02353e-16 -6.09661e-17 
+g4_ground  -4.32829e-17 -5.4567e-17 -5.47955e-17 1.78406e-15 
+
+
+Solve statistics:
+Number of input panels: 24 of which 24 conductors and 0 dielectric
+Number of input panels to solver engine: 172
+Number of panels after refinement: 172
+Number of potential estimates: 348
+Number of links: 520 (uncompressed 29584, compression ratio is 98.2%)
+Number of precond panels: 0
+Number of precond links: 0
+Max recursion level: 11
+Max Mesh relative refinement value: 0.00380928
+Time for reading input file: 0.002778s
+Time for building super hierarchy: 0.000035s
+Time for discretization: 0.000029s
+Time for building potential matrix: 0.111270s
+Time for precond calculation: 0.000002s
+Time for gmres solving: 0.000186s
+Memory allocated for panel hierarchy: 68172 bytes
+Memory allocated for links structure: 1073743216 bytes
+Memory allocated for conductor list: 19680 bytes
+Memory allocated for Gmres: 71584 bytes
+Memory allocated for preconditioner: 0 bytes
+Memory allocated for charge vectors: 0 bytes
+Memory allocated for hierarchical multiplication: 0 bytes
+Iteration time: 0.114438s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 1048733 kilobytes
+***************************************
+Iteration number #1 
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.00269357
+***************************************
+Computing the links.. 
+Number of panels after refinement: 232
+Number of links to be computed: 2614
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iterations: 7 
+GMRES Iterations: 10 
+GMRES Iterations: 10 
+GMRES Iterations: 8 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_target  1.15535e-16 -2.54106e-17 -2.5582e-17 -6.69503e-17 
+g2_neighbor1  -2.56864e-17 1.2271e-16 -3.00421e-18 -9.70428e-17 
+g3_neighbor2  -2.58239e-17 -2.95784e-18 1.25167e-16 -9.93301e-17 
+g4_ground  -6.64843e-17 -9.60219e-17 -9.81889e-17 1.98634e-15 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.109537
+
+Solve statistics:
+Number of input panels: 24 of which 24 conductors and 0 dielectric
+Number of input panels to solver engine: 172
+Number of panels after refinement: 232
+Number of potential estimates: 2614
+Number of links: 2846 (uncompressed 53824, compression ratio is 94.7%)
+Number of precond panels: 0
+Number of precond links: 0
+Max recursion level: 18
+Max Mesh relative refinement value: 0.00269308
+Time for reading input file: 0.003019s
+Time for building super hierarchy: 0.000029s
+Time for discretization: 0.000244s
+Time for building potential matrix: 0.013494s
+Time for precond calculation: 0.000006s
+Time for gmres solving: 0.000640s
+Memory allocated for panel hierarchy: 92232 bytes
+Memory allocated for links structure: 1073743696 bytes
+Memory allocated for conductor list: 19680 bytes
+Memory allocated for Gmres: 91336 bytes
+Memory allocated for preconditioner: 0 bytes
+Memory allocated for charge vectors: 0 bytes
+Memory allocated for hierarchical multiplication: 0 bytes
+Iteration time: 0.017540s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 1048776 kilobytes
+***************************************
+Iteration number #2 
+***************************************
+Increasing the geometric refinement.. 
+Delta in refined panel and link count w.r.t. previous iteration less than 10%
+(Panels # 252, Links # 4138)
+Automatically increasing the refinement parameters
+Refinement completed
+Mesh refinement (-m): 0.00134322
+***************************************
+Computing the links.. 
+Number of panels after refinement: 272
+Number of links to be computed: 6474
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iterations: 8 
+GMRES Iterations: 10 
+GMRES Iterations: 10 
+GMRES Iterations: 7 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_target  1.31349e-16 -2.6324e-17 -2.48653e-17 -8.03913e-17 
+g2_neighbor1  -2.63031e-17 1.38574e-16 -6.31803e-18 -1.05498e-16 
+g3_neighbor2  -2.48605e-17 -6.29632e-18 1.38597e-16 -1.06787e-16 
+g4_ground  -8.00727e-17 -1.05017e-16 -1.06326e-16 2.01475e-15 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.0227106
+
+Solve statistics:
+Number of input panels: 24 of which 24 conductors and 0 dielectric
+Number of input panels to solver engine: 172
+Number of panels after refinement: 272
+Number of potential estimates: 6474
+Number of links: 6746 (uncompressed 73984, compression ratio is 90.9%)
+Number of precond panels: 0
+Number of precond links: 0
+Max recursion level: 23
+Max Mesh relative refinement value: 0.00133963
+Time for reading input file: 0.002841s
+Time for building super hierarchy: 0.000019s
+Time for discretization: 0.000595s
+Time for building potential matrix: 0.030298s
+Time for precond calculation: 0.000008s
+Time for gmres solving: 0.001126s
+Memory allocated for panel hierarchy: 108272 bytes
+Memory allocated for links structure: 1073744016 bytes
+Memory allocated for conductor list: 19680 bytes
+Memory allocated for Gmres: 98696 bytes
+Memory allocated for preconditioner: 0 bytes
+Memory allocated for charge vectors: 0 bytes
+Memory allocated for hierarchical multiplication: 0 bytes
+Iteration time: 0.038122s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 1048799 kilobytes
+***************************************
+Iteration number #3 
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.000947262
+***************************************
+Computing the links.. 
+Number of panels after refinement: 318
+Number of links to be computed: 11794
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iterations: 11 
+GMRES Iterations: 11 
+GMRES Iterations: 10 
+GMRES Iterations: 8 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_target  1.46792e-16 -2.80081e-17 -2.61385e-17 -9.16194e-17 
+g2_neighbor1  -2.79283e-17 1.36949e-16 -1.98638e-18 -1.05284e-16 
+g3_neighbor2  -2.58616e-17 -2.04683e-18 1.36195e-16 -1.06355e-16 
+g4_ground  -9.03316e-17 -1.0526e-16 -1.0613e-16 2.03134e-15 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.0137091
+
+Solve statistics:
+Number of input panels: 24 of which 24 conductors and 0 dielectric
+Number of input panels to solver engine: 172
+Number of panels after refinement: 318
+Number of potential estimates: 11794
+Number of links: 12112 (uncompressed 101124, compression ratio is 88.0%)
+Number of precond panels: 0
+Number of precond links: 0
+Max recursion level: 24
+Max Mesh relative refinement value: 0.000944086
+Time for reading input file: 0.003031s
+Time for building super hierarchy: 0.000022s
+Time for discretization: 0.001035s
+Time for building potential matrix: 0.049434s
+Time for precond calculation: 0.000011s
+Time for gmres solving: 0.002045s
+Memory allocated for panel hierarchy: 126718 bytes
+Memory allocated for links structure: 1073744384 bytes
+Memory allocated for conductor list: 19680 bytes
+Memory allocated for Gmres: 109808 bytes
+Memory allocated for preconditioner: 0 bytes
+Memory allocated for charge vectors: 0 bytes
+Memory allocated for hierarchical multiplication: 0 bytes
+Iteration time: 0.055695s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 1048828 kilobytes
+***************************************
+Iteration number #4 
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.000667569
+***************************************
+Computing the links.. 
+Number of panels after refinement: 400
+Number of links to be computed: 21998
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iterations: 12 
+GMRES Iterations: 12 
+GMRES Iterations: 12 
+GMRES Iterations: 8 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_target  1.45612e-16 -3.24586e-17 -3.19775e-17 -7.93598e-17 
+g2_neighbor1  -3.24526e-17 1.35759e-16 8.8525e-19 -1.01742e-16 
+g3_neighbor2  -3.1955e-17 8.78549e-19 1.36005e-16 -1.02353e-16 
+g4_ground  -7.86974e-17 -1.01356e-16 -1.02118e-16 2.01262e-15 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.014088
+
+Solve statistics:
+Number of input panels: 24 of which 24 conductors and 0 dielectric
+Number of input panels to solver engine: 172
+Number of panels after refinement: 400
+Number of potential estimates: 21998
+Number of links: 22398 (uncompressed 160000, compression ratio is 86.0%)
+Number of precond panels: 0
+Number of precond links: 0
+Max recursion level: 26
+Max Mesh relative refinement value: 0.00065867
+Time for reading input file: 0.002942s
+Time for building super hierarchy: 0.000021s
+Time for discretization: 0.001846s
+Time for building potential matrix: 0.082749s
+Time for precond calculation: 0.000015s
+Time for gmres solving: 0.003877s
+Memory allocated for panel hierarchy: 159600 bytes
+Memory allocated for links structure: 1073745040 bytes
+Memory allocated for conductor list: 19680 bytes
+Memory allocated for Gmres: 128864 bytes
+Memory allocated for preconditioner: 0 bytes
+Memory allocated for charge vectors: 0 bytes
+Memory allocated for hierarchical multiplication: 0 bytes
+Iteration time: 0.091563s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 1048880 kilobytes
+***************************************
+Iteration number #5 
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.00046575
+***************************************
+Computing the links.. 
+Number of panels after refinement: 508
+Number of links to be computed: 43464
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iterations: 12 
+GMRES Iterations: 13 
+GMRES Iterations: 13 
+GMRES Iterations: 9 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_target  1.49723e-16 -3.33909e-17 -3.32751e-17 -8.03594e-17 
+g2_neighbor1  -3.34089e-17 1.39804e-16 -1.80095e-18 -1.01115e-16 
+g3_neighbor2  -3.33086e-17 -1.80297e-18 1.40143e-16 -1.01474e-16 
+g4_ground  -7.96151e-17 -1.01314e-16 -1.0171e-16 2.02929e-15 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.00910275
+
+Solve statistics:
+Number of input panels: 24 of which 24 conductors and 0 dielectric
+Number of input panels to solver engine: 172
+Number of panels after refinement: 508
+Number of potential estimates: 43464
+Number of links: 43972 (uncompressed 258064, compression ratio is 83.0%)
+Number of precond panels: 0
+Number of precond links: 0
+Max recursion level: 28
+Max Mesh relative refinement value: 0.000463836
+Time for reading input file: 0.002913s
+Time for building super hierarchy: 0.000022s
+Time for discretization: 0.003294s
+Time for building potential matrix: 0.129425s
+Time for precond calculation: 0.000018s
+Time for gmres solving: 0.007679s
+Memory allocated for panel hierarchy: 202908 bytes
+Memory allocated for links structure: 1073745904 bytes
+Memory allocated for conductor list: 19680 bytes
+Memory allocated for Gmres: 154648 bytes
+Memory allocated for preconditioner: 0 bytes
+Memory allocated for charge vectors: 0 bytes
+Memory allocated for hierarchical multiplication: 0 bytes
+Iteration time: 0.143493s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 1048948 kilobytes
+***************************************
+Iteration number #6 
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.000327982
+***************************************
+Computing the links.. 
+Number of panels after refinement: 766
+Number of links to be computed: 97516
+Done computing links
+***************************************
+Precond Type(s) (-p): Jacobi 
+GMRES Iterations: 13 
+GMRES Iterations: 13 
+GMRES Iterations: 14 
+GMRES Iterations: 9 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_target  1.50301e-16 -3.15434e-17 -3.16707e-17 -8.45311e-17 
+g2_neighbor1  -3.15317e-17 1.39842e-16 -2.56883e-18 -1.02441e-16 
+g3_neighbor2  -3.17005e-17 -2.59409e-18 1.398e-16 -1.02147e-16 
+g4_ground  -8.41877e-17 -1.02279e-16 -1.01976e-16 2.02006e-15 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.00578322
+
+Solve statistics:
+Number of input panels: 24 of which 24 conductors and 0 dielectric
+Number of input panels to solver engine: 172
+Number of panels after refinement: 766
+Number of potential estimates: 97516
+Number of links: 98282 (uncompressed 586756, compression ratio is 83.2%)
+Number of precond panels: 0
+Number of precond links: 0
+Max recursion level: 29
+Max Mesh relative refinement value: 0.000327851
+Time for reading input file: 0.003064s
+Time for building super hierarchy: 0.000022s
+Time for discretization: 0.006593s
+Time for building potential matrix: 0.237426s
+Time for precond calculation: 0.000028s
+Time for gmres solving: 0.017438s
+Memory allocated for panel hierarchy: 306366 bytes
+Memory allocated for links structure: 1073747968 bytes
+Memory allocated for conductor list: 19680 bytes
+Memory allocated for Gmres: 214568 bytes
+Memory allocated for preconditioner: 0 bytes
+Memory allocated for charge vectors: 0 bytes
+Memory allocated for hierarchical multiplication: 0 bytes
+Iteration time: 0.264724s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 1049109 kilobytes
+***************************************
+Iteration number #7 
+***************************************
+Increasing the geometric refinement.. 
+Refinement completed
+Mesh refinement (-m): 0.000231825
+***************************************
+Computing the links.. 
+Number of panels after refinement: 1320
+Number of links to be computed: 230346
+Done computing links
+***************************************
+Precond Type(s) (-p): Two-levels, two-levels preconditioner dimension (-ps): 128 
+GMRES Iterations: 15 
+GMRES Iterations: 15 
+GMRES Iterations: 15 
+GMRES Iterations: 10 
+Capacitance matrix is:
+Dimension 4 x 4
+g1_target  1.49e-16 -3.07616e-17 -3.07701e-17 -8.42967e-17 
+g2_neighbor1  -3.07621e-17 1.39594e-16 -2.36941e-18 -1.02537e-16 
+g3_neighbor2  -3.07727e-17 -2.36915e-18 1.39315e-16 -1.02203e-16 
+g4_ground  -8.43192e-17 -1.01997e-16 -1.01635e-16 2.01343e-15 
+
+Weighted Frobenius norm of the difference between capacitance (auto option): 0.00343018
+
+Solve statistics:
+Number of input panels: 24 of which 24 conductors and 0 dielectric
+Number of input panels to solver engine: 172
+Number of panels after refinement: 1320
+Number of potential estimates: 230346
+Number of links: 231666 (uncompressed 1742400, compression ratio is 86.7%)
+Number of precond panels: 0
+Number of precond links: 0
+Max recursion level: 30
+Max Mesh relative refinement value: 0.000231743
+Time for reading input file: 0.002939s
+Time for building super hierarchy: 0.000022s
+Time for discretization: 0.014172s
+Time for building potential matrix: 0.465268s
+Time for precond calculation: 0.000054s
+Time for gmres solving: 0.045334s
+Memory allocated for panel hierarchy: 528520 bytes
+Memory allocated for links structure: 1073752400 bytes
+Memory allocated for conductor list: 19680 bytes
+Memory allocated for Gmres: 344928 bytes
+Memory allocated for preconditioner: 0 bytes
+Memory allocated for charge vectors: 0 bytes
+Memory allocated for hierarchical multiplication: 0 bytes
+Iteration time: 0.528004s (0 days, 0 hours, 0 mins, 0 s)
+Iteration allocated memory: 1049458 kilobytes
+
+Total allocated memory: 1049458 kilobytes
+Total time: 1.254237s (0 days, 0 hours, 0 mins, 1 s)
+
+

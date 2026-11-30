@@ -1,0 +1,11 @@
+$ SPDX-License-Identifier: BSD-3-Clause
+$ Copyright (c) 2026 Yipei Xu
+$ Invented two-metal vacuum fixture, listed top to bottom. Units: um.
+TECHNOLOGY = SYNTHETIC
+BACKGROUND_ER = 1.0
+HALF_NODE_SCALE_FACTOR = 1.0
+DIELECTRIC top_oxide { THICKNESS = 0.5 ER = 1.0 }
+CONDUCTOR M2 { THICKNESS = 0.1 WMIN = 0.1 SMIN = 0.1 }
+DIELECTRIC middle_oxide { THICKNESS = 2.0 ER = 1.0 }
+CONDUCTOR M1 { THICKNESS = 0.1 WMIN = 0.1 SMIN = 0.1 }
+DIELECTRIC bottom_oxide { THICKNESS = 1.0 ER = 1.0 }

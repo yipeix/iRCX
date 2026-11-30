@@ -1,0 +1,20 @@
+iRCX is a personal research project by Yipei Xu.
+The project code and documentation are distributed under BSD-3-Clause.
+
+Separately licensed included components retain their notices:
+- library_generation/third_party/magic_enum/magic_enum.hpp: MIT,
+  Copyright (c) 2019-2022 Daniil Goncharov.
+- parasitic_extraction/fullchip/third_party/json/json.hpp: MIT,
+  Copyright (c) 2013-2021 Niels Lohmann (nlohmann/json 3.10.3).
+- library_generation/generated/ and parasitic_extraction/fullchip/generated/
+  itf_parser.cpp and itf_parser.hpp:
+  GNU Bison parser skeleton, including the special exception printed in the files.
+- Both generated directories: itf_lex.cpp and itf_lex.hpp:
+  generated Flex scanner; generated-tool notices are retained.
+
+Raphael, FasterCap and the author's private FDM2D solver are external tools.
+Their implementations, binaries and licenses are not incorporated or relicensed.
+The FDM2D headers declare an interface and elementary geometry types only.
+
+The archived tables and measurement summaries describe the paper's adopted
+configuration. New runs with an alternative solver are separately identified.

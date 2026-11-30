@@ -1,0 +1,8 @@
+{
+  "description": "Invented two-layer software fixture; not the paper technology or physical validation data.",
+  "window": 8.0,
+  "layers": [
+    {"name": "M1", "width": 0.1, "wmin": 0.1, "smin": 0.1, "bottom": 0.2, "top": 0.3, "etch": []},
+    {"name": "M2", "width": 0.1, "wmin": 0.1, "smin": 0.1, "bottom": 0.5, "top": 0.6, "etch": []}
+  ]
+}

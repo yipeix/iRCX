@@ -1,0 +1,6 @@
+{
+  "backend": "private",
+  "executable": "my_private_2d_provider",
+  "timeout_seconds": 120,
+  "options": {}
+}

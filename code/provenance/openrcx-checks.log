@@ -1,0 +1,265 @@
+Manifest and disclosure scan passed: 1792 files
+test_current_wide_table_metric_changes_are_detected (test_evidence.EvidenceTests.test_current_wide_table_metric_changes_are_detected) ... ok
+test_native_qor_differences_require_all_three_observations (test_evidence.EvidenceTests.test_native_qor_differences_require_all_three_observations) ... ok
+test_paper_metrics_are_recomputed_from_packaged_data (test_evidence.EvidenceTests.test_paper_metrics_are_recomputed_from_packaged_data) ... ok
+test_common_pair_merge_is_separate_from_native_population (test_native_analysis.NativeAnalysisTests.test_common_pair_merge_is_separate_from_native_population) ... ok
+test_ground_uses_reference_ground_and_native_pair_rows_are_all_retained (test_native_analysis.NativeAnalysisTests.test_ground_uses_reference_ground_and_native_pair_rows_are_all_retained) ... ok
+test_native_summary_accepts_only_the_report_quantization_bound (test_native_analysis.NativeAnalysisTests.test_native_summary_accepts_only_the_report_quantization_bound) ... ok
+test_changed_input_is_rejected (test_paper_data.PaperDataTests.test_changed_input_is_rejected) ... ok
+test_manifest_cannot_escape_dataset_or_follow_symlink (test_paper_data.PaperDataTests.test_manifest_cannot_escape_dataset_or_follow_symlink) ... ok
+test_missing_input_is_rejected (test_paper_data.PaperDataTests.test_missing_input_is_rejected) ... ok
+test_metadata_and_equivalent_name_escaping_do_not_change_rc_identity (test_paper_outputs.PaperOutputTests.test_metadata_and_equivalent_name_escaping_do_not_change_rc_identity) ... ok
+test_truncation_and_nonfinite_output_are_rejected (test_paper_outputs.PaperOutputTests.test_truncation_and_nonfinite_output_are_rejected) ... ok
+test_values_connections_and_units_are_part_of_identity (test_paper_outputs.PaperOutputTests.test_values_connections_and_units_are_part_of_identity) ... ok
+test_backend_configuration_resolves_relative_paths (test_pipeline.PipelineTests.test_backend_configuration_resolves_relative_paths) ... ok
+test_invalid_or_unavailable_backend_is_rejected (test_pipeline.PipelineTests.test_invalid_or_unavailable_backend_is_rejected) ... ok
+test_partial_or_nonfinite_base_coefficients_rejected (test_pipeline.PipelineTests.test_partial_or_nonfinite_base_coefficients_rejected) ... ok
+test_public_entry_points_exist_and_describe_required_inputs (test_pipeline.PipelineTests.test_public_entry_points_exist_and_describe_required_inputs) ... ok
+test_stale_build_is_rejected (test_pipeline.PipelineTests.test_stale_build_is_rejected) ... ok
+test_accepts_utf8_text_and_declaration_interface (test_release.ReleaseBoundaryTests.test_accepts_utf8_text_and_declaration_interface) ... ok
+test_large_def_scan_and_zip_do_not_load_the_whole_file (test_release.ReleaseBoundaryTests.test_large_def_scan_and_zip_do_not_load_the_whole_file) ... ok
+test_late_binary_content_in_def_is_rejected (test_release.ReleaseBoundaryTests.test_late_binary_content_in_def_is_rejected) ... ok
+test_manifest_rejects_modified_or_additional_files (test_release.ReleaseBoundaryTests.test_manifest_rejects_modified_or_additional_files) ... ok
+test_rejects_compiled_content_even_when_renamed (test_release.ReleaseBoundaryTests.test_rejects_compiled_content_even_when_renamed) ... ok
+test_rejects_solver_source_archives_and_libraries (test_release.ReleaseBoundaryTests.test_rejects_solver_source_archives_and_libraries) ... ok
+test_rejects_symlink_without_following_it (test_release.ReleaseBoundaryTests.test_rejects_symlink_without_following_it) ... ok
+test_spef_release_preserves_exact_baseline_bytes (test_release.ReleaseBoundaryTests.test_spef_release_preserves_exact_baseline_bytes) ... ok
+test_existing_output_is_preserved (test_reproduction.ReproductionTests.test_existing_output_is_preserved) ... ok
+test_failure_is_not_published_as_success_and_log_is_retained (test_reproduction.ReproductionTests.test_failure_is_not_published_as_success_and_log_is_retained) ... ok
+test_process_files_are_found_by_content_and_mismatches_fail (test_reproduction.ReproductionTests.test_process_files_are_found_by_content_and_mismatches_fail) ... ok
+test_timeout_stops_descendant_tools_before_they_can_write (test_reproduction.ReproductionTests.test_timeout_stops_descendant_tools_before_they_can_write) ... ok
+test_paper_validation_requires_all_three_exclusion_sets (test_sampling_cli.SamplingCLITests.test_paper_validation_requires_all_three_exclusion_sets) ... ok
+test_process_export_preserves_etch_values_and_nominal_width (test_sampling_cli.SamplingCLITests.test_process_export_preserves_etch_values_and_nominal_width) ... ok
+test_sample_families_are_portable_and_output_cannot_be_overwritten (test_sampling_cli.SamplingCLITests.test_sample_families_are_portable_and_output_cannot_be_overwritten) ... ok
+test_auxiliary_rows_are_diagnosed_and_never_used_as_target_labels (test_solver_backends.SolverBackendTests.test_auxiliary_rows_are_diagnosed_and_never_used_as_target_labels) ... ok
+test_equal_material_interfaces_do_not_create_degenerate_segments (test_solver_backends.SolverBackendTests.test_equal_material_interfaces_do_not_create_degenerate_segments) ... ok
+test_fastercap_long_plane_faces_are_bounded (test_solver_backends.SolverBackendTests.test_fastercap_long_plane_faces_are_bounded) ... ok
+test_fastercap_reference_is_last_and_geometry_is_2d (test_solver_backends.SolverBackendTests.test_fastercap_reference_is_last_and_geometry_is_2d) ... ok
+test_fastercap_requires_final_convergence_and_converts_f_per_m (test_solver_backends.SolverBackendTests.test_fastercap_requires_final_convergence_and_converts_f_per_m) ... ok
+test_nonphysical_coefficients_never_become_library_labels (test_solver_backends.SolverBackendTests.test_nonphysical_coefficients_never_become_library_labels) ... ok
+test_overlap_and_invalid_dielectric_rejected (test_solver_backends.SolverBackendTests.test_overlap_and_invalid_dielectric_rejected) ... ok
+test_raphael_has_explicit_ground_units_and_selected_matrix (test_solver_backends.SolverBackendTests.test_raphael_has_explicit_ground_units_and_selected_matrix) ... ok
+test_units_and_order_for_raphael_matrix (test_solver_backends.SolverBackendTests.test_units_and_order_for_raphael_matrix) ... ok
+test_unobserved_context_planes_join_reference (test_solver_backends.SolverBackendTests.test_unobserved_context_planes_join_reference) ... ok
+test_provider_signs_convergence_and_cache (test_solver_process.SolverProcessTests.test_provider_signs_convergence_and_cache) ... ok
+test_raphael_retry_rejects_output_left_by_failed_attempt (test_solver_process.SolverProcessTests.test_raphael_retry_rejects_output_left_by_failed_attempt) ... ok
+test_timeout_and_excessive_log_are_bounded (test_solver_process.SolverProcessTests.test_timeout_and_excessive_log_are_bounded) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 2.667s
+
+OK
+test_invalid_coefficients_do_not_leave_a_table (test_preparation.PreparationTest.test_invalid_coefficients_do_not_leave_a_table) ... ok
+test_process_only_rows_accepted_and_foreign_rows_rejected (test_preparation.PreparationTest.test_process_only_rows_accepted_and_foreign_rows_rejected) ... ok
+test_small_mesh_noise_allowed_and_failed_solve_rejected (test_quality.QualityTests.test_small_mesh_noise_allowed_and_failed_solve_rejected) ... ok
+test_stored_correction_is_checked_even_when_raw_total_increases (test_quality.QualityTests.test_stored_correction_is_checked_even_when_raw_total_increases) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK
+16 bf85b1102ce92a2ab302377ae9b2446840074309346b2f3ec1b6304035ab5ebc
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+-- Found OpenMP: TRUE (found version "4.5")  
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found Python3: /usr/bin/python3 (found suitable version "3.12.3", minimum required is "3.11") found components: Interpreter 
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found suitable version "1.83.0", minimum required is "1.74")  
+-- Configuring done (0.9s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/ircx-paper-check.BHm3iqeb
+[  1%] Building CXX object CMakeFiles/finite_table_test.dir/tests/finite_table_test.cpp.o
+[  2%] Building CXX object CMakeFiles/geometric_scale_test.dir/tests/geometric_scale_test.cpp.o
+[  3%] Building CXX object CMakeFiles/finite_neighbors_test.dir/tests/finite_neighbors_test.cpp.o
+[  5%] Building CXX object CMakeFiles/table_test.dir/tests/table_test.cpp.o
+[  6%] Linking CXX executable geometric_scale_test
+[  6%] Built target geometric_scale_test
+[  7%] Building CXX object CMakeFiles/query.dir/parasitic_extraction/query/representation_query.cpp.o
+[  8%] Linking CXX executable finite_neighbors_test
+[  8%] Built target finite_neighbors_test
+[ 10%] Building CXX object library_generation/CMakeFiles/field_backend.dir/solver_interface/external_backend.cpp.o
+[ 11%] Linking CXX static library libfield_backend.a
+[ 11%] Built target field_backend
+[ 12%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/parser/itf/itfUtil.cpp.o
+[ 14%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/parser/itf/itfiConductor.cpp.o
+[ 15%] Linking CXX executable finite_table_test
+[ 15%] Built target finite_table_test
+[ 16%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/database/config/RCXConfig.cc.o
+[ 17%] Linking CXX executable table_test
+[ 17%] Built target table_test
+[ 19%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/database/design/RCXData.cc.o
+[ 20%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/parser/itf/itfiDielectric.cpp.o
+[ 21%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/parser/itf/itfiVia.cpp.o
+[ 23%] Linking CXX executable query
+[ 23%] Built target query
+[ 24%] Building CXX object CMakeFiles/solver_missing_test.dir/tests/solver_missing_test.cpp.o
+[ 25%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/parser/itf/itfrCallBacks.cpp.o
+[ 26%] Linking CXX executable solver_missing_test
+[ 26%] Built target solver_missing_test
+[ 28%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/parser/itf/itfrData.cpp.o
+[ 29%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/parser/itf/itfrReader.cpp.o
+[ 30%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/parser/itf/itfrSettings.cpp.o
+[ 32%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/parser/itf_builder/ItfBuilder.cpp.o
+[ 33%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/parser/itf_builder/ItfRead.cpp.o
+[ 34%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/parser/itf_data/IrcLayer.cpp.o
+[ 35%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/parser/itf_data/IrcProcessCorner.cpp.o
+[ 37%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/parser/itf_data/IrcVariationParams.cpp.o
+[ 38%] Building CXX object library_generation/CMakeFiles/process_parser.dir/src/data/ProcessStack.cpp.o
+[ 39%] Building CXX object library_generation/CMakeFiles/process_parser.dir/generated/itf_lex.cpp.o
+[ 41%] Building CXX object library_generation/CMakeFiles/process_parser.dir/generated/itf_parser.cpp.o
+[ 42%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/database/design/TopoPool.cc.o
+[ 43%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/database/process/ItfBuilder.cpp.o
+[ 44%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/database/process/Layer.cpp.o
+[ 46%] Linking CXX static library libprocess_parser.a
+[ 46%] Built target process_parser
+[ 47%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/database/process/ProcessCorner.cpp.o
+[ 48%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/flow/extraction/Extraction.cc.o
+[ 50%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/flow/report/Report.cc.o
+[ 51%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/flow/setup/Setup.cc.o
+[ 52%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/module/calculate/capacitance/CapTableQuery.cc.o
+[ 53%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/module/calculate/capacitance/CapacitanceCalc.cc.o
+[ 55%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/module/calculate/capacitance/EdgeCapAccumulator.cc.o
+[ 56%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/module/calculate/resistance/ResistanceCalc.cc.o
+[ 57%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/module/calculate/resistance/ViaResistanceModel.cc.o
+[ 58%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/module/calculate/resistance/WireResistanceModel.cc.o
+[ 60%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/module/environment/Environment.cc.o
+[ 61%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/module/process/ProcessVariation.cc.o
+[ 62%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/module/report/SpefDumper.cc.o
+[ 64%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/module/report/SpefDumperDNet.cc.o
+[ 65%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/module/report/SpefDumperGeometry.cc.o
+[ 66%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/module/report/SpefDumperHeader.cc.o
+[ 67%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/module/topology/TopologyBuilder.cc.o
+[ 69%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/parser/cap_table/CapTable.cpp.o
+[ 70%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/parser/itf/itfiConductor.cpp.o
+[ 71%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/parser/itf/itfiDielectric.cpp.o
+[ 73%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/parser/itf/itfiVia.cpp.o
+[ 74%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/parser/itf/itfrCallBacks.cpp.o
+[ 75%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/parser/itf/itfrData.cpp.o
+[ 76%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/parser/itf/itfrReader.cpp.o
+[ 78%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/parser/itf/itfrSettings.cpp.o
+[ 79%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/core/parser/mapping/MappingBuilder.cpp.o
+[ 80%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/generated/itf_lex.cpp.o
+[ 82%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/fullchip_core.dir/generated/itf_parser.cpp.o
+[ 83%] Building CXX object library_generation/CMakeFiles/process_dump.dir/src/process_dump.cpp.o
+[ 84%] Building CXX object library_generation/CMakeFiles/base_characterize.dir/src/generate_multi_cache_rank3.cpp.o
+[ 85%] Building CXX object library_generation/CMakeFiles/paired_characterize.dir/src/finite_solver.cpp.o
+[ 87%] Linking CXX static library libfullchip_core.a
+[ 87%] Built target fullchip_core
+[ 88%] Building CXX object library_generation/CMakeFiles/fallback_characterize.dir/fallback/generate_process_patterns.cpp.o
+[ 89%] Linking CXX executable process_dump
+[ 89%] Built target process_dump
+[ 91%] Building CXX object library_generation/CMakeFiles/same_section_2d.dir/src/same_section_2d.cpp.o
+[ 92%] Linking CXX executable same_section_2d
+[ 92%] Built target same_section_2d
+[ 93%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/ircx_extract.dir/main.cpp.o
+[ 94%] Linking CXX executable base_characterize
+[ 94%] Built target base_characterize
+[ 96%] Building CXX object parasitic_extraction/fullchip/CMakeFiles/ircx_extract.dir/LayoutReader.cpp.o
+[ 97%] Linking CXX executable paired_characterize
+[ 97%] Built target paired_characterize
+[ 98%] Linking CXX executable fallback_characterize
+[ 98%] Built target fallback_characterize
+[100%] Linking CXX executable ../../ircx_extract
+[100%] Built target ircx_extract
+Internal ctest changing into directory: /tmp/ircx-paper-check.BHm3iqeb
+Test project /tmp/ircx-paper-check.BHm3iqeb
+    Start 1: geometry_integral
+1/9 Test #1: geometry_integral ................   Passed    5.92 sec
+    Start 2: finite_lookup
+2/9 Test #2: finite_lookup ....................   Passed    0.00 sec
+    Start 3: finite_intervals
+3/9 Test #3: finite_intervals .................   Passed    0.00 sec
+    Start 4: base_lookup
+4/9 Test #4: base_lookup ......................   Passed    0.01 sec
+    Start 5: missing_solver_stops
+5/9 Test #5: missing_solver_stops .............   Passed    0.01 sec
+    Start 6: synthetic_process
+6/9 Test #6: synthetic_process ................   Passed    0.00 sec
+    Start 7: solver_gateway
+7/9 Test #7: solver_gateway ...................   Passed    0.90 sec
+    Start 8: pipeline_contract
+8/9 Test #8: pipeline_contract ................   Passed    8.17 sec
+    Start 9: standalone_extraction
+9/9 Test #9: standalone_extraction ............   Passed    0.06 sec
+
+100% tests passed, 0 tests failed out of 9
+
+Total Test time (real) =  15.09 sec
+Build and checks passed. Build directory: /tmp/ircx-paper-check.BHm3iqeb
+{
+  "displayed_iscas": {
+    "openrcx": {
+      "ground_mae_percent": "13.66",
+      "total_mae_percent": "11.52",
+      "setup_wns_ps": "10.47"
+    },
+    "ircx": {
+      "ground_mae_percent": "14.70",
+      "total_mae_percent": "9.34",
+      "setup_wns_ps": "9.84"
+    }
+  },
+  "native_ordered_pairs": {
+    "openrcx": 383336,
+    "ircx": 548806
+  },
+  "matched_nets_per_method": 22643,
+  "valid_configurations": 1084802,
+  "requested_configurations": 1084842,
+  "projected_cpu_hours": 42.966262875000005,
+  "larger_designs": {
+    "nvdla": {
+      "openrcx": {
+        "ground_mae_percent": "17.15",
+        "total_mae_percent": "9.21"
+      },
+      "ircx": {
+        "ground_mae_percent": "12.15",
+        "total_mae_percent": "6.53"
+      }
+    },
+    "ariane": {
+      "openrcx": {
+        "ground_mae_percent": "18.85",
+        "total_mae_percent": "9.42"
+      },
+      "ircx": {
+        "ground_mae_percent": "10.88",
+        "total_mae_percent": "6.08"
+      }
+    },
+    "blackparrot": {
+      "openrcx": {
+        "ground_mae_percent": "19.35",
+        "total_mae_percent": "9.62"
+      },
+      "ircx": {
+        "ground_mae_percent": "11.89",
+        "total_mae_percent": "6.41"
+      }
+    }
+  },
+  "fixture_3d_wall_seconds": [
+    2.4364714212715626,
+    68.1244596503675,
+    187.88797575607896
+  ],
+  "fixture_2d_wall_median_seconds": 0.02285904437303543,
+  "checked_paper_tables": [
+    "capacitance",
+    "endpoint timing",
+    "current wide capacitance and timing tables",
+    "four pattern ablations",
+    "local geometry interpolation"
+  ],
+  "scope": "Recomputed from released per-design/per-experiment summaries; no solver or full-chip rerun."
+}
+Manifest and disclosure scan passed: 1792 files
+Checks passed. Build files are outside the release tree: /tmp/ircx-paper-check.BHm3iqeb

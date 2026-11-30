@@ -1,0 +1,15 @@
+{
+  "backend": "fastercap",
+  "executable": "${FASTERCap}",
+  "options": {
+    "half_width": 60,
+    "ground_z": 0,
+    "ground_thickness": 0.1,
+    "background_er": 1,
+    "accuracy": 0.01,
+    "preconditioner": "jacobi"
+  },
+  "timeout_seconds": 120,
+  "executable_sha256": "d4a0ec984cd825a34074cbd1fd55a42e38ff9d1860f6e5d95baa040c203e989c",
+  "work_dir": "${RUN}/cases"
+}

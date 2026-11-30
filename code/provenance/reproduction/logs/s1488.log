@@ -1,0 +1,50 @@
+info: read_itf corner=typical_25C file=/nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/tech/starrc/1p9m_6x2z_ut-alrdl/cln28hpc+_1p09m+ut-alrdl_6x2z_typical.itf begin
+info: rename process corner cln28hpc+_1p09m+ut-alrdl_6x2z_typical -> typical_25C
+info: read_itf corner=typical_25C file=/nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/tech/starrc/1p9m_6x2z_ut-alrdl/cln28hpc+_1p09m+ut-alrdl_6x2z_typical.itf end: success; 0.00501953 s
+info: read_captab corner=typical_25C file=/nfs/share/home/xuyipei/paper/.backup/final reproduction with spaces/code/data/paper/captab/fresh_sym5.captab begin
+info: Loaded 220 cap table configs
+info: read_captab corner=typical_25C file=/nfs/share/home/xuyipei/paper/.backup/final reproduction with spaces/code/data/paper/captab/fresh_sym5.captab end: success; 0.00262984 s
+info: read_mapping file=/nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/tech/tsmcn28_9lm6X2ZUTRDL.star2def.map begin
+info: read_mapping file=/nfs/share/home/zhuangchunan/proj/Flow_Lib/TSMC28/tech/tsmcn28_9lm6X2ZUTRDL.star2def.map end: success; 0.00043904 s
+info: build topology begin
+info: build topology end: success; 0.00771081 s
+info: build environment begin
+info: environment candidate search mode: routing index
+info: lateral environment search tracks=80
+info: environment workload: nets=325 regular_edges=8939 special_edges=0
+info: cross-layer context: pixel intervals
+info: environment timing: index_build=0.00149959s query=0.00208568s
+info: build environment end: success; 0.00494912 s
+info: build process variation begin
+info: build process variation: init metal density skipped; polynomial thickness variation is disabled.
+info: build process variation: init etch intervals begin.
+info: build process variation: init etch intervals end.
+info: build process variation: width variation begin, corners=1, nets=325, threads=64.
+info: build process variation: width variation corner 1/1 begin.
+info: build process variation: width variation corner 1/1 end.
+info: build process variation: width variation end.
+info: build process variation: thickness variation begin, corners=1, nets=325, threads=64.
+info: build process variation: thickness variation corner 1/1 begin.
+info: build process variation: thickness variation corner 1/1 end.
+info: build process variation: thickness variation end.
+info: build process variation end: success; 0.00306386 s
+info: calculate parasitics begin
+info: environment candidate search mode: routing index
+info: lateral environment search tracks=80
+info: environment workload: nets=325 regular_edges=8939 special_edges=0
+info: cross-layer context: pixel intervals
+info: environment timing: index_build=0.00180054s query=0.00315636s
+info: build process variation: init metal density skipped; polynomial thickness variation is disabled.
+info: build process variation: init etch intervals begin.
+info: build process variation: init etch intervals end.
+info: build process variation: width variation begin, corners=1, nets=325, threads=64.
+info: build process variation: width variation corner 1/1 begin.
+info: build process variation: width variation corner 1/1 end.
+info: build process variation: width variation end.
+info: build process variation: thickness variation begin, corners=1, nets=325, threads=64.
+info: build process variation: thickness variation corner 1/1 begin.
+info: build process variation: thickness variation corner 1/1 end.
+info: build process variation: thickness variation end.
+info: calculate parasitics end: success; 7.99875 s
+info: SpefDumper: wrote /nfs/share/home/xuyipei/paper/ccfa-workfiles/artifacts/paper-code/reproduction/final relocated first12 64threads/cases/s1488/spef/s1488_typical_25C.spef
+Extraction completed

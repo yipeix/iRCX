@@ -1,0 +1,37 @@
+{
+  "wall_s": 0.1204061284661293,
+  "user_s": 0.026194,
+  "system_s": 0.089026,
+  "maxrss_kib": 9672,
+  "returncode": -15,
+  "status": "numerical_failure",
+  "log_bytes": 5797,
+  "fixture": {
+    "name": "fc2d_W20",
+    "solver": "fc2d",
+    "dimension": 2,
+    "half_window_um": 20.0,
+    "input": "evidence/synthetic/W20/section_2d.lst"
+  },
+  "accuracy": 0.005,
+  "threads": 1,
+  "physics": {
+    "complete_matrices": 0,
+    "last_relative_change": null,
+    "refined_panels": null,
+    "iteration_converged": false,
+    "last_attempted_panels": null,
+    "last_complete_matrix_panels": null
+  },
+  "screen": {
+    "accepted": false,
+    "reasons": [
+      "process_not_completed",
+      "iterations_not_converged",
+      "matrix_missing_or_nonfinite"
+    ],
+    "print_roundoff_relative": 5e-06,
+    "scope": "convergence and signs only; symmetry remains separately reported, not an absolute-error certificate"
+  },
+  "matrix_units": "F/m"
+}

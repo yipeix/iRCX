@@ -1,0 +1,42 @@
+{
+  "rows": [
+    {
+      "population": "base",
+      "threads": 1,
+      "sampled_entries": 200,
+      "generated_entries": 433923,
+      "valid_entries": 433923,
+      "solves_per_entry": 1,
+      "batch_wall_s": 16.87542451871559,
+      "batch_cpu_s": 16.82,
+      "projected_wall_h": 10.17032615754809,
+      "projected_cpu_h": 10.136923416666667,
+      "single_wall_median_s": 0.13016205839812756,
+      "single_wall_max_s": 0.23314654314890504
+    },
+    {
+      "population": "finite",
+      "threads": 1,
+      "sampled_entries": 200,
+      "generated_entries": 650919,
+      "valid_entries": 650601,
+      "solves_per_entry": 2,
+      "batch_wall_s": 47.46056664688513,
+      "batch_cpu_s": 47.32,
+      "projected_wall_h": 42.906923029477525,
+      "projected_cpu_h": 42.77984316666667,
+      "single_wall_median_s": 0.31275685550644994,
+      "single_wall_max_s": 0.5475859278813004
+    }
+  ],
+  "generated_entries": 1084842,
+  "valid_entries": 1084524,
+  "nominal_field_solves": 1735761,
+  "projection": {
+    "1": {
+      "wall_h": 53.077249187025615,
+      "cpu_h": 52.91676658333334
+    }
+  },
+  "projection_assumption": "200 original frozen random keys per table; measured process startup, solving, output, no subtraction"
+}
