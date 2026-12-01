@@ -2,7 +2,7 @@
 
 Yipei Xu 的个人寄生提取与论文复现项目，采用 **BSD-3-Clause**。
 仓库保持 **Private**，仓库及 Release 附件均需有权限的 GitHub 账号访问。
-论文题目：*iRCX: A Full-Flow Open-Source Parasitic Extractor Based on Pattern Matching*。
+论文题目：*iRCX: High-Accuracy Open-Source Parasitic Extraction with a Million-Scale 2-D Pattern Library*（《iRCX：基于百万级二维模式库的高精度开源寄生参数提取》）。
 
 [English](README.md) · [完整复现包 v1.0.0](https://github.com/yipeix/iRCX/releases/tag/v1.0.0) ·
 [详细中文指南](code/README_zh.md) · [Golden `.cmd` 与对比指南](code/data/paper/reference/starrc/README.md) ·

@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "Please cite this software and the associated paper when using the method."
 type: software
-title: "iRCX: Independent parasitic extraction and paper artifact"
-version: 0.3.1
-date-released: 2026-11-22
+title: "iRCX: High-Accuracy Open-Source Parasitic Extraction with a Million-Scale 2-D Pattern Library"
+version: 1.0.0
+date-released: 2026-12-01
 license: BSD-3-Clause
 authors:
   - family-names: Xu

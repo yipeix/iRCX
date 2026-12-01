@@ -1,7 +1,7 @@
 # Current manuscript, implementation, and release scope
 
-The bound manuscript is `overleaf-online/main.tex`, 2026-11-21, titled
-*iRCX: A Full-Flow Open-Source Parasitic Extractor Based on Pattern Matching*. `../provenance/paper_version.json` records its exact SHA-256 and included
+The bound manuscript is `overleaf-online/main.tex`, titled
+*iRCX: High-Accuracy Open-Source Parasitic Extraction with a Million-Scale 2-D Pattern Library*. `../provenance/paper_version.json` records its exact SHA-256 and included
 table/paragraph inputs. Section labels remain stable if page numbers change.
 Packaging does not modify the manuscript.
 

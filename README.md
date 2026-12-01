@@ -1,7 +1,7 @@
 # iRCX
 
 Independent parasitic extraction and reproducible research artifact for
-**iRCX: A Full-Flow Open-Source Parasitic Extractor Based on Pattern Matching**.
+**iRCX: High-Accuracy Open-Source Parasitic Extraction with a Million-Scale 2-D Pattern Library**.
 This is Yipei Xu's personal project, licensed under BSD-3-Clause.
 The repository remains **Private**; downloads require an authorized GitHub account.
 

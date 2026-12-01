@@ -1,8 +1,8 @@
 {
-  "date": "2026-11-30",
-  "title": "iRCX: A Full-Flow Open-Source Parasitic Extractor Based on Pattern Matching",
+  "date": "2026-12-01",
+  "title": "iRCX: High-Accuracy Open-Source Parasitic Extraction with a Million-Scale 2-D Pattern Library",
   "manuscript": "overleaf-online/main.tex",
-  "main_sha256": "9cac1efb5d614a3118788a163c6aaba91068128a1e95d0aafbc5e99c7e119516",
+  "main_sha256": "83b26669debd0aee58f698e002ca82acd9bab954ea6f0cbf8761018a96e661be",
   "supplement_sha256": "bab4fe95c7d891870043ef2abad7de1d8b498d72c518f7ad2940868826de8b87",
   "referenced_table_sha256": {
     "tables/characterization_cost_focus.tex": "bec1d7f97e964e446b684fb5863e00ddac5a0c3074efdec200bd9a3cf3e6791f",
