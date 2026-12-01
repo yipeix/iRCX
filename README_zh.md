@@ -15,10 +15,13 @@ Yipei Xu 的个人寄生提取与论文复现项目，采用 **BSD-3-Clause**。
 ## 下载完整包
 
 v1.0.0 完整复现包包含独立提取与建库 C++ 源码、论文使用的模式电容表（`captab`）、
-13 份布线 DEF、13 份 OpenRCX 基线完整 SPEF、用于生成 Golden 参考网表的 StarRC `.cmd`
-模板与 SPEF 对比脚本（`data/paper/reference/starrc/` 与 `tools/compare_spef.py`），以及
-完整的比较观测数据。受许可限制，T28 工艺文件（PDK）、`fdm2d` 求解器实现源码/静态库以及
-商业工具生成的 Golden StarRC `.spef` 网表均不随仓库分发。
+15 份布线 DEF（10 个 ISCAS 设计 + 5 个开源大设计：`Ariane`、`NVDLA`、`NutShell`、`BlackParrot`、`BOOM`）、
+15 份 OpenRCX 基线完整 SPEF、5 个大设计的 PrimeTime STA 约束（`data/paper/reference/sdc/`）、
+用于生成 Golden 参考网表的 StarRC `.cmd` 模板与 SPEF 对比脚本（`data/paper/reference/starrc/`
+与 `tools/compare_spef.py`），以及完整的电容与时序观测数据。受许可限制，T28 工艺文件（PDK）、
+`fdm2d` 求解器实现源码/静态库以及商业工具生成的 Golden StarRC `.spef` 网表均不随仓库分发。
+
+1. 下载基础 13 设计复现包（含 4 份 `captab` 与全部源码）：
 
 ```bash
 gh auth login
@@ -33,6 +36,21 @@ sha256sum -c ircx-paper-code.parts.sha256 && \
   cat ircx-paper-code.zip.part[0-9][0-9][0-9] > ircx-paper-code.zip && \
   sha256sum -c ircx-paper-code.zip.sha256 && \
   unzip ircx-paper-code.zip
+```
+
+2. 下载 `NutShell` + `BOOM` 两个新增开源大设计扩展包并解压覆盖至同一目录：
+
+```bash
+gh release download v1.0.0 --repo yipeix/iRCX \
+  --pattern 'ircx-large-add2-nutshell-boom.zip.part*' \
+  --pattern ircx-large-add2-nutshell-boom.parts.sha256 \
+  --pattern ircx-large-add2-nutshell-boom.zip.sha256 \
+  --dir ircx-v1.0.0-download
+cd ircx-v1.0.0-download
+sha256sum -c ircx-large-add2-nutshell-boom.parts.sha256 && \
+  cat ircx-large-add2-nutshell-boom.zip.part[0-9][0-9][0-9] > ircx-large-add2-nutshell-boom.zip && \
+  sha256sum -c ircx-large-add2-nutshell-boom.zip.sha256 && \
+  unzip -o ircx-large-add2-nutshell-boom.zip
 cd ircx-paper-code
 python3 -B tools/paper_data.py
 ```
@@ -67,8 +85,9 @@ python3 -B tools/compare_spef.py \
 | 内容 | 完整包内位置 |
 | --- | --- |
 | 论文模式电容表（`captab`） | `data/paper/captab/`（含 `patterns.captab`、`finite.captab`、`fallback.captab`、`xlayer.captab`） |
-| 13 份布线 DEF | `data/paper/def/` |
-| 13 份 OpenRCX 基线 SPEF | `data/paper/baselines/openrcx/` |
+| 15 份布线 DEF | `data/paper/def/` |
+| 15 份 OpenRCX 基线 SPEF | `data/paper/baselines/openrcx/` |
+| 5 个开源大设计 STA 约束与汇总 | `data/paper/reference/sdc/`、`large5_capacitance.json`、`large5_sta.json` |
 | Golden StarRC `.cmd` 模板与对比工具 | `data/paper/reference/starrc/cmd.template`、`run_starrc_golden.sh`、`tools/compare_spef.py` |
 | 完整原始比较观测 | `data/paper/reference/` |
 

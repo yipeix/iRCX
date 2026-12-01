@@ -200,6 +200,32 @@
       "native_matched_nets": 867154,
       "native_matched_ordered_pairs": 27186764,
       "reproduction_output": "cases/blackparrot/spef/bsg_chip_typical_25C.spef"
+    },
+    "nutshell": {
+      "file": "baselines/openrcx/nutshell.spef",
+      "def": "def/nutshell.def",
+      "top": "asic_top",
+      "bytes": 1002840701,
+      "sha256": "52ebc0e670a6ebe37c52109686d006a9de556cc096d7692bc88d2a84718b53b7",
+      "capacitance_unit": "1 PF",
+      "resistance_unit": "1 OHM",
+      "original_rules_sha256": "52894beb53af1a5f51c4660ca162d82c6d54bf40f61b4c4a4fa0825df80eda5f",
+      "native_matched_nets": 304301,
+      "native_matched_ordered_pairs": 9219872,
+      "reproduction_output": "cases/nutshell/spef/asic_top_typical_25C.spef"
+    },
+    "boom": {
+      "file": "baselines/openrcx/boom.spef",
+      "def": "def/boom.def",
+      "top": "asic_top",
+      "bytes": 8291576114,
+      "sha256": "2b535a312a8029e17f4d77b20c82fa46e70836f1b24da71eb1106ab55f908a0f",
+      "capacitance_unit": "1 PF",
+      "resistance_unit": "1 OHM",
+      "original_rules_sha256": "52894beb53af1a5f51c4660ca162d82c6d54bf40f61b4c4a4fa0825df80eda5f",
+      "native_matched_nets": 1957454,
+      "native_matched_ordered_pairs": 74587274,
+      "reproduction_output": "cases/boom/spef/asic_top_typical_25C.spef"
     }
   },
   "total_spef_bytes": 4182020612

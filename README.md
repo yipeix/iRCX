@@ -16,14 +16,14 @@ Paper reproduction is pinned to **`paper-v1.0.0`** (the same commit as
 ## Download the complete paper artifact
 
 The full v1.0.0 artifact includes the standalone C++ source, the paper's pattern-capacitance
-tables (`captab`), 13 routed DEFs, 13 original OpenRCX baseline SPEFs, the StarRC `.cmd`
-template and SPEF comparison scripts (`data/paper/reference/starrc/` and `tools/compare_spef.py`),
-and complete native comparison observations. Commercial Golden StarRC SPEFs and licensed T28
-PDK files are not distributed.
+tables (`captab`), 15 routed DEFs (10 ISCAS designs + 5 larger open-source designs: Ariane,
+NVDLA, NutShell, BlackParrot, BOOM), 15 original OpenRCX baseline SPEFs, the 5 large-design
+STA SDC constraints (`data/paper/reference/sdc/`), the StarRC `.cmd` template and SPEF
+comparison scripts (`data/paper/reference/starrc/` and `tools/compare_spef.py`), and complete
+capacitance/STA observations. Commercial Golden StarRC SPEFs, licensed T28 PDK files, and
+FDM2D implementation source/libraries are not distributed.
 
-Download **all `ircx-paper-code.zip.partNNN` files**, both checksum files and the
-audit JSON from the Release. The numbered parts form one complete ZIP; assemble
-them before extraction.
+1. Download the base 13-design archive (`ircx-paper-code.zip.partNNN`) and assemble it:
 
 ```bash
 gh auth login
@@ -38,6 +38,21 @@ sha256sum -c ircx-paper-code.parts.sha256 && \
   cat ircx-paper-code.zip.part[0-9][0-9][0-9] > ircx-paper-code.zip && \
   sha256sum -c ircx-paper-code.zip.sha256 && \
   unzip ircx-paper-code.zip
+```
+
+2. Download the NutShell + BOOM large-design expansion archive (`ircx-large-add2-nutshell-boom.zip.partNNN`) and extract it into `ircx-paper-code/`:
+
+```bash
+gh release download v1.0.0 --repo yipeix/iRCX \
+  --pattern 'ircx-large-add2-nutshell-boom.zip.part*' \
+  --pattern ircx-large-add2-nutshell-boom.parts.sha256 \
+  --pattern ircx-large-add2-nutshell-boom.zip.sha256 \
+  --dir ircx-v1.0.0-download
+cd ircx-v1.0.0-download
+sha256sum -c ircx-large-add2-nutshell-boom.parts.sha256 && \
+  cat ircx-large-add2-nutshell-boom.zip.part[0-9][0-9][0-9] > ircx-large-add2-nutshell-boom.zip && \
+  sha256sum -c ircx-large-add2-nutshell-boom.zip.sha256 && \
+  unzip -o ircx-large-add2-nutshell-boom.zip
 cd ircx-paper-code
 python3 -B tools/paper_data.py
 ```
@@ -71,8 +86,9 @@ python3 -B tools/compare_spef.py \
 
 | Item | Location in the complete artifact or required input |
 | --- | --- |
-| Pattern-capacitance tables (`captab`) and 13 routed DEFs | `data/paper/captab/` and `data/paper/def/` |
-| 13 OpenRCX baseline SPEFs | `data/paper/baselines/openrcx/`; [mapping](code/data/paper/baselines/openrcx/README.md) |
+| Pattern-capacitance tables (`captab`) and 15 routed DEFs | `data/paper/captab/` and `data/paper/def/` |
+| 15 OpenRCX baseline SPEFs | `data/paper/baselines/openrcx/`; [mapping](code/data/paper/baselines/openrcx/README.md) |
+| 5 large-design STA SDC constraints & summaries | `data/paper/reference/sdc/`, `large5_capacitance.json`, `large5_sta.json` |
 | StarRC `.cmd` template & Golden comparison scripts | `data/paper/reference/starrc/cmd.template`, `run_starrc_golden.sh`, `tools/compare_spef.py` |
 | Complete native comparison observations | `data/paper/reference/` |
 | Original LEFs, ITF and layer map | Reproducer supplies the licensed T28 files listed in the [input guide](code/docs/USER_INPUTS.md) |

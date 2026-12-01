@@ -1,4 +1,7 @@
 {
+  "addon_archive": "ircx-large-add2-nutshell-boom.zip",
+  "addon_archive_bytes": 3172282695,
+  "addon_archive_sha256": "564b2650544be71f4a123f74e7610402a42c7b544e81c66f3917b97e2b7e666a",
   "archive_bytes": 2074255640,
   "archive_sha256": "270970071a9ffc6f9d78127743aaadee5ceae648458c2a170a6deabe34b076b4",
   "artifact_source_files": {
@@ -8,22 +11,29 @@
     "code/CMakeLists.txt": "f09cadf1e8a8d8cab409072743ba48a1ad5a0235b3803714a84104d54e10d066",
     "code/CONTRIBUTING.md": "90803a4c5c7fbe0104b2195cdd6a484df59f704dd4282550e458e5d021851fc5",
     "code/LICENSE": "9675e81cb4d7573b1b9980c8d9b11cb09f2ed853d0e4d969f613815bc60404ae",
-    "code/MANIFEST.json": "066c9d21bd40135b88464c577845f06a67a2578cba1d102675df4b12fd2ba93d",
+    "code/MANIFEST.json": "26e5083bb865d182a178b265337587f11bf613e77c46af9cc5a08440f080fdbb",
     "code/NOTICE": "fda16ff7ce3f9b4619ba874ce130ed0ab5b21a2c485fa081970ba6d38c62f965",
     "code/README.md": "7d98caa7214a371270c2041ccdfc2353d27f6b6d053c81e87cce100a82df2098",
     "code/README_zh.md": "1d58b3231edbebe10be2f6596872eb0a7e56bc771a1ea12fbca0fe77c6615d15",
     "code/build.sh": "982ffb1ac6897b24bd111d26b2dca972fba7e9ad8149ce6e2d8ad6889f097084",
     "code/data/paper/README.md": "388e39620bdf287888931277ff8a33a7b01744fb6fcc1a291f1bf3bdd9ffdebb",
     "code/data/paper/baselines/openrcx/README.md": "a25e85fb6bdd60433d528dd420e3a2c76687633da6ee96ed2ccb67df6e932151",
-    "code/data/paper/baselines/openrcx/index.json": "d121e27e5bae1044eabe80e7747f576cb0ace51536556dd3cfe77cf2d2f72e28",
+    "code/data/paper/baselines/openrcx/index.json": "df5fc4b4a839e36aced161fab444eb9e512e8ea1d53d40658bfd106501147b44",
     "code/data/paper/expected_outputs.json": "3203d0c135fb61cd4438b1da7c2379c4e145020add630096ad0b96b6f48d8edf",
-    "code/data/paper/manifest.json": "be24e4e5efc1ff1761820944a1cecb74511a56b5c9260a86304da155c120e814",
+    "code/data/paper/manifest.json": "d7f803c3a794d862abe60033136d754da0e3c14f45190c33e89e3cc6d7650804",
+    "code/data/paper/reference/large5_capacitance.json": "5328047c27f056228a1d796348915a7072d8c78f02c9f0fb3003af4a5b520bfb",
+    "code/data/paper/reference/large5_sta.json": "2c6a05b77b25b9b8e405e97156125d5aab78cb8812e1efe127bcfa72b5da3320",
     "code/data/paper/reference/provenance.json": "3f5e88fcd846d68b3c7656fa0e6fb0e52cb507a735db64e33aae2af62afac71f",
+    "code/data/paper/reference/sdc/ariane.sdc": "e98db6c08b3c0506aa6332e4cbe39ddf1f1c2ee10f44a9ee7e246d2eccebaf02",
+    "code/data/paper/reference/sdc/blackparrot.sdc": "cb0c8fcf02f791f1318406c1bc1ecf88b0322231c921db939f9c7f02672e14f8",
+    "code/data/paper/reference/sdc/boom.sdc": "3a33109228d1e806c2191c65e47e1b9297244c5829a0b30d000ceb4914444979",
+    "code/data/paper/reference/sdc/nutshell.sdc": "d4340e18b35946d993a1a938129cd1f47883d297d9214fb860f9058127617db6",
+    "code/data/paper/reference/sdc/nvdla.sdc": "35da8149dad3a901d0256f96b943806f66fda587c710106614a8ac57a4c9b791",
     "code/data/paper/reference/starrc/README.md": "cc88be6d5076a919a57062565eeea51c78f9f0a4424549156b0a9e43b1d0696c",
     "code/data/paper/reference/starrc/cmd.template": "84939c818c3e4abde9e66e100274df599db2128bba5d5e4caeedccbfc0f9fde1",
     "code/data/paper/reference/starrc/compare_with_golden.sh": "4d30462a50b31ec28cf9190aa9d795ded20c127ca529cd27aa325c1e270e5308",
     "code/data/paper/reference/starrc/run_starrc_golden.sh": "304afaef9734327b5fb84fcaaa24cfac6216681d44ecec95a1335b31aae8026a",
-    "code/data/paper/required_process_files.json": "6392aa8f547da5dd77efb50a15ce8c7dc56980170f5a6995a3f5da913c6b0254",
+    "code/data/paper/required_process_files.json": "d8a9effd4af2f06716cd5fa3de6ab94ad0529b5b31beb24bf3c02c18259005b7",
     "code/docs/DIRECTORY_GUIDE.md": "bb636c1dc39fe7d69361e726d3cd3320e48a7136be7a212a29dcfa00b2bd7fcf",
     "code/docs/DOWNLOAD.md": "69ab0964a4602f140936b6b37969ffd9f649a00f43a1823469ab8f1e4cee5fa1",
     "code/docs/PAPER_ALIGNMENT.md": "3f69a90c9d0cf61f34b2ecad70c348fdd6cdeab98e057b16f35c019ce9d02195",
@@ -1717,10 +1727,34 @@
     "code/tools/paper_data.py": "133300cd139186dbfb8159647bdc919fa36eeb453629411cd1d723e2aa0d2d22",
     "code/tools/paper_outputs.py": "185af769f3d8f1baaf50299ef039331bdaf7594e78f075290f23b3b9940a3f17",
     "code/tools/read_layout.py": "6be265b270db72649cfc9aba9da6befbc8a6bcc973ca973e1d6eac77a66f66a0",
-    "code/tools/release.py": "346a964f22cec5fb6028f29d95a01b44ce39f783af00e3d49c8cbadfaf2fba57",
+    "code/tools/release.py": "c222a164ffe8663d8fee51965e575a18e1d4b61d0cb5e78a2900951296b54dbf",
     "code/tools/reproduce.py": "acef19628db44708006264d3524108939292815960547491c9c3f22ead43cea3"
   },
   "assets": [
+    {
+      "bytes": 216,
+      "name": "ircx-large-add2-nutshell-boom.parts.sha256",
+      "sha256": "50c5e4519d754759d2b0592636f0709dcb231202abb5b70446c78c452f6bd7ae",
+      "url": "https://github.com/yipeix/iRCX/releases/download/v1.0.0/ircx-large-add2-nutshell-boom.parts.sha256"
+    },
+    {
+      "bytes": 1992294400,
+      "name": "ircx-large-add2-nutshell-boom.zip.part000",
+      "sha256": "e1b8d5770d19a3d6aa2b57456cc0e04c2ac343bb42137b6a69339e71ea00b455",
+      "url": "https://github.com/yipeix/iRCX/releases/download/v1.0.0/ircx-large-add2-nutshell-boom.zip.part000"
+    },
+    {
+      "bytes": 1179988295,
+      "name": "ircx-large-add2-nutshell-boom.zip.part001",
+      "sha256": "5d6b174feff5a965a86cb8251097b400e57d96f3859a3774249d2c6db1b56b1b",
+      "url": "https://github.com/yipeix/iRCX/releases/download/v1.0.0/ircx-large-add2-nutshell-boom.zip.part001"
+    },
+    {
+      "bytes": 100,
+      "name": "ircx-large-add2-nutshell-boom.zip.sha256",
+      "sha256": "0f6dcb85f9fdd688f85403feb160073057cf59c79a100d41720326c060edf49b",
+      "url": "https://github.com/yipeix/iRCX/releases/download/v1.0.0/ircx-large-add2-nutshell-boom.zip.sha256"
+    },
     {
       "bytes": 188,
       "name": "ircx-paper-code.parts.sha256",
@@ -1760,6 +1794,14 @@
     "data/paper/baselines/openrcx/blackparrot.spef": {
       "bytes": 3193806555,
       "sha256": "93eaf49acf1aae59d88238268fb8fff620ecffb7bac3989b05b2e17864443953"
+    },
+    "data/paper/baselines/openrcx/boom.spef": {
+      "bytes": 8291576114,
+      "sha256": "2b535a312a8029e17f4d77b20c82fa46e70836f1b24da71eb1106ab55f908a0f"
+    },
+    "data/paper/baselines/openrcx/nutshell.spef": {
+      "bytes": 1002840701,
+      "sha256": "52ebc0e670a6ebe37c52109686d006a9de556cc096d7692bc88d2a84718b53b7"
     },
     "data/paper/baselines/openrcx/nvdla.spef": {
       "bytes": 505618262,
@@ -1832,6 +1874,14 @@
     "data/paper/def/blackparrot.def": {
       "bytes": 1480241289,
       "sha256": "c369fc6627ab04b5e9e94c4c849f34833ed7b4ccf7f570f45b27bb3e1956e1fb"
+    },
+    "data/paper/def/boom.def": {
+      "bytes": 3204991063,
+      "sha256": "ae3e25126323b5720e9a0e641751211ba69d9af85080fefb7057ef6773ef07d2"
+    },
+    "data/paper/def/nutshell.def": {
+      "bytes": 462525267,
+      "sha256": "e9b0eb6af17802e17faca2c2ee5ebc37c480bbbeed3d571cea64edf30834aa06"
     },
     "data/paper/def/nvdla.def": {
       "bytes": 217799973,
@@ -2142,7 +2192,7 @@
       "sha256": "a4501ed03a0482307e44c416280985356b1e6628f0b6b9d5dec6a839ffa1ab48"
     }
   },
-  "full_artifact": "Concatenate the numbered ZIP parts in order; verify parts and full ZIP checksums.",
+  "full_artifact": "Assemble ircx-paper-code.zip.part* (base 13 designs) and ircx-large-add2-nutshell-boom.zip.part* (NutShell & BOOM + 5-large-design SDC/STA expansion); verify parts and ZIP SHA-256 checksums.",
   "note": "Every code/ file matches the audited full artifact. Golden StarRC SPEFs, T28 PDK files, and FDM2D implementation source/libraries are excluded; StarRC .cmd template and SPEF comparison scripts are included.",
   "paper_tag": "paper-v1.0.0",
   "paper_tag_same_commit_as_release": true,

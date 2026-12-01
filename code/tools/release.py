@@ -42,6 +42,7 @@ TEXT_SUFFIXES = {
     ".jsonl",
     ".cmd",
     ".template",
+    ".sdc",
 }
 TEXT_NAMES = {
     "LICENSE",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "kind": "Adopted V1 paper inputs explicitly requested by the author",
   "files": {
     "README.md": {
@@ -19,9 +19,17 @@
       "sha256": "93eaf49acf1aae59d88238268fb8fff620ecffb7bac3989b05b2e17864443953",
       "bytes": 3193806555
     },
+    "baselines/openrcx/boom.spef": {
+      "sha256": "2b535a312a8029e17f4d77b20c82fa46e70836f1b24da71eb1106ab55f908a0f",
+      "bytes": 8291576114
+    },
     "baselines/openrcx/index.json": {
-      "sha256": "d121e27e5bae1044eabe80e7747f576cb0ace51536556dd3cfe77cf2d2f72e28",
-      "bytes": 10378
+      "sha256": "df5fc4b4a839e36aced161fab444eb9e512e8ea1d53d40658bfd106501147b44",
+      "bytes": 11506
+    },
+    "baselines/openrcx/nutshell.spef": {
+      "sha256": "52ebc0e670a6ebe37c52109686d006a9de556cc096d7692bc88d2a84718b53b7",
+      "bytes": 1002840701
     },
     "baselines/openrcx/nvdla.spef": {
       "sha256": "0e62cb98411d250e5f68db489fbeea869b8de09078284dd869396872e0588812",
@@ -94,6 +102,14 @@
     "def/blackparrot.def": {
       "sha256": "c369fc6627ab04b5e9e94c4c849f34833ed7b4ccf7f570f45b27bb3e1956e1fb",
       "bytes": 1480241289
+    },
+    "def/boom.def": {
+      "sha256": "ae3e25126323b5720e9a0e641751211ba69d9af85080fefb7057ef6773ef07d2",
+      "bytes": 3204991063
+    },
+    "def/nutshell.def": {
+      "sha256": "e9b0eb6af17802e17faca2c2ee5ebc37c480bbbeed3d571cea64edf30834aa06",
+      "bytes": 462525267
     },
     "def/nvdla.def": {
       "sha256": "ae3eb0efd8e32712f56c2682da34c324fde82120dea489ece6a6e7d4bef0b39d",
@@ -186,6 +202,14 @@
     "reference/endpoint_slack.csv": {
       "sha256": "ffbd736b80e6027c8984c15a4c13cdfe99bd62d4a25d82539d1cf0673c3c436f",
       "bytes": 2061953
+    },
+    "reference/large5_capacitance.json": {
+      "sha256": "5328047c27f056228a1d796348915a7072d8c78f02c9f0fb3003af4a5b520bfb",
+      "bytes": 55144
+    },
+    "reference/large5_sta.json": {
+      "sha256": "2c6a05b77b25b9b8e405e97156125d5aab78cb8812e1efe127bcfa72b5da3320",
+      "bytes": 8900
     },
     "reference/nvdla/ircx.nets.csv": {
       "sha256": "aab63b9d8a599b506b30347d4e5c31ddce6cc62fbb86f6ac6083d10e2b176c43",
@@ -411,6 +435,26 @@
       "sha256": "a4501ed03a0482307e44c416280985356b1e6628f0b6b9d5dec6a839ffa1ab48",
       "bytes": 132646
     },
+    "reference/sdc/ariane.sdc": {
+      "sha256": "e98db6c08b3c0506aa6332e4cbe39ddf1f1c2ee10f44a9ee7e246d2eccebaf02",
+      "bytes": 966
+    },
+    "reference/sdc/blackparrot.sdc": {
+      "sha256": "cb0c8fcf02f791f1318406c1bc1ecf88b0322231c921db939f9c7f02672e14f8",
+      "bytes": 11053
+    },
+    "reference/sdc/boom.sdc": {
+      "sha256": "3a33109228d1e806c2191c65e47e1b9297244c5829a0b30d000ceb4914444979",
+      "bytes": 843
+    },
+    "reference/sdc/nutshell.sdc": {
+      "sha256": "d4340e18b35946d993a1a938129cd1f47883d297d9214fb860f9058127617db6",
+      "bytes": 744
+    },
+    "reference/sdc/nvdla.sdc": {
+      "sha256": "35da8149dad3a901d0256f96b943806f66fda587c710106614a8ac57a4c9b791",
+      "bytes": 8407
+    },
     "reference/starrc/README.md": {
       "sha256": "cc88be6d5076a919a57062565eeea51c78f9f0a4424549156b0a9e43b1d0696c",
       "bytes": 1939
@@ -428,8 +472,8 @@
       "bytes": 3301
     },
     "required_process_files.json": {
-      "sha256": "6392aa8f547da5dd77efb50a15ce8c7dc56980170f5a6995a3f5da913c6b0254",
-      "bytes": 93370
+      "sha256": "d8a9effd4af2f06716cd5fa3de6ab94ad0529b5b31beb24bf3c02c18259005b7",
+      "bytes": 103218
     }
   },
   "cases": {
@@ -484,6 +528,14 @@
     "blackparrot": {
       "top": "bsg_chip",
       "def": "def/blackparrot.def"
+    },
+    "nutshell": {
+      "top": "asic_top",
+      "def": "def/nutshell.def"
+    },
+    "boom": {
+      "top": "asic_top",
+      "def": "def/boom.def"
     }
   },
   "libraries": {
