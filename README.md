@@ -3,7 +3,7 @@
 Independent parasitic extraction and reproducible research artifact for
 **iRCX: High-Accuracy Open-Source Parasitic Extraction with a Million-Scale 2-D Pattern Library**.
 This is Yipei Xu's personal project, licensed under BSD-3-Clause.
-The repository remains **Private**; downloads require an authorized GitHub account.
+The repository and its v1.0.0 release artifact are publicly available on GitHub.
 
 [中文说明](README_zh.md) · [Complete artifact v1.0.0](https://github.com/yipeix/iRCX/releases/tag/v1.0.0) ·
 [Code guide](code/README.md) · [Golden `.cmd` & comparison](code/data/paper/reference/starrc/README.md) ·
@@ -26,7 +26,6 @@ FDM2D implementation source/libraries are not distributed.
 1. Download the base 13-design archive (`ircx-paper-code.zip.partNNN`) and assemble it:
 
 ```bash
-gh auth login
 gh release download v1.0.0 --repo yipeix/iRCX \
   --pattern 'ircx-paper-code.zip.part*' \
   --pattern ircx-paper-code.parts.sha256 \

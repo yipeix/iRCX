@@ -1,61 +1,73 @@
 # Download the complete artifact / 下载完整复现包
 
-[Release v0.3.1](https://github.com/yipeix/iRCX/releases/tag/v0.3.1) contains the
-source, four original captabs, 13 DEFs, 13 OpenRCX SPEFs, 13 StarRC reference
-SPEFs and the complete archived comparison observations. The repository is
-currently **Private**; use an authorized GitHub account.
+[Release v1.0.0](https://github.com/yipeix/iRCX/releases/tag/v1.0.0) is publicly
+available on GitHub and contains the standalone C++ source, the paper's four
+pattern-capacitance tables (`captab`), 15 routed DEFs (10 ISCAS designs + 5
+larger open-source designs: Ariane, NVDLA, NutShell, BlackParrot, BOOM), 15
+original OpenRCX baseline SPEFs, the 5 large-design STA SDC constraints, the
+StarRC `.cmd` template and SPEF comparison scripts
+(`data/paper/reference/starrc/` and `tools/compare_spef.py`), and complete
+archived capacitance/STA observations. Commercial Golden StarRC SPEFs, licensed
+PDK files, and FDM2D implementation source/libraries are not distributed.
 
-The full ZIP is distributed as numbered `ircx-paper-code.zip.partNNN` files,
-starting at `000`. Each part is at most 1900 MiB because
-[GitHub requires each Release asset to be under 2 GiB](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases#storage-and-bandwidth-quotas).
-These are byte slices of one ZIP. Download every part and join them before
-extraction. GitHub's automatic **Source code (zip/tar.gz)** downloads contain
-only the source checkout and metadata, without the large paper payloads.
+Large payloads are split into numbered `.zip.partNNN` files (at most 1900 MiB
+each to stay under GitHub's 2 GiB per-asset limit). Download every part and
+join them before extraction. GitHub's automatic **Source code (zip/tar.gz)**
+downloads contain only the Git checkout and metadata, without the large paper
+payloads.
 
-## Download, check and extract
+## Download, verify, and extract
 
-Run from a directory with enough free space. Use a new `ircx-v0.3.1-download`
-directory so files from older releases cannot be mixed in. Allow at least
-60 GB for the downloaded parts, assembled ZIP and extracted artifact; the
-full extraction workflow needs additional working space as documented in
-the [paper guide](../data/paper/README.md).
+Run from a directory with enough free space (allow at least 60 GB for the
+downloaded parts, assembled ZIPs, and extracted artifact).
+
+1. Download and extract the base 13-design archive:
 
 ```bash
-gh auth login
-gh release download v0.3.1 --repo yipeix/iRCX \
+gh release download v1.0.0 --repo yipeix/iRCX \
   --pattern 'ircx-paper-code.zip.part*' \
   --pattern ircx-paper-code.parts.sha256 \
   --pattern ircx-paper-code.zip.sha256 \
   --pattern ircx-paper-code.verification.json \
-  --dir ircx-v0.3.1-download
-cd ircx-v0.3.1-download
+  --dir ircx-v1.0.0-download
+cd ircx-v1.0.0-download
 sha256sum -c ircx-paper-code.parts.sha256 && \
   cat ircx-paper-code.zip.part[0-9][0-9][0-9] > ircx-paper-code.zip && \
   sha256sum -c ircx-paper-code.zip.sha256 && \
   unzip ircx-paper-code.zip
+```
+
+2. Download and extract the NutShell + BOOM expansion archive into `ircx-paper-code/`:
+
+```bash
+gh release download v1.0.0 --repo yipeix/iRCX \
+  --pattern 'ircx-large-add2-nutshell-boom.zip.part*' \
+  --pattern ircx-large-add2-nutshell-boom.parts.sha256 \
+  --pattern ircx-large-add2-nutshell-boom.zip.sha256 \
+  --dir ircx-v1.0.0-download
+cd ircx-v1.0.0-download
+sha256sum -c ircx-large-add2-nutshell-boom.parts.sha256 && \
+  cat ircx-large-add2-nutshell-boom.zip.part[0-9][0-9][0-9] > ircx-large-add2-nutshell-boom.zip && \
+  sha256sum -c ircx-large-add2-nutshell-boom.zip.sha256 && \
+  unzip -o ircx-large-add2-nutshell-boom.zip
 cd ircx-paper-code
 python3 -B tools/paper_data.py
 ```
 
-Alternatively, download the same attachments through the Release page while
-signed in, then run the checksum, assembly and extraction commands above.
-Use ZIP64-capable `unzip` (Info-ZIP 6.0 was used for release verification).
-The audit JSON records the full archive and dataset identities. The two
-checksum files verify every downloaded part and the reconstructed ZIP.
-
-The complete original StarRC files are at
-`data/paper/reference/spef/<design>.spef`; OpenRCX files are at
-`data/paper/baselines/openrcx/<design>.spef`. Their capacitance units differ:
-**fF for StarRC, pF for OpenRCX**. See the
-[StarRC comparison guide](../data/paper/reference/spef/README.md).
+Alternatively, download the same attachments directly from the public
+[Release v1.0.0](https://github.com/yipeix/iRCX/releases/tag/v1.0.0) page, then
+run the checksum, assembly, and extraction commands above (using ZIP64-capable
+`unzip`). For generating local StarRC Golden SPEFs and running comparisons, see
+[data/paper/reference/starrc/README.md](../data/paper/reference/starrc/README.md)
+and [USER_INPUTS.md](USER_INPUTS.md).
 
 ## 中文说明
 
-请下载 v0.3.1 的**全部 `.partNNN` 分卷、两个 `.sha256` 文件和审计 JSON**。
-这些分卷需按编号拼接，不能单独解压。上面的命令先校验每卷，再合并、校验完整
-ZIP，最后解压。自动生成的 “Source code” 附件只含 Git 仓库内容。
+[Release v1.0.0](https://github.com/yipeix/iRCX/releases/tag/v1.0.0) 已在 GitHub
+公开发布，包含源码、四张模式电容库（`captab`）、全部 15 个布线后 DEF、15 份
+OpenRCX 基线 SPEF、5 个大设计的 STA 约束、StarRC `.cmd` 模板与 SPEF 对比脚本以及
+完整实验观测数据；商业 Golden StarRC SPEF、受许可限制的工艺文件和 FDM2D 实现源码
+不随包分发。
 
-完整包已包含论文对应的 13 份 StarRC 原始 SPEF，无需安装 StarRC 即可读取。
-复现者仍需自行提供重新提取所需的工艺 LEF、ITF、层映射和 OpenROAD；
-准确清单见 [USER_INPUTS.md](USER_INPUTS.md)。解压后，一键提取入口仍为
-`bash reproduce.sh ...`。本次补充的是已有论文参考输出，没有重新运行 StarRC。
+请下载 `v1.0.0` 的全部 `.partNNN` 分卷与 `.sha256` 校验文件，按上面两步先校验每卷、
+拼接合并后再解压。用户自备的工艺文件清单见 [USER_INPUTS.md](USER_INPUTS.md)。

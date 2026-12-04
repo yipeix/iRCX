@@ -1,7 +1,7 @@
 # iRCX
 
 Yipei Xu 的个人寄生提取与论文复现项目，采用 **BSD-3-Clause**。
-仓库保持 **Private**，仓库及 Release 附件均需有权限的 GitHub 账号访问。
+本仓库及 v1.0.0 Release 附件均已在 GitHub 公开提供下载。
 论文题目：*iRCX: High-Accuracy Open-Source Parasitic Extraction with a Million-Scale 2-D Pattern Library*（《iRCX：基于百万级二维模式库的高精度开源寄生参数提取》）。
 
 [English](README.md) · [完整复现包 v1.0.0](https://github.com/yipeix/iRCX/releases/tag/v1.0.0) ·
@@ -24,7 +24,6 @@ v1.0.0 完整复现包包含独立提取与建库 C++ 源码、论文使用的�
 1. 下载基础 13 设计复现包（含 4 份 `captab` 与全部源码）：
 
 ```bash
-gh auth login
 gh release download v1.0.0 --repo yipeix/iRCX \
   --pattern 'ircx-paper-code.zip.part*' \
   --pattern ircx-paper-code.parts.sha256 \

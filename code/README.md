@@ -13,7 +13,7 @@ the paper's complete native comparison populations.
 [Directory guide](docs/DIRECTORY_GUIDE.md) · [Required user inputs](docs/USER_INPUTS.md) ·
 [Paper correspondence](docs/PAPER_ALIGNMENT.md) · [Contributing](CONTRIBUTING.md)
 
-Get the complete v1.0.0 artifact from the private GitHub Release by following
+Get the complete v1.0.0 artifact from the GitHub Release by following
 the [download and assembly instructions](docs/DOWNLOAD.md). Large data files
 are in the Release parts; the Git checkout contains source and metadata.
 
